@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732407295,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「立つ」の読み方は何ですか？",
+    "question_my": "「立つ」(ရပ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "すわる",
+        "romaji": "Suwaru",
+        "is_correct": false,
+        "explain_my": "❌ 「すわる」= 「座る」(ထိုင်သည်)။ 「立つ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "たつ",
+        "romaji": "Tatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「立つ」= たつ (ရပ်သည်)။"
+      },
+      {
+        "id": 3,
+        "text": "とまる",
+        "romaji": "Tomaru",
+        "is_correct": false,
+        "explain_my": "❌ 「とまる」= 「止まる」(ရပ်နားသည်)။ 「立つ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "たおれる",
+        "romaji": "Taoeru",
+        "is_correct": false,
+        "explain_my": "❌ 「たおれる」= 「倒れる」(လဲသည်)။ 「立つ」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 立つ = たつ · 座る = すわる · 止まる = とまる · 倒れる = たおれる"
+  },
+  {
+    "id": 1796732407296,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今年」の読み方は何ですか？",
+    "question_my": "「今年」(ဒီနှစ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょねん",
+        "romaji": "Kyonen",
+        "is_correct": false,
+        "explain_my": "❌ 「きょねん」= 「去年」(မနှစ်က)။ 「今年」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "らいねん",
+        "romaji": "Rainen",
+        "is_correct": false,
+        "explain_my": "❌ 「らいねん」= 「来年」(နောက်နှစ်)။ 「今年」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "まいとし",
+        "romaji": "Maitoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「まいとし」= 「毎年」(နှစ်တိုင်း)။ 「今年」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ことし",
+        "romaji": "Kotoshi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今年」= ことし (ဒီနှစ်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今年 = ことし · 去年 = きょねん · 来年 = らいねん · 毎年 = まいとし"
+  },
+  {
+    "id": 1796732407297,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「お金」の読み方は何ですか？",
+    "question_my": "「お金」(ပိုက်ဆံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おかね",
+        "romaji": "Okane",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「お金」= おかね (ပိုက်ဆံ)။"
+      },
+      {
+        "id": 2,
+        "text": "さいふ",
+        "romaji": "Saifu",
+        "is_correct": false,
+        "explain_my": "❌ 「さいふ」= 「財布」(ပိုက်ဆံအိတ်)။ 「お金」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きっぷ",
+        "romaji": "Kippu",
+        "is_correct": false,
+        "explain_my": "❌ 「きっぷ」= 「切符」(လက်မှတ်)။ 「お金」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ねだん",
+        "romaji": "Nedan",
+        "is_correct": false,
+        "explain_my": "❌ 「ねだん」= 「値段」(ဈေးနှုန်း)။ 「お金」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: お金 = おかね · 財布 = さいふ · 切符 = きっぷ · 値段 = ねだん"
+  },
+  {
+    "id": 1796732407298,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「踊る」の読み方は何ですか？",
+    "question_my": "「踊る」(ကသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あそぶ",
+        "romaji": "Asobu",
+        "is_correct": false,
+        "explain_my": "❌ 「あそぶ」= 「遊ぶ」(ကစားသည်)။ 「踊る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "おどる",
+        "romaji": "Odoru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「踊る」= おどる (ကသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "わらう",
+        "romaji": "Warau",
+        "is_correct": false,
+        "explain_my": "❌ 「わらう」= 「笑う」(ရယ်သည်)။ 「踊る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "なく",
+        "romaji": "Naku",
+        "is_correct": false,
+        "explain_my": "❌ 「なく」= 「泣く」(ငိုသည်)။ 「踊る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 踊る = おどる · 遊ぶ = あそぶ · 笑う = わらう · 泣く = なく"
+  },
+  {
+    "id": 1796732407299,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「優しい」の読み方は何ですか？",
+    "question_my": "「優しい」(သဘောကောင်းသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんせつ",
+        "romaji": "Shinsetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しんせつ」= 「親切」(စိတ်ထားကောင်းသော)။ 「優しい」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "きらい",
+        "romaji": "Kirai",
+        "is_correct": false,
+        "explain_my": "❌ 「きらい」= 「嫌い」(မကြိုက်သော)။ 「優しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "やさしい",
+        "romaji": "Yasashii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「優しい」= やさしい (သဘောကောင်းသော)။"
+      },
+      {
+        "id": 4,
+        "text": "すき",
+        "romaji": "Suki",
+        "is_correct": false,
+        "explain_my": "❌ 「すき」= 「好き」(ကြိုက်သော)။ 「優しい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 優しい = やさしい · 親切 = しんせつ · 嫌い = きらい · 好き = すき"
+  },
+  {
+    "id": 1796732407300,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「サッカー」の読み方は何ですか？",
+    "question_my": "「サッカー」(ဘောလုံး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "テニス",
+        "romaji": "Tenisu",
+        "is_correct": false,
+        "explain_my": "❌ 「テニス」= テニス (တင်းနစ်)။ 「サッカー」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "スポーツ",
+        "romaji": "Supootsu",
+        "is_correct": false,
+        "explain_my": "❌ 「スポーツ」= スポーツ (အားကစား)။ 「サッカー」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "うんどう",
+        "romaji": "Undou",
+        "is_correct": false,
+        "explain_my": "❌ 「うんどう」= 「運動」(လေ့ကျင့်ခန်း)။ 「サッカー」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "サッカー",
+        "romaji": "Sakkaa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「サッカー」= サッカー (ဘောလုံး)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: サッカー = サッカー · テニス = テニス · スポーツ = スポーツ · 運動 = うんどう"
+  },
+  {
+    "id": 1796732407301,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「コーヒー」の読み方は何ですか？",
+    "question_my": "「コーヒー」(ကော်ဖီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ジュース",
+        "romaji": "Juusu",
+        "is_correct": false,
+        "explain_my": "❌ 「ジュース」= ジュース (ဖျော်ရည်)။ 「コーヒー」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "コーヒー",
+        "romaji": "Koohii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「コーヒー」= コーヒー (ကော်ဖီ)။"
+      },
+      {
+        "id": 3,
+        "text": "ミルク",
+        "romaji": "Miruku",
+        "is_correct": false,
+        "explain_my": "❌ 「ミルク」= ミルク (နို့)။ 「コーヒー」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ビール",
+        "romaji": "Biiru",
+        "is_correct": false,
+        "explain_my": "❌ 「ビール」= ビール (ဘီယာ)။ 「コーヒー」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: コーヒー = コーヒー · ジュース = ジュース · ミルク = ミルク · ビール = ビール"
+  },
+  {
+    "id": 1796732407302,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「胸」の読み方は何ですか？",
+    "question_my": "「胸」(ရင်ဘတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はら",
+        "romaji": "Hara",
+        "is_correct": false,
+        "explain_my": "❌ 「はら」= 「腹」(ဗိုက်)။ 「胸」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かた",
+        "romaji": "Kata",
+        "is_correct": false,
+        "explain_my": "❌ 「かた」= 「肩」(ပခုံး)။ 「胸」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "むね",
+        "romaji": "Mune",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「胸」= むね (ရင်ဘတ်)။"
+      },
+      {
+        "id": 4,
+        "text": "ひざ",
+        "romaji": "Hiza",
+        "is_correct": false,
+        "explain_my": "❌ 「ひざ」= 「膝」(ဒူး)။ 「胸」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 胸 = むね · 腹 = はら · 肩 = かた · 膝 = ひざ"
+  },
+  {
+    "id": 1796732407303,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「前」の読み方は何ですか？",
+    "question_my": "「前」(ရှေ့) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うしろ",
+        "romaji": "Ushiro",
+        "is_correct": false,
+        "explain_my": "❌ 「うしろ」= 「後ろ」(နောက်)။ 「前」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みぎ",
+        "romaji": "Migi",
+        "is_correct": false,
+        "explain_my": "❌ 「みぎ」= 「右」(ညာ)။ 「前」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ひだり",
+        "romaji": "Hidari",
+        "is_correct": false,
+        "explain_my": "❌ 「ひだり」= 「左」(ဘယ်)။ 「前」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "まえ",
+        "romaji": "Mae",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「前」= まえ (ရှေ့)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 前 = まえ · 後ろ = うしろ · 右 = みぎ · 左 = ひだり"
+  },
+  {
+    "id": 1796732407304,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「紫」の読み方は何ですか？",
+    "question_my": "「紫」(ခရမ်းရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちゃいろ",
+        "romaji": "Chairo",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゃいろ」= 「茶色」(အညိုရောင်)။ 「紫」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "むらさき",
+        "romaji": "Murasaki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「紫」= むらさき (ခရမ်းရောင်)။"
+      },
+      {
+        "id": 3,
+        "text": "はいいろ",
+        "romaji": "Haiiro",
+        "is_correct": false,
+        "explain_my": "❌ 「はいいろ」= 「灰色」(မီးခိုးရောင်)။ 「紫」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ピンク",
+        "romaji": "Pinku",
+        "is_correct": false,
+        "explain_my": "❌ 「ピンク」= ピンク (ပန်းရောင်)။ 「紫」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 紫 = むらさき · 茶色 = ちゃいろ · 灰色 = はいいろ · ピンク = ピンク"
+  },
+  {
+    "id": 1796732407305,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「明日」の読み方は何ですか？",
+    "question_my": "「明日」(မနက်ဖြန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょう",
+        "romaji": "Kyou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょう」= 「今日」(ဒီနေ့)။ 「明日」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "きのう",
+        "romaji": "Kinou",
+        "is_correct": false,
+        "explain_my": "❌ 「きのう」= 「昨日」(မနေ့က)။ 「明日」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あした",
+        "romaji": "Ashita",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「明日」= あした (မနက်ဖြန်)။"
+      },
+      {
+        "id": 4,
+        "text": "あさって",
+        "romaji": "Asatte",
+        "is_correct": false,
+        "explain_my": "❌ 「あさって」= 「明後日」(သဘက်ခါ)။ 「明日」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 明日 = あした · 今日 = きょう · 昨日 = きのう · 明後日 = あさって"
+  }
+]
