@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732601647,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「習う」の読み方は何ですか？",
+    "question_my": "「習う」(သင်ယူသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おしえる",
+        "romaji": "Oshieru",
+        "is_correct": false,
+        "explain_my": "❌ 「おしえる」= 「教える」(သင်ပေးသည်)။ 「習う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ならう",
+        "romaji": "Narau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「習う」= ならう (သင်ယူသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "べんきょう",
+        "romaji": "Benkyou",
+        "is_correct": false,
+        "explain_my": "❌ 「べんきょう」= 「勉強」(စာကျက်ခြင်း)။ 「習う」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おぼえる",
+        "romaji": "Oboeru",
+        "is_correct": false,
+        "explain_my": "❌ 「おぼえる」= 「覚える」(မှတ်မိသည်)။ 「習う」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 習う = ならう · 教える = おしえる · 勉強 = べんきょう · 覚える = おぼえる"
+  },
+  {
+    "id": 1796732601648,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「借りる」の読み方は何ですか？",
+    "question_my": "「借りる」(ငှားသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かす",
+        "romaji": "Kasu",
+        "is_correct": false,
+        "explain_my": "❌ 「かす」= 「貸す」(ချေးငှားပေးသည်)။ 「借りる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かえす",
+        "romaji": "Kaesu",
+        "is_correct": false,
+        "explain_my": "❌ 「かえす」= 「返す」(ပြန်ပေးသည်)။ 「借りる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "もらう",
+        "romaji": "Morau",
+        "is_correct": false,
+        "explain_my": "❌ 「もらう」= もらう (ရသည်)။ 「借りる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かりる",
+        "romaji": "Kariru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「借りる」= かりる (ငှားသည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 借りる = かりる · 貸す = かす · 返す = かえす · もらう = もらう"
+  },
+  {
+    "id": 1796732601649,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「簡単」の読み方は何ですか？",
+    "question_my": "「簡単」(လွယ်ကူသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんたん",
+        "romaji": "Kantan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「簡単」= かんたん (လွယ်ကူသော)။"
+      },
+      {
+        "id": 2,
+        "text": "むずかしい",
+        "romaji": "Muzukashii",
+        "is_correct": false,
+        "explain_my": "❌ 「むずかしい」= 「難しい」(ခက်သော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 3,
+        "text": "じょうぶ",
+        "romaji": "Joubu",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうぶ」= 「丈夫」(ခိုင်ခံ့သော)။ 「簡単」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ひま",
+        "romaji": "Hima",
+        "is_correct": false,
+        "explain_my": "❌ 「ひま」= 「暇」(အားလပ်သော)။ 「簡単」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 簡単 = かんたん · 難しい = むずかしい · 丈夫 = じょうぶ · 暇 = ひま"
+  },
+  {
+    "id": 1796732601650,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「眠い」の読み方は何ですか？",
+    "question_my": "「眠い」(အိပ်ချင်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いたい",
+        "romaji": "Itai",
+        "is_correct": false,
+        "explain_my": "❌ 「いたい」= 「痛い」(နာကျင်သော)။ 「眠い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ねむい",
+        "romaji": "Nemui",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「眠い」= ねむい (အိပ်ချင်သော)။"
+      },
+      {
+        "id": 3,
+        "text": "ただしい",
+        "romaji": "Tadashii",
+        "is_correct": false,
+        "explain_my": "❌ 「ただしい」= 「正しい」(မှန်ကန်သော)။ 「眠い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "はやい",
+        "romaji": "Hayai",
+        "is_correct": false,
+        "explain_my": "❌ 「はやい」= 「速い」(မြန်သော)။ 「眠い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 眠い = ねむい · 痛い = いたい · 正しい = ただしい · 速い = はやい"
+  },
+  {
+    "id": 1796732601651,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「天気」の読み方は何ですか？",
+    "question_my": "「天気」(ရာသီဥတု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きおん",
+        "romaji": "Kion",
+        "is_correct": false,
+        "explain_my": "❌ 「きおん」= 「気温」(အပူချိန်)။ 「天気」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たいふう",
+        "romaji": "Taifuu",
+        "is_correct": false,
+        "explain_my": "❌ 「たいふう」= 「台風」(တိုင်ဖွန်း)။ 「天気」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "てんき",
+        "romaji": "Tenki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「天気」= てんき (ရာသီဥတု)။"
+      },
+      {
+        "id": 4,
+        "text": "よほう",
+        "romaji": "Yohou",
+        "is_correct": false,
+        "explain_my": "❌ 「よほう」= 「予報」(ကြိုတင်ခန့်မှန်းချက်)။ 「天気」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 天気 = てんき · 気温 = きおん · 台風 = たいふう · 予報 = よほう"
+  },
+  {
+    "id": 1796732601652,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「玄関」の読み方は何ですか？",
+    "question_my": "「玄関」(အိမ်ရှေ့ဝင်ပေါက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "にわ",
+        "romaji": "Niwa",
+        "is_correct": false,
+        "explain_my": "❌ 「にわ」= 「庭」(ခြံ)။ 「玄関」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "エレベーター",
+        "romaji": "Erebeetaa",
+        "is_correct": false,
+        "explain_my": "❌ 「エレベーター」= エレベーター (ဓာတ်လှေကား)။ 「玄関」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ろうか",
+        "romaji": "Rouka",
+        "is_correct": false,
+        "explain_my": "❌ 「ろうか」= 「廊下」(စင်္ကြံ)။ 「玄関」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "げんかん",
+        "romaji": "Genkan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「玄関」= げんかん (အိမ်ရှေ့ဝင်ပေါက်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 玄関 = げんかん · 庭 = にわ · エレベーター = エレベーター · 廊下 = ろうか"
+  },
+  {
+    "id": 1796732601653,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「毎週」の読み方は何ですか？",
+    "question_my": "「毎週」(အပတ်တိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まいにち",
+        "romaji": "Mainichi",
+        "is_correct": false,
+        "explain_my": "❌ 「まいにち」= 「毎日」(နေ့တိုင်း)။ 「毎週」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "まいしゅう",
+        "romaji": "Maishuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「毎週」= まいしゅう (အပတ်တိုင်း)။"
+      },
+      {
+        "id": 3,
+        "text": "まいげつ",
+        "romaji": "Maigetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「まいげつ」= 「毎月」(လတိုင်း)။ 「毎週」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "まいとし",
+        "romaji": "Maitoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「まいとし」= 「毎年」(နှစ်တိုင်း)။ 「毎週」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 毎週 = まいしゅう · 毎日 = まいにち · 毎月 = まいげつ · 毎年 = まいとし"
+  },
+  {
+    "id": 1796732601654,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「昼ご飯」の読み方は何ですか？",
+    "question_my": "「昼ご飯」(နေ့လည်စာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あさごはん",
+        "romaji": "Asagohan",
+        "is_correct": false,
+        "explain_my": "❌ 「あさごはん」= 「朝ご飯」(မနက်စာ)။ 「昼ご飯」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ばんごはん",
+        "romaji": "Bangohan",
+        "is_correct": false,
+        "explain_my": "❌ 「ばんごはん」= 「晩ご飯」(ညစာ)။ 「昼ご飯」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ひるごはん",
+        "romaji": "Hirugohan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「昼ご飯」= ひるごはん (နေ့လည်စာ)။"
+      },
+      {
+        "id": 4,
+        "text": "おべんとう",
+        "romaji": "Obentou",
+        "is_correct": false,
+        "explain_my": "❌ 「おべんとう」= 「お弁当」(ထမင်းဘူး)။ 「昼ご飯」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 昼ご飯 = ひるごはん · 朝ご飯 = あさごはん · 晩ご飯 = ばんごはん · お弁当 = おべんとう"
+  },
+  {
+    "id": 1796732601655,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「掃除する」の読み方は何ですか？",
+    "question_my": "「掃除する」(သန့်ရှင်းရေးလုပ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あらう",
+        "romaji": "Arau",
+        "is_correct": false,
+        "explain_my": "❌ 「あらう」= 「洗う」(ဆေးသည်)။ 「掃除する」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "せんたくする",
+        "romaji": "Sentakusuru",
+        "is_correct": false,
+        "explain_my": "❌ 「せんたくする」= 「洗濯する」(အဝတ်လျှော်သည်)။ 「掃除する」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "りょうりする",
+        "romaji": "Ryourisuru",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうりする」= 「料理する」(ချက်ပြုတ်သည်)။ 「掃除する」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "そうじする",
+        "romaji": "Soujisuru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「掃除する」= そうじする (သန့်ရှင်းရေးလုပ်သည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 掃除する = そうじする · 洗う = あらう · 洗濯する = せんたくする · 料理する = りょうりする"
+  },
+  {
+    "id": 1796732601656,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「散歩する」の読み方は何ですか？",
+    "question_my": "「散歩する」(လမ်းလျှောက်ထွက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うんてんする",
+        "romaji": "Untensuru",
+        "is_correct": false,
+        "explain_my": "❌ 「うんてんする」= 「運転する」(ကားမောင်းသည်)။ 「散歩する」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "さんぽする",
+        "romaji": "Sanposuru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「散歩する」= さんぽする (လမ်းလျှောက်ထွက်သည်)။"
+      },
+      {
+        "id": 3,
+        "text": "けっこんする",
+        "romaji": "Kekkonsuru",
+        "is_correct": false,
+        "explain_my": "❌ 「けっこんする」= 「結婚する」(လက်ထပ်သည်)။ 「散歩する」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "りょこうする",
+        "romaji": "Ryokousuru",
+        "is_correct": false,
+        "explain_my": "❌ 「りょこうする」= 「旅行する」(ခရီးသွားသည်)။ 「散歩する」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 散歩する = さんぽする · 運転する = うんてんする · 結婚する = けっこんする · 旅行する = りょこうする"
+  },
+  {
+    "id": 1796732601657,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「おじさん」の読み方は何ですか？",
+    "question_my": "「おじさん」(ဦးလေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おばさん",
+        "romaji": "Obasan",
+        "is_correct": false,
+        "explain_my": "❌ 「おばさん」= おばさん (အဒေါ်)။ 「おじさん」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "おにいさん",
+        "romaji": "Oniisan",
+        "is_correct": false,
+        "explain_my": "❌ 「おにいさん」= 「お兄さん」(အစ်ကို)။ 「おじさん」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "おじさん",
+        "romaji": "Ojisan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「おじさん」= おじさん (ဦးလေး)။"
+      },
+      {
+        "id": 4,
+        "text": "おねえさん",
+        "romaji": "Oneesan",
+        "is_correct": false,
+        "explain_my": "❌ 「おねえさん」= 「お姉さん」(အစ်မ)။ 「おじさん」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: おじさん = おじさん · おばさん = おばさん · お兄さん = おにいさん · お姉さん = おねえさん"
+  }
+]
