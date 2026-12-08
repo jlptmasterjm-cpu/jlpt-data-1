@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732323578,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「忘れる」の読み方は何ですか？",
+    "question_my": "「忘れる」(မေ့သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しる",
+        "romaji": "Shiru",
+        "is_correct": false,
+        "explain_my": "❌ 「しる」= 「知る」(သိသည်)။ 「忘れる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "わすれる",
+        "romaji": "Wasureru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「忘れる」= わすれる (မေ့သည်)။"
+      },
+      {
+        "id": 3,
+        "text": "わかる",
+        "romaji": "Wakaru",
+        "is_correct": false,
+        "explain_my": "❌ 「わかる」= 「分かる」(နားလည်သည်)။ 「忘れる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "おぼえる",
+        "romaji": "Oboeru",
+        "is_correct": false,
+        "explain_my": "❌ 「おぼえる」= 「覚える」(မှတ်မိသည်)။ 「忘れる」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 忘れる = わすれる · 知る = しる · 分かる = わかる · 覚える = おぼえる"
+  },
+  {
+    "id": 1796732323579,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「使う」の読み方は何ですか？",
+    "question_my": "「使う」(သုံးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あける",
+        "romaji": "Akeru",
+        "is_correct": false,
+        "explain_my": "❌ 「あける」= 「開ける」(ဖွင့်သည်)။ 「使う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しめる",
+        "romaji": "Shimeru",
+        "is_correct": false,
+        "explain_my": "❌ 「しめる」= 「閉める」(ပိတ်သည်)။ 「使う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はじめる",
+        "romaji": "Hajimeru",
+        "is_correct": false,
+        "explain_my": "❌ 「はじめる」= 「始める」(စတင်သည်)။ 「使う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "つかう",
+        "romaji": "Tsukau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「使う」= つかう (သုံးသည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 使う = つかう · 開ける = あける · 閉める = しめる · 始める = はじめる"
+  },
+  {
+    "id": 1796732323580,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「会う」の読み方は何ですか？",
+    "question_my": "「会う」(တွေ့သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あう",
+        "romaji": "Au",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「会う」= あう (တွေ့သည်)။"
+      },
+      {
+        "id": 2,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」(လာသည်)။ 「会う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かえる",
+        "romaji": "Kaeru",
+        "is_correct": false,
+        "explain_my": "❌ 「かえる」= 「帰る」(ပြန်သည်)။ 「会う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": false,
+        "explain_my": "❌ 「いく」= 「行く」(သွားသည်)။ 「会う」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 会う = あう · 来る = くる · 帰る = かえる · 行く = いく"
+  },
+  {
+    "id": 1796732323581,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「冷たい」の読み方は何ですか？",
+    "question_my": "「冷たい」(အေးသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あつい",
+        "romaji": "Atsui",
+        "is_correct": false,
+        "explain_my": "❌ 「あつい」= 「熱い」(ပူသော)။ 「冷たい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "つめたい",
+        "romaji": "Tsumetai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「冷たい」= つめたい (အေးသော)။"
+      },
+      {
+        "id": 3,
+        "text": "すずしい",
+        "romaji": "Suzushii",
+        "is_correct": false,
+        "explain_my": "❌ 「すずしい」= 「涼しい」(အေးမြသော)။ 「冷たい」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ぬるい",
+        "romaji": "Nurui",
+        "is_correct": false,
+        "explain_my": "❌ 「ぬるい」= 「温い」(နွေးသော)။ 「冷たい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 冷たい = つめたい · 熱い = あつい · 涼しい = すずしい · 温い = ぬるい"
+  },
+  {
+    "id": 1796732323582,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「嬉しい」の読み方は何ですか？",
+    "question_my": "「嬉しい」(ဝမ်းသာသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かなしい",
+        "romaji": "Kanashii",
+        "is_correct": false,
+        "explain_my": "❌ 「かなしい」= 「悲しい」(ဝမ်းနည်းသော)။ 「嬉しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "こわい",
+        "romaji": "Kowai",
+        "is_correct": false,
+        "explain_my": "❌ 「こわい」= 「怖い」(ကြောက်စရာကောင်းသော)။ 「嬉しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "うれしい",
+        "romaji": "Ureshii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「嬉しい」= うれしい (ဝမ်းသာသော)။"
+      },
+      {
+        "id": 4,
+        "text": "さびしい",
+        "romaji": "Sabishii",
+        "is_correct": false,
+        "explain_my": "❌ 「さびしい」= 「寂しい」(အထီးကျန်သော)။ 「嬉しい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 嬉しい = うれしい · 悲しい = かなしい · 怖い = こわい · 寂しい = さびしい"
+  },
+  {
+    "id": 1796732323583,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「男」の読み方は何ですか？",
+    "question_my": "「男」(ယောက်ျား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おんな",
+        "romaji": "Onna",
+        "is_correct": false,
+        "explain_my": "❌ 「おんな」= 「女」(မိန်းမ)။ 「男」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "こども",
+        "romaji": "Kodomo",
+        "is_correct": false,
+        "explain_my": "❌ 「こども」= 「子供」(ကလေး)။ 「男」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "おじいさん",
+        "romaji": "Ojiisan",
+        "is_correct": false,
+        "explain_my": "❌ 「おじいさん」= おじいさん (အဖိုး)။ 「男」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おとこ",
+        "romaji": "Otoko",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「男」= おとこ (ယောက်ျား)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 男 = おとこ · 女 = おんな · 子供 = こども · おじいさん = おじいさん"
+  },
+  {
+    "id": 1796732323584,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「塩」の読み方は何ですか？",
+    "question_my": "「塩」(ဆား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さとう",
+        "romaji": "Satou",
+        "is_correct": false,
+        "explain_my": "❌ 「さとう」= 「砂糖」(သကြား)။ 「塩」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しお",
+        "romaji": "Shio",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「塩」= しお (ဆား)။"
+      },
+      {
+        "id": 3,
+        "text": "しょうゆ",
+        "romaji": "Shouyu",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうゆ」= しょうゆ (ပဲငံပြာရည်)။ 「塩」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "みそ",
+        "romaji": "Miso",
+        "is_correct": false,
+        "explain_my": "❌ 「みそ」= みそ (မီဆို)။ 「塩」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 塩 = しお · 砂糖 = さとう · しょうゆ = しょうゆ · みそ = みそ"
+  },
+  {
+    "id": 1796732323585,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「橋」の読み方は何ですか？",
+    "question_my": "「橋」(တံတား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みち",
+        "romaji": "Michi",
+        "is_correct": false,
+        "explain_my": "❌ 「みち」= 「道」(လမ်း)။ 「橋」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "みなと",
+        "romaji": "Minato",
+        "is_correct": false,
+        "explain_my": "❌ 「みなと」= 「港」(ဆိပ်ကမ်း)။ 「橋」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はし",
+        "romaji": "Hashi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「橋」= はし (တံတား)။"
+      },
+      {
+        "id": 4,
+        "text": "こうさてん",
+        "romaji": "Kousaten",
+        "is_correct": false,
+        "explain_my": "❌ 「こうさてん」= 「交差点」(လမ်းဆုံ)။ 「橋」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 橋 = はし · 道 = みち · 港 = みなと · 交差点 = こうさてん"
+  },
+  {
+    "id": 1796732323586,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「テレビ」の読み方は何ですか？",
+    "question_my": "「テレビ」(တီဗီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ラジオ",
+        "romaji": "Rajio",
+        "is_correct": false,
+        "explain_my": "❌ 「ラジオ」= ラジオ (ရေဒီယို)။ 「テレビ」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "カメラ",
+        "romaji": "Kamera",
+        "is_correct": false,
+        "explain_my": "❌ 「カメラ」= カメラ (ကင်မရာ)။ 「テレビ」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "コンピューター",
+        "romaji": "Konpyuutaa",
+        "is_correct": false,
+        "explain_my": "❌ 「コンピューター」= コンピューター (ကွန်ပျူတာ)။ 「テレビ」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "テレビ",
+        "romaji": "Terebi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「テレビ」= テレビ (တီဗီ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: テレビ = テレビ · ラジオ = ラジオ · カメラ = カメラ · コンピューター = コンピューター"
+  },
+  {
+    "id": 1796732323587,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「北」の読み方は何ですか？",
+    "question_my": "「北」(မြောက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みなみ",
+        "romaji": "Minami",
+        "is_correct": false,
+        "explain_my": "❌ 「みなみ」= 「南」(တောင်)။ 「北」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "きた",
+        "romaji": "Kita",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「北」= きた (မြောက်)။"
+      },
+      {
+        "id": 3,
+        "text": "ひがし",
+        "romaji": "Higashi",
+        "is_correct": false,
+        "explain_my": "❌ 「ひがし」= 「東」(အရှေ့)။ 「北」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "にし",
+        "romaji": "Nishi",
+        "is_correct": false,
+        "explain_my": "❌ 「にし」= 「西」(အနောက်)။ 「北」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 北 = きた · 南 = みなみ · 東 = ひがし · 西 = にし"
+  },
+  {
+    "id": 1796732323588,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「りんご」の読み方は何ですか？",
+    "question_my": "「りんご」(ပန်းသီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みかん",
+        "romaji": "Mikan",
+        "is_correct": false,
+        "explain_my": "❌ 「みかん」= みかん (လိမ္မော်သီး)။ 「りんご」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "バナナ",
+        "romaji": "Banana",
+        "is_correct": false,
+        "explain_my": "❌ 「バナナ」= バナナ (ငှက်ပျောသီး)။ 「りんご」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "りんご",
+        "romaji": "Ringo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「りんご」= りんご (ပန်းသီး)။"
+      },
+      {
+        "id": 4,
+        "text": "ぶどう",
+        "romaji": "Budou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶどう」= ぶどう (စပျစ်သီး)။ 「りんご」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: りんご = りんご · みかん = みかん · バナナ = バナナ · ぶどう = ぶどう"
+  }
+]
