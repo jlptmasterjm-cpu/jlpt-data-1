@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732801692,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「窓」の読み方は何ですか？",
+    "question_my": "「窓」(ပြတင်းပေါက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ドア",
+        "romaji": "Doa",
+        "is_correct": false,
+        "explain_my": "❌ 「ドア」= ドア (တံခါး)။ 「窓」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "まど",
+        "romaji": "Mado",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「窓」= まど (ပြတင်းပေါက်)။"
+      },
+      {
+        "id": 3,
+        "text": "かべ",
+        "romaji": "Kabe",
+        "is_correct": false,
+        "explain_my": "❌ 「かべ」= 「壁」(နံရံ)။ 「窓」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ゆか",
+        "romaji": "Yuka",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆか」= 「床」(ကြမ်းပြင်)။ 「窓」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 窓 = まど · ドア = ドア · 壁 = かべ · 床 = ゆか"
+  },
+  {
+    "id": 1796732801693,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「出かける」の読み方は何ですか？",
+    "question_my": "「出かける」(အပြင်ထွက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かえる",
+        "romaji": "Kaeru",
+        "is_correct": false,
+        "explain_my": "❌ 「かえる」= 「帰る」(ပြန်သည်)။ 「出かける」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": false,
+        "explain_my": "❌ 「いく」= 「行く」(သွားသည်)။ 「出かける」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」(လာသည်)။ 「出かける」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "でかける",
+        "romaji": "Dekakeru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「出かける」= でかける (အပြင်ထွက်သည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 出かける = でかける · 帰る = かえる · 行く = いく · 来る = くる"
+  },
+  {
+    "id": 1796732801694,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「毎日」の読み方は何ですか？",
+    "question_my": "「毎日」(နေ့တိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まいにち",
+        "romaji": "Mainichi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「毎日」= まいにち (နေ့တိုင်း)။"
+      },
+      {
+        "id": 2,
+        "text": "まいあさ",
+        "romaji": "Maiasa",
+        "is_correct": false,
+        "explain_my": "❌ 「まいあさ」= 「毎朝」(မနက်တိုင်း)။ 「毎日」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "まいばん",
+        "romaji": "Maiban",
+        "is_correct": false,
+        "explain_my": "❌ 「まいばん」= 「毎晩」(ညတိုင်း)။ 「毎日」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "まいしゅう",
+        "romaji": "Maishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「まいしゅう」= 「毎週」(အပတ်တိုင်း)။ 「毎日」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 毎日 = まいにち · 毎朝 = まいあさ · 毎晩 = まいばん · 毎週 = まいしゅう"
+  },
+  {
+    "id": 1796732801695,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「五つ」の読み方は何ですか？",
+    "question_my": "「五つ」(ငါးခု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "むっつ",
+        "romaji": "Muttsu",
+        "is_correct": false,
+        "explain_my": "❌ 「むっつ」= 「六つ」(ခြောက်ခု)။ 「五つ」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いつつ",
+        "romaji": "Itsutsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「五つ」= いつつ (ငါးခု)။"
+      },
+      {
+        "id": 3,
+        "text": "ななつ",
+        "romaji": "Nanatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ななつ」= 「七つ」(ခုနစ်ခု)။ 「五つ」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "やっつ",
+        "romaji": "Yattsu",
+        "is_correct": false,
+        "explain_my": "❌ 「やっつ」= 「八つ」(ရှစ်ခု)။ 「五つ」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 五つ = いつつ · 六つ = むっつ · 七つ = ななつ · 八つ = やっつ"
+  },
+  {
+    "id": 1796732801696,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「五人」の読み方は何ですか？",
+    "question_my": "「五人」(ငါးယောက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ろくにん",
+        "romaji": "Rokunin",
+        "is_correct": false,
+        "explain_my": "❌ 「ろくにん」= 「六人」(ခြောက်ယောက်)။ 「五人」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しちにん",
+        "romaji": "Shichinin",
+        "is_correct": false,
+        "explain_my": "❌ 「しちにん」= 「七人」(ခုနစ်ယောက်)။ 「五人」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ごにん",
+        "romaji": "Gonin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「五人」= ごにん (ငါးယောက်)။"
+      },
+      {
+        "id": 4,
+        "text": "はちにん",
+        "romaji": "Hachinin",
+        "is_correct": false,
+        "explain_my": "❌ 「はちにん」= 「八人」(ရှစ်ယောက်)။ 「五人」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 五人 = ごにん · 六人 = ろくにん · 七人 = しちにん · 八人 = はちにん"
+  },
+  {
+    "id": 1796732801697,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「五月」の読み方は何ですか？",
+    "question_my": "「五月」(မေလ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ろくがつ",
+        "romaji": "Rokugatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ろくがつ」= 「六月」(ဇွန်လ)။ 「五月」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しちがつ",
+        "romaji": "Shichigatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しちがつ」= 「七月」(ဇူလိုင်လ)။ 「五月」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はちがつ",
+        "romaji": "Hachigatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「はちがつ」= 「八月」(ဩဂုတ်လ)။ 「五月」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ごがつ",
+        "romaji": "Gogatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「五月」= ごがつ (မေလ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 五月 = ごがつ · 六月 = ろくがつ · 七月 = しちがつ · 八月 = はちがつ"
+  },
+  {
+    "id": 1796732801698,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「五時」の読み方は何ですか？",
+    "question_my": "「五時」(ငါးနာရီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ろくじ",
+        "romaji": "Rokuji",
+        "is_correct": false,
+        "explain_my": "❌ 「ろくじ」= 「六時」(ခြောက်နာရီ)။ 「五時」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ごじ",
+        "romaji": "Goji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「五時」= ごじ (ငါးနာရီ)။"
+      },
+      {
+        "id": 3,
+        "text": "しちじ",
+        "romaji": "Shichiji",
+        "is_correct": false,
+        "explain_my": "❌ 「しちじ」= 「七時」(ခုနစ်နာရီ)။ 「五時」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はちじ",
+        "romaji": "Hachiji",
+        "is_correct": false,
+        "explain_my": "❌ 「はちじ」= 「八時」(ရှစ်နာရီ)။ 「五時」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 五時 = ごじ · 六時 = ろくじ · 七時 = しちじ · 八時 = はちじ"
+  },
+  {
+    "id": 1796732801699,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「十」の読み方は何ですか？",
+    "question_my": "「十」(ဆယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きゅう",
+        "romaji": "Kyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅう」= 「九」(ကိုး)။ 「十」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "はち",
+        "romaji": "Hachi",
+        "is_correct": false,
+        "explain_my": "❌ 「はち」= 「八」(ရှစ်)။ 「十」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅう",
+        "romaji": "Juu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「十」= じゅう (ဆယ်)။"
+      },
+      {
+        "id": 4,
+        "text": "なな",
+        "romaji": "Nana",
+        "is_correct": false,
+        "explain_my": "❌ 「なな」= 「七」(ခုနစ်)။ 「十」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 十 = じゅう · 九 = きゅう · 八 = はち · 七 = なな"
+  },
+  {
+    "id": 1796732801700,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「百」の読み方は何ですか？",
+    "question_my": "「百」(တစ်ရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せん",
+        "romaji": "Sen",
+        "is_correct": false,
+        "explain_my": "❌ 「せん」= 「千」(တစ်ထောင်)။ 「百」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "まん",
+        "romaji": "Man",
+        "is_correct": false,
+        "explain_my": "❌ 「まん」= 「万」(တစ်သောင်း)။ 「百」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いちまん",
+        "romaji": "Ichiman",
+        "is_correct": false,
+        "explain_my": "❌ 「いちまん」= 「一万」(တစ်သောင်း)။ 「百」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ひゃく",
+        "romaji": "Hyaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「百」= ひゃく (တစ်ရာ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 百 = ひゃく · 千 = せん · 万 = まん · 一万 = いちまん"
+  },
+  {
+    "id": 1796732801701,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「午前」の読み方は何ですか？",
+    "question_my": "「午前」(နံနက်ပိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ごご",
+        "romaji": "Gogo",
+        "is_correct": false,
+        "explain_my": "❌ 「ごご」= 「午後」(နေ့လည်ပိုင်း)။ 「午前」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ごぜん",
+        "romaji": "Gozen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「午前」= ごぜん (နံနက်ပိုင်း)။"
+      },
+      {
+        "id": 3,
+        "text": "ひる",
+        "romaji": "Hiru",
+        "is_correct": false,
+        "explain_my": "❌ 「ひる」= 「昼」(နေ့လည်)။ 「午前」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ゆうがた",
+        "romaji": "Yuugata",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうがた」= 「夕方」(ညနေပိုင်း)။ 「午前」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 午前 = ごぜん · 午後 = ごご · 昼 = ひる · 夕方 = ゆうがた"
+  },
+  {
+    "id": 1796732801702,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「上手」の読み方は何ですか？",
+    "question_my": "「上手」(တော်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へた",
+        "romaji": "Heta",
+        "is_correct": false,
+        "explain_my": "❌ 「へた」= 「下手」(မတော်သော)။ 「上手」နဲ့ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 2,
+        "text": "とくい",
+        "romaji": "Tokui",
+        "is_correct": false,
+        "explain_my": "❌ 「とくい」= 「得意」(ကျွမ်းကျင်သော)။ 「上手」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じょうず",
+        "romaji": "Jouzu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「上手」= じょうず (တော်သော)။"
+      },
+      {
+        "id": 4,
+        "text": "にがて",
+        "romaji": "Nigate",
+        "is_correct": false,
+        "explain_my": "❌ 「にがて」= 「苦手」(အားနည်းသော)။ 「上手」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 上手 = じょうず · 下手 = へた · 得意 = とくい · 苦手 = にがて"
+  }
+]
