@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732048219,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「電車」の読み方は何ですか？",
+    "question_my": "「電車」(ရထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひこうき",
+        "romaji": "Hikouki",
+        "is_correct": false,
+        "explain_my": "❌ 「ひこうき」= 「飛行機」(လေယာဉ်)။ 「電車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "でんしゃ",
+        "romaji": "Densha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「電車」= でんしゃ (ရထား)။ 「電」= でん · 「車」= しゃ။"
+      },
+      {
+        "id": 3,
+        "text": "ふね",
+        "romaji": "Fune",
+        "is_correct": false,
+        "explain_my": "❌ 「ふね」= 「船」(သင်္ဘော)။ 「電車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ちかてつ",
+        "romaji": "Chikatetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちかてつ」= 「地下鉄」(မြေအောက်ရထား)။ 「電車」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 電車 = でんしゃ · 飛行機 = ひこうき · 船 = ふね · 地下鉄 = ちかてつ"
+  },
+  {
+    "id": 1796732048220,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「馬」の読み方は何ですか？",
+    "question_my": "「馬」(မြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うし",
+        "romaji": "Ushi",
+        "is_correct": false,
+        "explain_my": "❌ 「うし」= 「牛」(နွား)။ 「馬」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ぶた",
+        "romaji": "Buta",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶた」= 「豚」(ဝက်)။ 「馬」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "うま",
+        "romaji": "Uma",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「馬」= うま (မြင်း)။"
+      },
+      {
+        "id": 4,
+        "text": "ぞう",
+        "romaji": "Zou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞう」= 「象」(ဆင်)။ 「馬」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 馬 = うま · 牛 = うし · 豚 = ぶた · 象 = ぞう"
+  },
+  {
+    "id": 1796732048221,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「食べる」の読み方は何ですか？",
+    "question_my": "「食べる」(စားသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": false,
+        "explain_my": "❌ 「のむ」= 「飲む」(သောက်သည်)။ 「食べる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "たべる",
+        "romaji": "Taberu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「食べる」= たべる (စားသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": false,
+        "explain_my": "❌ 「かう」= 「買う」(ဝယ်သည်)။ 「食べる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "うる",
+        "romaji": "Uru",
+        "is_correct": false,
+        "explain_my": "❌ 「うる」= 「売る」(ရောင်းသည်)။ 「食べる」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 食べる = たべる · 飲む = のむ · 買う = かう · 売る = うる"
+  },
+  {
+    "id": 1796732048222,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「鼻」の読み方は何ですか？",
+    "question_my": "「鼻」(နှာခေါင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あたま",
+        "romaji": "Atama",
+        "is_correct": false,
+        "explain_my": "❌ 「あたま」= 「頭」(ခေါင်း)။ 「鼻」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かお",
+        "romaji": "Kao",
+        "is_correct": false,
+        "explain_my": "❌ 「かお」= 「顔」(မျက်နှာ)။ 「鼻」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "からだ",
+        "romaji": "Karada",
+        "is_correct": false,
+        "explain_my": "❌ 「からだ」= 「体」(ခန္ဓာကိုယ်)။ 「鼻」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "はな",
+        "romaji": "Hana",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「鼻」= はな (နှာခေါင်း)။ 「花」と ဖတ်ပုံတူပေမယ့် စာလုံးမတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 鼻 = はな · 頭 = あたま · 顔 = かお · 体 = からだ"
+  },
+  {
+    "id": 1796732048223,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「緑」の読み方は何ですか？",
+    "question_my": "「緑」(အစိမ်းရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きいろ",
+        "romaji": "Kiiro",
+        "is_correct": false,
+        "explain_my": "❌ 「きいろ」= 「黄色」(အဝါရောင်)။ 「緑」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みどり",
+        "romaji": "Midori",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「緑」= みどり (အစိမ်းရောင်)။"
+      },
+      {
+        "id": 3,
+        "text": "あか",
+        "romaji": "Aka",
+        "is_correct": false,
+        "explain_my": "❌ 「あか」= 「赤」(အနီရောင်)။ 「緑」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あお",
+        "romaji": "Ao",
+        "is_correct": false,
+        "explain_my": "❌ 「あお」= 「青」(အပြာရောင်)။ 「緑」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 緑 = みどり · 黄色 = きいろ · 赤 = あか · 青 = あお"
+  },
+  {
+    "id": 1796732048224,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「五」の読み方は何ですか？",
+    "question_my": "「五」(ငါး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ろく",
+        "romaji": "Roku",
+        "is_correct": false,
+        "explain_my": "❌ 「ろく」= 「六」(ခြောက်)။ 「五」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "なな",
+        "romaji": "Nana",
+        "is_correct": false,
+        "explain_my": "❌ 「なな」= 「七」(ခုနစ်)။ 「五」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ご",
+        "romaji": "Go",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「五」= ご (ငါး)။"
+      },
+      {
+        "id": 4,
+        "text": "はち",
+        "romaji": "Hachi",
+        "is_correct": false,
+        "explain_my": "❌ 「はち」= 「八」(ရှစ်)။ 「五」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 五 = ご · 六 = ろく · 七 = なな · 八 = はち"
+  },
+  {
+    "id": 1796732048225,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「広い」の読み方は何ですか？",
+    "question_my": "「広い」(ကျယ်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せまい",
+        "romaji": "Semai",
+        "is_correct": false,
+        "explain_my": "❌ 「せまい」= 「狭い」(ကျဉ်းသော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 2,
+        "text": "ひくい",
+        "romaji": "Hikui",
+        "is_correct": false,
+        "explain_my": "❌ 「ひくい」= 「低い」(နိမ့်သော)။ 「広い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "やすい",
+        "romaji": "Yasui",
+        "is_correct": false,
+        "explain_my": "❌ 「やすい」= 「安い」(ဈေးချိုသော)။ 「広い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ひろい",
+        "romaji": "Hiroi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「広い」= ひろい (ကျယ်သော)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 広い = ひろい · 狭い = せまい · 低い = ひくい · 安い = やすい"
+  },
+  {
+    "id": 1796732048226,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「重い」の読み方は何ですか？",
+    "question_my": "「重い」(လေးသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かるい",
+        "romaji": "Karui",
+        "is_correct": false,
+        "explain_my": "❌ 「かるい」= 「軽い」(ပေါ့သော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 2,
+        "text": "おもい",
+        "romaji": "Omoi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「重い」= おもい (လေးသော)။"
+      },
+      {
+        "id": 3,
+        "text": "つよい",
+        "romaji": "Tsuyoi",
+        "is_correct": false,
+        "explain_my": "❌ 「つよい」= 「強い」(သန်မာသော)။ 「重い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "よわい",
+        "romaji": "Yowai",
+        "is_correct": false,
+        "explain_my": "❌ 「よわい」= 「弱い」(အားနည်းသော)။ 「重い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 重い = おもい · 軽い = かるい · 強い = つよい · 弱い = よわい"
+  },
+  {
+    "id": 1796732048227,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「曇り」の読み方は何ですか？",
+    "question_my": "「曇り」(တိမ်ထူသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はれ",
+        "romaji": "Hare",
+        "is_correct": false,
+        "explain_my": "❌ 「はれ」= 「晴れ」(နေသာသော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 2,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「雨」(မိုး)။ 「曇り」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "くもり",
+        "romaji": "Kumori",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「曇り」= くもり (တိမ်ထူသော)။"
+      },
+      {
+        "id": 4,
+        "text": "ゆき",
+        "romaji": "Yuki",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆき」= 「雪」(နှင်း)။ 「曇り」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 曇り = くもり · 晴れ = はれ · 雨 = あめ · 雪 = ゆき"
+  },
+  {
+    "id": 1796732048228,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「図書館」の読み方は何ですか？",
+    "question_my": "「図書館」(စာကြည့်တိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆうびんきょく",
+        "romaji": "Yuubinkyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうびんきょく」= 「郵便局」(စာတိုက်ရုံး)။ 「図書館」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こうえん",
+        "romaji": "Kouen",
+        "is_correct": false,
+        "explain_my": "❌ 「こうえん」= 「公園」(ပန်းခြံ)။ 「図書館」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "としょかん",
+        "romaji": "Toshokan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「図書館」= としょかん (စာကြည့်တိုက်)။ 「図」= と · 「書」= しょ · 「館」= かん။"
+      },
+      {
+        "id": 4,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんこう」= 「銀行」(ဘဏ်)။ 「図書館」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 図書館 = としょかん · 郵便局 = ゆうびんきょく · 公園 = こうえん · 銀行 = ぎんこう"
+  },
+  {
+    "id": 1796732048229,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「弟」の読み方は何ですか？",
+    "question_my": "「弟」(ညီလေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いもうと",
+        "romaji": "Imouto",
+        "is_correct": false,
+        "explain_my": "❌ 「いもうと」= 「妹」(ညီမလေး)။ 「弟」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "あね",
+        "romaji": "Ane",
+        "is_correct": false,
+        "explain_my": "❌ 「あね」= 「姉」(အစ်မ)။ 「弟」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あに",
+        "romaji": "Ani",
+        "is_correct": false,
+        "explain_my": "❌ 「あに」= 「兄」(အစ်ကို)။ 「弟」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "おとうと",
+        "romaji": "Otouto",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「弟」= おとうと (ညီလေး)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 弟 = おとうと · 妹 = いもうと · 姉 = あね · 兄 = あに"
+  }
+]
