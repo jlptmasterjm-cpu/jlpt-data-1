@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732700070,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「私」の読み方は何ですか？",
+    "question_my": "「私」(ကျွန်တော်/ကျွန်မ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あなた",
+        "romaji": "Anata",
+        "is_correct": false,
+        "explain_my": "❌ 「あなた」= あなた (သင်)။ 「私」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "わたし",
+        "romaji": "Watashi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「私」= わたし (ကျွန်တော်/ကျွန်မ)။"
+      },
+      {
+        "id": 3,
+        "text": "かれ",
+        "romaji": "Kare",
+        "is_correct": false,
+        "explain_my": "❌ 「かれ」= 「彼」(သူ - အမျိုးသား)။ 「私」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かのじょ",
+        "romaji": "Kanojo",
+        "is_correct": false,
+        "explain_my": "❌ 「かのじょ」= 「彼女」(သူ - အမျိုးသမီး)။ 「私」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 私 = わたし · あなた = あなた · 彼 = かれ · 彼女 = かのじょ"
+  },
+  {
+    "id": 1796732700071,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「誰」の読み方は何ですか？",
+    "question_my": "「誰」(ဘယ်သူ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "なに",
+        "romaji": "Nani",
+        "is_correct": false,
+        "explain_my": "❌ 「なに」= 「何」(ဘာ)။ 「誰」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "いつ",
+        "romaji": "Itsu",
+        "is_correct": false,
+        "explain_my": "❌ 「いつ」= 「何時」(ဘယ်အချိန်)။ 「誰」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "どこ",
+        "romaji": "Doko",
+        "is_correct": false,
+        "explain_my": "❌ 「どこ」= 「何処」(ဘယ်နေရာ)။ 「誰」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "だれ",
+        "romaji": "Dare",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「誰」= だれ (ဘယ်သူ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 誰 = だれ · 何 = なに · 何時 = いつ · 何処 = どこ"
+  },
+  {
+    "id": 1796732700072,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「一つ」の読み方は何ですか？",
+    "question_my": "「一つ」(တစ်ခု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひとつ",
+        "romaji": "Hitotsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「一つ」= ひとつ (တစ်ခု)။"
+      },
+      {
+        "id": 2,
+        "text": "ふたつ",
+        "romaji": "Futatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ふたつ」= 「二つ」(နှစ်ခု)။ 「一つ」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "みっつ",
+        "romaji": "Mittsu",
+        "is_correct": false,
+        "explain_my": "❌ 「みっつ」= 「三つ」(သုံးခု)။ 「一つ」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "よっつ",
+        "romaji": "Yottsu",
+        "is_correct": false,
+        "explain_my": "❌ 「よっつ」= 「四つ」(လေးခု)။ 「一つ」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 一つ = ひとつ · 二つ = ふたつ · 三つ = みっつ · 四つ = よっつ"
+  },
+  {
+    "id": 1796732700073,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「一人」の読み方は何ですか？",
+    "question_my": "「一人」(တစ်ယောက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふたり",
+        "romaji": "Futari",
+        "is_correct": false,
+        "explain_my": "❌ 「ふたり」= 「二人」(နှစ်ယောက်)။ 「一人」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ひとり",
+        "romaji": "Hitori",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「一人」= ひとり (တစ်ယောက်)။"
+      },
+      {
+        "id": 3,
+        "text": "さんにん",
+        "romaji": "Sannin",
+        "is_correct": false,
+        "explain_my": "❌ 「さんにん」= 「三人」(သုံးယောက်)။ 「一人」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "よにん",
+        "romaji": "Yonin",
+        "is_correct": false,
+        "explain_my": "❌ 「よにん」= 「四人」(လေးယောက်)။ 「一人」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 一人 = ひとり · 二人 = ふたり · 三人 = さんにん · 四人 = よにん"
+  },
+  {
+    "id": 1796732700074,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「一月」の読み方は何ですか？",
+    "question_my": "「一月」(ဇန်နဝါရီလ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "にがつ",
+        "romaji": "Nigatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「にがつ」= 「二月」(ဖေဖော်ဝါရီလ)။ 「一月」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "さんがつ",
+        "romaji": "Sangatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「さんがつ」= 「三月」(မတ်လ)။ 「一月」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いちがつ",
+        "romaji": "Ichigatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「一月」= いちがつ (ဇန်နဝါရီလ)။"
+      },
+      {
+        "id": 4,
+        "text": "しがつ",
+        "romaji": "Shigatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しがつ」= 「四月」(ဧပြီလ)။ 「一月」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 一月 = いちがつ · 二月 = にがつ · 三月 = さんがつ · 四月 = しがつ"
+  },
+  {
+    "id": 1796732700075,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「一時」の読み方は何ですか？",
+    "question_my": "「一時」(တစ်နာရီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "にじ",
+        "romaji": "Niji",
+        "is_correct": false,
+        "explain_my": "❌ 「にじ」= 「二時」(နှစ်နာရီ)။ 「一時」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "さんじ",
+        "romaji": "Sanji",
+        "is_correct": false,
+        "explain_my": "❌ 「さんじ」= 「三時」(သုံးနာရီ)။ 「一時」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よじ",
+        "romaji": "Yoji",
+        "is_correct": false,
+        "explain_my": "❌ 「よじ」= 「四時」(လေးနာရီ)။ 「一時」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "いちじ",
+        "romaji": "Ichiji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「一時」= いちじ (တစ်နာရီ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 一時 = いちじ · 二時 = にじ · 三時 = さんじ · 四時 = よじ"
+  },
+  {
+    "id": 1796732700076,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「辞める」の読み方は何ですか？",
+    "question_my": "「辞める」(အလုပ်ထွက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おわる",
+        "romaji": "Owaru",
+        "is_correct": false,
+        "explain_my": "❌ 「おわる」= 「終わる」(ပြီးဆုံးသည်)။ 「辞める」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "やめる",
+        "romaji": "Yameru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「辞める」= やめる (အလုပ်ထွက်သည်)။"
+      },
+      {
+        "id": 3,
+        "text": "はじめる",
+        "romaji": "Hajimeru",
+        "is_correct": false,
+        "explain_my": "❌ 「はじめる」= 「始める」(စတင်သည်)။ 「辞める」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "とめる",
+        "romaji": "Tomeru",
+        "is_correct": false,
+        "explain_my": "❌ 「とめる」= 「止める」(ရပ်တန့်စေသည်)။ 「辞める」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 辞める = やめる · 終わる = おわる · 始める = はじめる · 止める = とめる"
+  },
+  {
+    "id": 1796732700077,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「温かい」の読み方は何ですか？",
+    "question_my": "「温かい」(နွေးသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つめたい",
+        "romaji": "Tsumetai",
+        "is_correct": false,
+        "explain_my": "❌ 「つめたい」= 「冷たい」(အေးသော)။ 「温かい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "あつい",
+        "romaji": "Atsui",
+        "is_correct": false,
+        "explain_my": "❌ 「あつい」= 「熱い」(ပူသော)။ 「温かい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あたたかい",
+        "romaji": "Atatakai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「温かい」= あたたかい (နွေးသော)။"
+      },
+      {
+        "id": 4,
+        "text": "すずしい",
+        "romaji": "Suzushii",
+        "is_correct": false,
+        "explain_my": "❌ 「すずしい」= 「涼しい」(အေးမြသော)။ 「温かい」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 温かい = あたたかい · 冷たい = つめたい · 熱い = あつい · 涼しい = すずしい"
+  },
+  {
+    "id": 1796732700078,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「お菓子」の読み方は何ですか？",
+    "question_my": "「お菓子」(မုန့်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「飴」(သကြားလုံး)။ 「お菓子」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ガム",
+        "romaji": "Gamu",
+        "is_correct": false,
+        "explain_my": "❌ 「ガム」= ガム (ပီကေ)။ 「お菓子」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "プリン",
+        "romaji": "Purin",
+        "is_correct": false,
+        "explain_my": "❌ 「プリン」= プリン (ပူတင်း)။ 「お菓子」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おかし",
+        "romaji": "Okashi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「お菓子」= おかし (မုန့်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: お菓子 = おかし · 飴 = あめ · ガム = ガム · プリン = プリン"
+  },
+  {
+    "id": 1796732700079,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「本棚」の読み方は何ですか？",
+    "question_my": "「本棚」(စာအုပ်စင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": false,
+        "explain_my": "❌ 「つくえ」= 「机」(စားပွဲ)။ 「本棚」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ほんだな",
+        "romaji": "Hondana",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「本棚」= ほんだな (စာအုပ်စင်)။"
+      },
+      {
+        "id": 3,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": false,
+        "explain_my": "❌ 「いす」= 「椅子」(ထိုင်ခုံ)။ 「本棚」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ベッド",
+        "romaji": "Beddo",
+        "is_correct": false,
+        "explain_my": "❌ 「ベッド」= ベッド (ကုတင်)။ 「本棚」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 本棚 = ほんだな · 机 = つくえ · 椅子 = いす · ベッド = ベッド"
+  },
+  {
+    "id": 1796732700080,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「空港」の読み方は何ですか？",
+    "question_my": "「空港」(လေဆိပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "バス",
+        "romaji": "Basu",
+        "is_correct": false,
+        "explain_my": "❌ 「バス」= バス (ဘတ်စ်ကား)။ 「空港」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "タクシー",
+        "romaji": "Takushii",
+        "is_correct": false,
+        "explain_my": "❌ 「タクシー」= タクシー (တက္ကစီ)။ 「空港」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "くうこう",
+        "romaji": "Kuukou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「空港」= くうこう (လေဆိပ်)။"
+      },
+      {
+        "id": 4,
+        "text": "しんかんせん",
+        "romaji": "Shinkansen",
+        "is_correct": false,
+        "explain_my": "❌ 「しんかんせん」= 「新幹線」(ရှင်ကန်ဆန်ရထား)။ 「空港」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 空港 = くうこう · バス = バス · タクシー = タクシー · 新幹線 = しんかんせん"
+  }
+]
