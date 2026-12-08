@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732246229,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「泳ぐ」の読み方は何ですか？",
+    "question_my": "「泳ぐ」(ရေကူးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": false,
+        "explain_my": "❌ 「はしる」= 「走る」(ပြေးသည်)။ 「泳ぐ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "およぐ",
+        "romaji": "Oyogu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「泳ぐ」= およぐ (ရေကူးသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」(လမ်းလျှောက်သည်)။ 「泳ぐ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "うたう",
+        "romaji": "Utau",
+        "is_correct": false,
+        "explain_my": "❌ 「うたう」= 「歌う」(သီချင်းဆိုသည်)။ 「泳ぐ」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 泳ぐ = およぐ · 走る = はしる · 歩く = あるく · 歌う = うたう"
+  },
+  {
+    "id": 1796732246230,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「入る」の読み方は何ですか？",
+    "question_my": "「入る」(ဝင်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でる",
+        "romaji": "Deru",
+        "is_correct": false,
+        "explain_my": "❌ 「でる」= 「出る」(ထွက်သည်)။ 「入る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "のる",
+        "romaji": "Noru",
+        "is_correct": false,
+        "explain_my": "❌ 「のる」= 「乗る」(စီးသည်)။ 「入る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "おりる",
+        "romaji": "Oriru",
+        "is_correct": false,
+        "explain_my": "❌ 「おりる」= 「降りる」(ဆင်းသည်)။ 「入る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "はいる",
+        "romaji": "Hairu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「入る」= はいる (ဝင်သည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 入る = はいる · 出る = でる · 乗る = のる · 降りる = おりる"
+  },
+  {
+    "id": 1796732246231,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「甘い」の読み方は何ですか？",
+    "question_my": "「甘い」(ချိုသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あまい",
+        "romaji": "Amai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「甘い」= あまい (ချိုသော)။"
+      },
+      {
+        "id": 2,
+        "text": "からい",
+        "romaji": "Karai",
+        "is_correct": false,
+        "explain_my": "❌ 「からい」= 「辛い」(စပ်သော)။ 「甘い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "にがい",
+        "romaji": "Nigai",
+        "is_correct": false,
+        "explain_my": "❌ 「にがい」= 「苦い」(ခါးသော)။ 「甘い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "おいしい",
+        "romaji": "Oishii",
+        "is_correct": false,
+        "explain_my": "❌ 「おいしい」= 「美味しい」(အရသာရှိသော)။ 「甘い」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 甘い = あまい · 辛い = からい · 苦い = にがい · 美味しい = おいしい"
+  },
+  {
+    "id": 1796732246232,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「近い」の読み方は何ですか？",
+    "question_my": "「近い」(နီးသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とおい",
+        "romaji": "Tooi",
+        "is_correct": false,
+        "explain_my": "❌ 「とおい」= 「遠い」(ဝေးသော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 2,
+        "text": "ちかい",
+        "romaji": "Chikai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「近い」= ちかい (နီးသော)။"
+      },
+      {
+        "id": 3,
+        "text": "おおい",
+        "romaji": "Ooi",
+        "is_correct": false,
+        "explain_my": "❌ 「おおい」= 「多い」(များသော)။ 「近い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "すくない",
+        "romaji": "Sukunai",
+        "is_correct": false,
+        "explain_my": "❌ 「すくない」= 「少ない」(နည်းသော)။ 「近い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 近い = ちかい · 遠い = とおい · 多い = おおい · 少ない = すくない"
+  },
+  {
+    "id": 1796732246233,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「卵」の読み方は何ですか？",
+    "question_my": "「卵」(ကြက်ဥ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ごはん",
+        "romaji": "Gohan",
+        "is_correct": false,
+        "explain_my": "❌ 「ごはん」= 「ご飯」(ထမင်း)။ 「卵」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "おちゃ",
+        "romaji": "Ocha",
+        "is_correct": false,
+        "explain_my": "❌ 「おちゃ」= 「お茶」(လက်ဖက်ရည်)။ 「卵」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "たまご",
+        "romaji": "Tamago",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「卵」= たまご (ကြက်ဥ)။"
+      },
+      {
+        "id": 4,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": false,
+        "explain_my": "❌ 「パン」= パン (ပေါင်မုန့်)။ 「卵」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 卵 = たまご · ご飯 = ごはん · お茶 = おちゃ · パン = パン"
+  },
+  {
+    "id": 1796732246234,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「部屋」の読み方は何ですか？",
+    "question_my": "「部屋」(အခန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょうしつ",
+        "romaji": "Kyoushitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうしつ」= 「教室」(စာသင်ခန်း)။ 「部屋」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "だいどころ",
+        "romaji": "Daidokoro",
+        "is_correct": false,
+        "explain_my": "❌ 「だいどころ」= 「台所」(မီးဖိုချောင်)။ 「部屋」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "トイレ",
+        "romaji": "Toire",
+        "is_correct": false,
+        "explain_my": "❌ 「トイレ」= トイレ (အိမ်သာ)။ 「部屋」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "へや",
+        "romaji": "Heya",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「部屋」= へや (အခန်း)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 部屋 = へや · 教室 = きょうしつ · 台所 = だいどころ · トイレ = トイレ"
+  },
+  {
+    "id": 1796732246235,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「草」の読み方は何ですか？",
+    "question_my": "「草」(မြက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "むし",
+        "romaji": "Mushi",
+        "is_correct": false,
+        "explain_my": "❌ 「むし」= 「虫」(အင်းဆက်)။ 「草」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くさ",
+        "romaji": "Kusa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「草」= くさ (မြက်)။"
+      },
+      {
+        "id": 3,
+        "text": "き",
+        "romaji": "Ki",
+        "is_correct": false,
+        "explain_my": "❌ 「き」= 「木」(သစ်ပင်)။ 「草」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "いし",
+        "romaji": "Ishi",
+        "is_correct": false,
+        "explain_my": "❌ 「いし」= 「石」(ကျောက်)။ 「草」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 草 = くさ · 虫 = むし · 木 = き · 石 = いし"
+  },
+  {
+    "id": 1796732246236,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「鉛筆」の読み方は何ですか？",
+    "question_my": "「鉛筆」(ခဲတံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ノート",
+        "romaji": "Nooto",
+        "is_correct": false,
+        "explain_my": "❌ 「ノート」= ノート (မှတ်စုစာအုပ်)။ 「鉛筆」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しゃしん",
+        "romaji": "Shashin",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃしん」= 「写真」(ဓာတ်ပုံ)။ 「鉛筆」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "えんぴつ",
+        "romaji": "Enpitsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「鉛筆」= えんぴつ (ခဲတံ)။ 「鉛」= えん · 「筆」= ぴつ။"
+      },
+      {
+        "id": 4,
+        "text": "かばん",
+        "romaji": "Kaban",
+        "is_correct": false,
+        "explain_my": "❌ 「かばん」= かばん (လွယ်အိတ်)။ 「鉛筆」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 鉛筆 = えんぴつ · ノート = ノート · 写真 = しゃしん · かばん = かばん"
+  },
+  {
+    "id": 1796732246237,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「万」の読み方は何ですか？",
+    "question_my": "「万」(တစ်သောင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えん",
+        "romaji": "En",
+        "is_correct": false,
+        "explain_my": "❌ 「えん」= 「円」(ယန်း)။ 「万」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "れい",
+        "romaji": "Rei",
+        "is_correct": false,
+        "explain_my": "❌ 「れい」= 「零」(သုည)။ 「万」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はん",
+        "romaji": "Han",
+        "is_correct": false,
+        "explain_my": "❌ 「はん」= 「半」(တစ်ဝက်)။ 「万」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "まん",
+        "romaji": "Man",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「万」= まん (တစ်သောင်း)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 万 = まん · 円 = えん · 零 = れい · 半 = はん"
+  },
+  {
+    "id": 1796732246238,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「静か」の読み方は何ですか？",
+    "question_my": "「静か」(တိတ်ဆိတ်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "げんき",
+        "romaji": "Genki",
+        "is_correct": false,
+        "explain_my": "❌ 「げんき」= 「元気」(ကျန်းမာသော)။ 「静か」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しずか",
+        "romaji": "Shizuka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「静か」= しずか (တိတ်ဆိတ်သော)။"
+      },
+      {
+        "id": 3,
+        "text": "ゆうめい",
+        "romaji": "Yuumei",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうめい」= 「有名」(နာမည်ကြီးသော)။ 「静か」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "きれい",
+        "romaji": "Kirei",
+        "is_correct": false,
+        "explain_my": "❌ 「きれい」= きれい (လှသော)။ 「静か」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 静か = しずか · 元気 = げんき · 有名 = ゆうめい · きれい = きれい"
+  },
+  {
+    "id": 1796732246239,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「仕事」の読み方は何ですか？",
+    "question_my": "「仕事」(အလုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅくだい",
+        "romaji": "Shukudai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくだい」= 「宿題」(အိမ်စာ)။ 「仕事」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅぎょう",
+        "romaji": "Jugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅぎょう」= 「授業」(သင်ခန်းစာ)။ 「仕事」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しごと",
+        "romaji": "Shigoto",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「仕事」= しごと (အလုပ်)။ 「仕」= し · 「事」= ごと။"
+      },
+      {
+        "id": 4,
+        "text": "しけん",
+        "romaji": "Shiken",
+        "is_correct": false,
+        "explain_my": "❌ 「しけん」= 「試験」(စာမေးပွဲ)။ 「仕事」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 仕事 = しごと · 宿題 = しゅくだい · 授業 = じゅぎょう · 試験 = しけん"
+  }
+]
