@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732500481,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「探す」の読み方は何ですか？",
+    "question_my": "「探す」(ရှာသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みつける",
+        "romaji": "Mitsukeru",
+        "is_correct": false,
+        "explain_my": "❌ 「みつける」= 「見つける」(ရှာတွေ့သည်)။ 「探す」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "さがす",
+        "romaji": "Sagasu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「探す」= さがす (ရှာသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "かえす",
+        "romaji": "Kaesu",
+        "is_correct": false,
+        "explain_my": "❌ 「かえす」= 「返す」(ပြန်ပေးသည်)။ 「探す」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かす",
+        "romaji": "Kasu",
+        "is_correct": false,
+        "explain_my": "❌ 「かす」= 「貸す」(ချေးငှားသည်)။ 「探す」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 探す = さがす · 見つける = みつける · 返す = かえす · 貸す = かす"
+  },
+  {
+    "id": 1796732500482,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「呼ぶ」の読み方は何ですか？",
+    "question_my": "「呼ぶ」(ခေါ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こたえる",
+        "romaji": "Kotaeru",
+        "is_correct": false,
+        "explain_my": "❌ 「こたえる」= 「答える」(ဖြေသည်)။ 「呼ぶ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "いう",
+        "romaji": "Iu",
+        "is_correct": false,
+        "explain_my": "❌ 「いう」= 「言う」(ပြောသည်)။ 「呼ぶ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かく",
+        "romaji": "Kaku",
+        "is_correct": false,
+        "explain_my": "❌ 「かく」= 「書く」(ရေးသည်)။ 「呼ぶ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "よぶ",
+        "romaji": "Yobu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「呼ぶ」= よぶ (ခေါ်သည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 呼ぶ = よぶ · 答える = こたえる · 言う = いう · 書く = かく"
+  },
+  {
+    "id": 1796732500483,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「危ない」の読み方は何ですか？",
+    "question_my": "「危ない」(အန္တရာယ်ရှိသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あぶない",
+        "romaji": "Abunai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「危ない」= あぶない (အန္တရာယ်ရှိသော)။"
+      },
+      {
+        "id": 2,
+        "text": "あんぜん",
+        "romaji": "Anzen",
+        "is_correct": false,
+        "explain_my": "❌ 「あんぜん」= 「安全」(လုံခြုံသော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 3,
+        "text": "たいせつ",
+        "romaji": "Taisetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「たいせつ」= 「大切」(အရေးကြီးသော)။ 「危ない」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "べんり",
+        "romaji": "Benri",
+        "is_correct": false,
+        "explain_my": "❌ 「べんり」= 「便利」(အဆင်ပြေသော)။ 「危ない」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 危ない = あぶない · 安全 = あんぜん · 大切 = たいせつ · 便利 = べんり"
+  },
+  {
+    "id": 1796732500484,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「面白い」の読み方は何ですか？",
+    "question_my": "「面白い」(စိတ်ဝင်စားစရာကောင်းသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つまらない",
+        "romaji": "Tsumaranai",
+        "is_correct": false,
+        "explain_my": "❌ 「つまらない」= つまらない (ငြီးငွေ့စရာကောင်းသော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 2,
+        "text": "おもしろい",
+        "romaji": "Omoshiroi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「面白い」= おもしろい (စိတ်ဝင်စားစရာကောင်းသော)။"
+      },
+      {
+        "id": 3,
+        "text": "すごい",
+        "romaji": "Sugoi",
+        "is_correct": false,
+        "explain_my": "❌ 「すごい」= すごい (အံ့ဩစရာကောင်းသော)။ 「面白い」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かわいい",
+        "romaji": "Kawaii",
+        "is_correct": false,
+        "explain_my": "❌ 「かわいい」= かわいい (ချစ်စရာကောင်းသော)။ 「面白い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 面白い = おもしろい · つまらない = つまらない · すごい = すごい · かわいい = かわいい"
+  },
+  {
+    "id": 1796732500485,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「蛇」の読み方は何ですか？",
+    "question_my": "「蛇」(မြွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さる",
+        "romaji": "Saru",
+        "is_correct": false,
+        "explain_my": "❌ 「さる」= 「猿」(မျောက်)။ 「蛇」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くま",
+        "romaji": "Kuma",
+        "is_correct": false,
+        "explain_my": "❌ 「くま」= 「熊」(ဝက်ဝံ)။ 「蛇」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "へび",
+        "romaji": "Hebi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「蛇」= へび (မြွေ)။"
+      },
+      {
+        "id": 4,
+        "text": "うさぎ",
+        "romaji": "Usagi",
+        "is_correct": false,
+        "explain_my": "❌ 「うさぎ」= 「兎」(ယုန်)။ 「蛇」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 蛇 = へび · 猿 = さる · 熊 = くま · 兎 = うさぎ"
+  },
+  {
+    "id": 1796732500487,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「音楽」の読み方は何ですか？",
+    "question_my": "「音楽」(ဂီတ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えいが",
+        "romaji": "Eiga",
+        "is_correct": false,
+        "explain_my": "❌ 「えいが」= 「映画」(ရုပ်ရှင်)။ 「音楽」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ゲーム",
+        "romaji": "Geemu",
+        "is_correct": false,
+        "explain_my": "❌ 「ゲーム」= ゲーム (ဂိမ်း)။ 「音楽」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "コンサート",
+        "romaji": "Konsaato",
+        "is_correct": false,
+        "explain_my": "❌ 「コンサート」= コンサート (ဖျော်ဖြေပွဲ)။ 「音楽」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おんがく",
+        "romaji": "Ongaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「音楽」= おんがく (ဂီတ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 音楽 = おんがく · 映画 = えいが · ゲーム = ゲーム · コンサート = コンサート"
+  },
+  {
+    "id": 1796732500488,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「チョコレート」の読み方は何ですか？",
+    "question_my": "「チョコレート」(ချောကလက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "アイスクリーム",
+        "romaji": "Aisukuriimu",
+        "is_correct": false,
+        "explain_my": "❌ 「アイスクリーム」= アイスクリーム (ရေခဲမုန့်)။ 「チョコレート」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "チョコレート",
+        "romaji": "Chokoreeto",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「チョコレート」= チョコレート (ချောကလက်)။"
+      },
+      {
+        "id": 3,
+        "text": "ケーキ",
+        "romaji": "Keeki",
+        "is_correct": false,
+        "explain_my": "❌ 「ケーキ」= ケーキ (ကိတ်)။ 「チョコレート」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "クッキー",
+        "romaji": "Kukkii",
+        "is_correct": false,
+        "explain_my": "❌ 「クッキー」= クッキー (ကွတ်ကီး)။ 「チョコレート」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: チョコレート = チョコレート · アイスクリーム = アイスクリーム · ケーキ = ケーキ · クッキー = クッキー"
+  },
+  {
+    "id": 1796732500489,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「世界」の読み方は何ですか？",
+    "question_my": "「世界」(ကမ္ဘာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がいこく",
+        "romaji": "Gaikoku",
+        "is_correct": false,
+        "explain_my": "❌ 「がいこく」= 「外国」(နိုင်ငံခြား)။ 「世界」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "アメリカ",
+        "romaji": "Amerika",
+        "is_correct": false,
+        "explain_my": "❌ 「アメリカ」= アメリカ (အမေရိက)။ 「世界」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "せかい",
+        "romaji": "Sekai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「世界」= せかい (ကမ္ဘာ)။"
+      },
+      {
+        "id": 4,
+        "text": "イギリス",
+        "romaji": "Igirisu",
+        "is_correct": false,
+        "explain_my": "❌ 「イギリス」= イギリス (အင်္ဂလန်)။ 「世界」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 世界 = せかい · 外国 = がいこく · アメリカ = アメリカ · イギリス = イギリス"
+  },
+  {
+    "id": 1796732500490,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「家族」の読み方は何ですか？",
+    "question_my": "「家族」(မိသားစု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りょうしん",
+        "romaji": "Ryoushin",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうしん」= 「両親」(မိဘနှစ်ပါး)။ 「家族」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おばあさん",
+        "romaji": "Obaasan",
+        "is_correct": false,
+        "explain_my": "❌ 「おばあさん」= おばあさん (အဖွား)။ 「家族」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ふうふ",
+        "romaji": "Fuufu",
+        "is_correct": false,
+        "explain_my": "❌ 「ふうふ」= 「夫婦」(လင်မယား)။ 「家族」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かぞく",
+        "romaji": "Kazoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「家族」= かぞく (မိသားစု)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 家族 = かぞく · 両親 = りょうしん · おばあさん = おばあさん · 夫婦 = ふうふ"
+  },
+  {
+    "id": 1796732500491,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「時間」の読み方は何ですか？",
+    "question_my": "「時間」(အချိန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふん",
+        "romaji": "Fun",
+        "is_correct": false,
+        "explain_my": "❌ 「ふん」= 「分」(မိနစ်)။ 「時間」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じかん",
+        "romaji": "Jikan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「時間」= じかん (အချိန်)။"
+      },
+      {
+        "id": 3,
+        "text": "びょう",
+        "romaji": "Byou",
+        "is_correct": false,
+        "explain_my": "❌ 「びょう」= 「秒」(စက္ကန့်)။ 「時間」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅう",
+        "romaji": "Shuu",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅう」= 「週」(ရက်သတ္တပတ်)။ 「時間」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 時間 = じかん · 分 = ふん · 秒 = びょう · 週 = しゅう"
+  },
+  {
+    "id": 1796732500492,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「歯」の読み方は何ですか？",
+    "question_my": "「歯」(သွား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "した",
+        "romaji": "Shita",
+        "is_correct": false,
+        "explain_my": "❌ 「した」= 「舌」(လျှာ)။ 「歯」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "つめ",
+        "romaji": "Tsume",
+        "is_correct": false,
+        "explain_my": "❌ 「つめ」= 「爪」(လက်သည်း)။ 「歯」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "は",
+        "romaji": "Ha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「歯」= は (သွား)။"
+      },
+      {
+        "id": 4,
+        "text": "ひげ",
+        "romaji": "Hige",
+        "is_correct": false,
+        "explain_my": "❌ 「ひげ」= ひげ (မုတ်ဆိတ်)။ 「歯」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 歯 = は · 舌 = した · 爪 = つめ · ひげ = ひげ"
+  }
+]
