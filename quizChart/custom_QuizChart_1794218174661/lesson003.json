@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796732159846,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今」の読み方は何ですか？",
+    "question_my": "「今」(အခု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ごぜん",
+        "romaji": "Gozen",
+        "is_correct": false,
+        "explain_my": "❌ 「ごぜん」= 「午前」(နံနက်ပိုင်း)။ 「今」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "いま",
+        "romaji": "Ima",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今」= いま (အခု)။"
+      },
+      {
+        "id": 3,
+        "text": "ごご",
+        "romaji": "Gogo",
+        "is_correct": false,
+        "explain_my": "❌ 「ごご」= 「午後」(နေ့လည်ပိုင်း)။ 「今」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆうがた",
+        "romaji": "Yuugata",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうがた」= 「夕方」(ညနေခင်း)။ 「今」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今 = いま · 午前 = ごぜん · 午後 = ごご · 夕方 = ゆうがた"
+  },
+  {
+    "id": 1796732159847,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「九」の読み方は何ですか？",
+    "question_my": "「九」(ကိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひゃく",
+        "romaji": "Hyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「ひゃく」= 「百」(တစ်ရာ)။ 「九」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "じゅう",
+        "romaji": "Juu",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅう」= 「十」(ဆယ်)။ 「九」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "せん",
+        "romaji": "Sen",
+        "is_correct": false,
+        "explain_my": "❌ 「せん」= 「千」(တစ်ထောင်)။ 「九」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "きゅう",
+        "romaji": "Kyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「九」= きゅう (ကိုး)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 九 = きゅう · 十 = じゅう · 百 = ひゃく · 千 = せん"
+  },
+  {
+    "id": 1796732159848,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「明るい」の読み方は何ですか？",
+    "question_my": "「明るい」(လင်းသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あかるい",
+        "romaji": "Akarui",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「明るい」= あかるい (လင်းသော)။"
+      },
+      {
+        "id": 2,
+        "text": "くらい",
+        "romaji": "Kurai",
+        "is_correct": false,
+        "explain_my": "❌ 「くらい」= 「暗い」(မှောင်သော)။ ဆန့်ကျင်ဘက်။"
+      },
+      {
+        "id": 3,
+        "text": "あつい",
+        "romaji": "Atsui",
+        "is_correct": false,
+        "explain_my": "❌ 「あつい」= 「暑い」(ပူသော)။ 「明るい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "さむい",
+        "romaji": "Samui",
+        "is_correct": false,
+        "explain_my": "❌ 「さむい」= 「寒い」(ချမ်းသော)။ 「明るい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 明るい = あかるい · 暗い = くらい · 暑い = あつい · 寒い = さむい"
+  },
+  {
+    "id": 1796732159849,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「短い」の読み方は何ですか？",
+    "question_my": "「短い」(တိုသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふとい",
+        "romaji": "Futoi",
+        "is_correct": false,
+        "explain_my": "❌ 「ふとい」= 「太い」(ထူသော)။ 「短い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みじかい",
+        "romaji": "Mijikai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「短い」= みじかい (တိုသော)။"
+      },
+      {
+        "id": 3,
+        "text": "ほそい",
+        "romaji": "Hosoi",
+        "is_correct": false,
+        "explain_my": "❌ 「ほそい」= 「細い」(ပါးသော)။ 「短い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "まるい",
+        "romaji": "Marui",
+        "is_correct": false,
+        "explain_my": "❌ 「まるい」= 「丸い」(လုံးသော)။ 「短い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 短い = みじかい · 太い = ふとい · 細い = ほそい · 丸い = まるい"
+  },
+  {
+    "id": 1796732159850,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「聞く」の読み方は何ですか？",
+    "question_my": "「聞く」(နားထောင်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」(စကားပြောသည်)။ 「聞く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」(ကြည့်သည်)။ 「聞く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "きく",
+        "romaji": "Kiku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「聞く」= きく (နားထောင်သည်)။"
+      },
+      {
+        "id": 4,
+        "text": "よむ",
+        "romaji": "Yomu",
+        "is_correct": false,
+        "explain_my": "❌ 「よむ」= 「読む」(ဖတ်သည်)။ 「聞く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 聞く = きく · 話す = はなす · 見る = みる · 読む = よむ"
+  },
+  {
+    "id": 1796732159851,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「起きる」の読み方は何ですか？",
+    "question_my": "「起きる」(အိပ်ရာထသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ねる",
+        "romaji": "Neru",
+        "is_correct": false,
+        "explain_my": "❌ 「ねる」= 「寝る」(အိပ်သည်)။ 「起きる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "はたらく",
+        "romaji": "Hataraku",
+        "is_correct": false,
+        "explain_my": "❌ 「はたらく」= 「働く」(အလုပ်လုပ်သည်)။ 「起きる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "やすむ",
+        "romaji": "Yasumu",
+        "is_correct": false,
+        "explain_my": "❌ 「やすむ」= 「休む」(အနားယူသည်)။ 「起きる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "おきる",
+        "romaji": "Okiru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「起きる」= おきる (အိပ်ရာထသည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 起きる = おきる · 寝る = ねる · 働く = はたらく · 休む = やすむ"
+  },
+  {
+    "id": 1796732159852,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「駅」の読み方は何ですか？",
+    "question_my": "「駅」(ဘူတာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まち",
+        "romaji": "Machi",
+        "is_correct": false,
+        "explain_my": "❌ 「まち」= 「町」(မြို့)။ 「駅」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "えき",
+        "romaji": "Eki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「駅」= えき (ဘူတာ)။"
+      },
+      {
+        "id": 3,
+        "text": "むら",
+        "romaji": "Mura",
+        "is_correct": false,
+        "explain_my": "❌ 「むら」= 「村」(ရွာ)။ 「駅」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "くに",
+        "romaji": "Kuni",
+        "is_correct": false,
+        "explain_my": "❌ 「くに」= 「国」(နိုင်ငံ)။ 「駅」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 駅 = えき · 町 = まち · 村 = むら · 国 = くに"
+  },
+  {
+    "id": 1796732159853,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「時計」の読み方は何ですか？",
+    "question_my": "「時計」(နာရီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かぎ",
+        "romaji": "Kagi",
+        "is_correct": false,
+        "explain_my": "❌ 「かぎ」= 「鍵」(သော့)။ 「時計」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かさ",
+        "romaji": "Kasa",
+        "is_correct": false,
+        "explain_my": "❌ 「かさ」= 「傘」(ထီး)။ 「時計」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "とけい",
+        "romaji": "Tokei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「時計」= とけい (နာရီ)။ 「時」= と · 「計」= けい။"
+      },
+      {
+        "id": 4,
+        "text": "かみ",
+        "romaji": "Kami",
+        "is_correct": false,
+        "explain_my": "❌ 「かみ」= 「紙」(စက္ကူ)။ 「時計」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 時計 = とけい · 鍵 = かぎ · 傘 = かさ · 紙 = かみ"
+  },
+  {
+    "id": 1796732159854,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「服」の読み方は何ですか？",
+    "question_my": "「服」(အဝတ်အစား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くつ",
+        "romaji": "Kutsu",
+        "is_correct": false,
+        "explain_my": "❌ 「くつ」= 「靴」(ဖိနပ်)။ 「服」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ふく",
+        "romaji": "Fuku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「服」= ふく (အဝတ်အစား)။"
+      },
+      {
+        "id": 3,
+        "text": "うわぎ",
+        "romaji": "Uwagi",
+        "is_correct": false,
+        "explain_my": "❌ 「うわぎ」= 「上着」(အပေါ်ဝတ်)။ 「服」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "シャツ",
+        "romaji": "Shatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「シャツ」= シャツ (ရှပ်)။ 「服」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 服 = ふく · 靴 = くつ · 上着 = うわぎ · シャツ = シャツ"
+  },
+  {
+    "id": 1796732159855,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「首」の読み方は何ですか？",
+    "question_my": "「首」(လည်ပင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うで",
+        "romaji": "Ude",
+        "is_correct": false,
+        "explain_my": "❌ 「うで」= 「腕」(လက်မောင်း)။ 「首」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くび",
+        "romaji": "Kubi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「首」= くび (လည်ပင်း)။"
+      },
+      {
+        "id": 3,
+        "text": "ゆび",
+        "romaji": "Yubi",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆび」= 「指」(လက်ချောင်း)။ 「首」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "せなか",
+        "romaji": "Senaka",
+        "is_correct": false,
+        "explain_my": "❌ 「せなか」= 「背中」(ကျော)။ 「首」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 首 = くび · 腕 = うで · 指 = ゆび · 背中 = せなか"
+  },
+  {
+    "id": 1796732159856,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「楽しい」の読み方は何ですか？",
+    "question_my": "「楽しい」(ပျော်စရာကောင်းသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いそがしい",
+        "romaji": "Isogashii",
+        "is_correct": false,
+        "explain_my": "❌ 「いそがしい」= 「忙しい」(အလုပ်များသော)။ 「楽しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "むずかしい",
+        "romaji": "Muzukashii",
+        "is_correct": false,
+        "explain_my": "❌ 「むずかしい」= 「難しい」(ခက်သော)။ 「楽しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "たのしい",
+        "romaji": "Tanoshii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「楽しい」= たのしい (ပျော်စရာကောင်းသော)။"
+      },
+      {
+        "id": 4,
+        "text": "やさしい",
+        "romaji": "Yasashii",
+        "is_correct": false,
+        "explain_my": "❌ 「やさしい」= 「易しい」(လွယ်သော)။ 「楽しい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 楽しい = たのしい · 忙しい = いそがしい · 難しい = むずかしい · 易しい = やさしい"
+  }
+]
