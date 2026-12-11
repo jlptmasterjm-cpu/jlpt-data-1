@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796985945725,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「春」の読み方は何ですか？",
+    "question_my": "「春」(နွေဦး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はる",
+        "romaji": "Haru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「春」= はる (နွေဦး)。"
+      },
+      {
+        "id": 2,
+        "text": "なつ",
+        "romaji": "Natsu",
+        "is_correct": false,
+        "explain_my": "❌ 「なつ」= 「夏」 (နွေရာသီ)။ 「春」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あき",
+        "romaji": "Aki",
+        "is_correct": false,
+        "explain_my": "❌ 「あき」= 「秋」 (ဆောင်းဦး)။ 「春」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ふゆ",
+        "romaji": "Fuyu",
+        "is_correct": false,
+        "explain_my": "❌ 「ふゆ」= 「冬」 (ဆောင်းရာသီ)။ 「春」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 春 = はる · 夏 = なつ · 秋 = あき · 冬 = ふゆ"
+  },
+  {
+    "id": 1796985945726,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「夏」の読み方は何ですか？",
+    "question_my": "「夏」(နွေရာသီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はる",
+        "romaji": "Haru",
+        "is_correct": false,
+        "explain_my": "❌ 「はる」= 「春」 (နွေဦး)။ 「夏」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "なつ",
+        "romaji": "Natsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「夏」= なつ (နွေရာသီ)。"
+      },
+      {
+        "id": 3,
+        "text": "あき",
+        "romaji": "Aki",
+        "is_correct": false,
+        "explain_my": "❌ 「あき」= 「秋」 (ဆောင်းဦး)။ 「夏」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ふゆ",
+        "romaji": "Fuyu",
+        "is_correct": false,
+        "explain_my": "❌ 「ふゆ」= 「冬」 (ဆောင်းရာသီ)။ 「夏」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 夏 = なつ · 春 = はる · 秋 = あき · 冬 = ふゆ"
+  },
+  {
+    "id": 1796985945727,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「秋」の読み方は何ですか？",
+    "question_my": "「秋」(ဆောင်းဦး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はる",
+        "romaji": "Haru",
+        "is_correct": false,
+        "explain_my": "❌ 「はる」= 「春」 (နွေဦး)။ 「秋」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "なつ",
+        "romaji": "Natsu",
+        "is_correct": false,
+        "explain_my": "❌ 「なつ」= 「夏」 (နွေရာသီ)။ 「秋」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あき",
+        "romaji": "Aki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「秋」= あき (ဆောင်းဦး)。"
+      },
+      {
+        "id": 4,
+        "text": "ふゆ",
+        "romaji": "Fuyu",
+        "is_correct": false,
+        "explain_my": "❌ 「ふゆ」= 「冬」 (ဆောင်းရာသီ)။ 「秋」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 秋 = あき · 春 = はる · 夏 = なつ · 冬 = ふゆ"
+  },
+  {
+    "id": 1796985945728,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「冬」の読み方は何ですか？",
+    "question_my": "「冬」(ဆောင်းရာသီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はる",
+        "romaji": "Haru",
+        "is_correct": false,
+        "explain_my": "❌ 「はる」= 「春」 (နွေဦး)။ 「冬」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "なつ",
+        "romaji": "Natsu",
+        "is_correct": false,
+        "explain_my": "❌ 「なつ」= 「夏」 (နွေရာသီ)။ 「冬」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あき",
+        "romaji": "Aki",
+        "is_correct": false,
+        "explain_my": "❌ 「あき」= 「秋」 (ဆောင်းဦး)။ 「冬」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ふゆ",
+        "romaji": "Fuyu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「冬」= ふゆ (ဆောင်းရာသီ)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 冬 = ふゆ · 春 = はる · 夏 = なつ · 秋 = あき"
+  },
+  {
+    "id": 1796985945729,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「海」の読み方は何ですか？",
+    "question_my": "「海」(ပင်လယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うみ",
+        "romaji": "Umi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「海」= うみ (ပင်လယ်)。"
+      },
+      {
+        "id": 2,
+        "text": "やま",
+        "romaji": "Yama",
+        "is_correct": false,
+        "explain_my": "❌ 「やま」= 「山」 (တောင်)။ 「海」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かわ",
+        "romaji": "Kawa",
+        "is_correct": false,
+        "explain_my": "❌ 「かわ」= 「川」 (မြစ်)။ 「海」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "もり",
+        "romaji": "Mori",
+        "is_correct": false,
+        "explain_my": "❌ 「もり」= 「森」 (တော)။ 「海」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 海 = うみ · 山 = やま · 川 = かわ · 森 = もり"
+  },
+  {
+    "id": 1796985945730,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「空」の読み方は何ですか？",
+    "question_my": "「空」(ကောင်းကင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほし",
+        "romaji": "Hoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ほし」= 「星」 (ကြယ်)။ 「空」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "そら",
+        "romaji": "Sora",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「空」= そら (ကောင်းကင်)。"
+      },
+      {
+        "id": 3,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「雨」 (မိုး)။ 「空」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かぜ",
+        "romaji": "Kaze",
+        "is_correct": false,
+        "explain_my": "❌ 「かぜ」= 「風」 (လေ)။ 「空」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 空 = そら · 星 = ほし · 雨 = あめ · 風 = かぜ"
+  },
+  {
+    "id": 1796985945731,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「星」の読み方は何ですか？",
+    "question_my": "「星」(ကြယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つき",
+        "romaji": "Tsuki",
+        "is_correct": false,
+        "explain_my": "❌ 「つき」= 「月」 (လ)။ 「星」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ひ",
+        "romaji": "Hi",
+        "is_correct": false,
+        "explain_my": "❌ 「ひ」= 「火」 (မီး)။ 「星」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ほし",
+        "romaji": "Hoshi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「星」= ほし (ကြယ်)。"
+      },
+      {
+        "id": 4,
+        "text": "ゆき",
+        "romaji": "Yuki",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆき」= 「雪」 (နှင်း)။ 「星」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 星 = ほし · 月 = つき · 火 = ひ · 雪 = ゆき"
+  },
+  {
+    "id": 1796985945732,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「月」の読み方は何ですか？",
+    "question_my": "「月」(လ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほし",
+        "romaji": "Hoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ほし」= 「星」 (ကြယ်)။ 「月」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ひ",
+        "romaji": "Hi",
+        "is_correct": false,
+        "explain_my": "❌ 「ひ」= 「火」 (မီး)။ 「月」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "そら",
+        "romaji": "Sora",
+        "is_correct": false,
+        "explain_my": "❌ 「そら」= 「空」 (ကောင်းကင်)။ 「月」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "つき",
+        "romaji": "Tsuki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「月」= つき (လ)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 月 = つき · 星 = ほし · 火 = ひ · 空 = そら"
+  },
+  {
+    "id": 1796985945733,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「川」の読み方は何ですか？",
+    "question_my": "「川」(မြစ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かわ",
+        "romaji": "Kawa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「川」= かわ (မြစ်)。"
+      },
+      {
+        "id": 2,
+        "text": "うみ",
+        "romaji": "Umi",
+        "is_correct": false,
+        "explain_my": "❌ 「うみ」= 「海」 (ပင်လယ်)။ 「川」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "やま",
+        "romaji": "Yama",
+        "is_correct": false,
+        "explain_my": "❌ 「やま」= 「山」 (တောင်)။ 「川」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "もり",
+        "romaji": "Mori",
+        "is_correct": false,
+        "explain_my": "❌ 「もり」= 「森」 (တော)။ 「川」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 川 = かわ · 海 = うみ · 山 = やま · 森 = もり"
+  },
+  {
+    "id": 1796985945734,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「森」の読み方は何ですか？",
+    "question_my": "「森」(တော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "やま",
+        "romaji": "Yama",
+        "is_correct": false,
+        "explain_my": "❌ 「やま」= 「山」 (တောင်)။ 「森」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "もり",
+        "romaji": "Mori",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「森」= もり (တော)。"
+      },
+      {
+        "id": 3,
+        "text": "かわ",
+        "romaji": "Kawa",
+        "is_correct": false,
+        "explain_my": "❌ 「かわ」= 「川」 (မြစ်)။ 「森」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "うみ",
+        "romaji": "Umi",
+        "is_correct": false,
+        "explain_my": "❌ 「うみ」= 「海」 (ပင်လယ်)။ 「森」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 森 = もり · 山 = やま · 川 = かわ · 海 = うみ"
+  },
+  {
+    "id": 1796985945735,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「花」の読み方は何ですか？",
+    "question_my": "「花」(ပန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "き",
+        "romaji": "Ki",
+        "is_correct": false,
+        "explain_my": "❌ 「き」= 「木」 (သစ်ပင်)။ 「花」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くさ",
+        "romaji": "Kusa",
+        "is_correct": false,
+        "explain_my": "❌ 「くさ」= 「草」 (မြက်)။ 「花」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はな",
+        "romaji": "Hana",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「花」= はな (ပန်း)。"
+      },
+      {
+        "id": 4,
+        "text": "もり",
+        "romaji": "Mori",
+        "is_correct": false,
+        "explain_my": "❌ 「もり」= 「森」 (တော)။ 「花」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 花 = はな · 木 = き · 草 = くさ · 森 = もり"
+  }
+]
