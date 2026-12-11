@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796985746527,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「銀行」の読み方は何ですか？",
+    "question_my": "「銀行」(ဘဏ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がっこう",
+        "romaji": "Gakkou",
+        "is_correct": false,
+        "explain_my": "❌ 「がっこう」= 「学校」(ကျောင်း)။ 「銀行」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": false,
+        "explain_my": "❌ 「みせ」= 「店」(ဆိုင်)။ 「銀行」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「銀行」= ぎんこう (ဘဏ်)။ 「銀」= ぎん · 「行」= こう。"
+      },
+      {
+        "id": 4,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしゃ」= 「会社」(ကုမ္ပဏီ)။ 「銀行」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 銀行 = ぎんこう · 学校 = がっこう · 店 = みせ · 会社 = かいしゃ"
+  },
+  {
+    "id": 1796985746528,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「図書館」の読み方は何ですか？",
+    "question_my": "「図書館」(စာကြည့်တိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "としょかん",
+        "romaji": "Toshokan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「図書館」= としょかん (စာကြည့်တိုက်)။ 「図」= と · 「書」= しょ · 「館」= かん。"
+      },
+      {
+        "id": 2,
+        "text": "えいがかん",
+        "romaji": "Eigakan",
+        "is_correct": false,
+        "explain_my": "❌ 「えいがかん」= 「映画館」(ရုပ်ရှင်ရုံ)။ 「図書館」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ゆうびんきょく",
+        "romaji": "Yuubinkyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうびんきょく」= 「郵便局」(စာတိုက်)။ 「図書館」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "びじゅつかん",
+        "romaji": "Bijutsukan",
+        "is_correct": false,
+        "explain_my": "❌ 「びじゅつかん」= 「美術館」(အနုပညာပြတိုက်)။ 「図書館」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 図書館 = としょかん · 映画館 = えいがかん · 郵便局 = ゆうびんきょく · 美術館 = びじゅつかん"
+  },
+  {
+    "id": 1796985746529,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「結婚」の読み方は何ですか？",
+    "question_my": "「結婚」(လက်ထပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たんじょうび",
+        "romaji": "Tanjoubi",
+        "is_correct": false,
+        "explain_my": "❌ 「たんじょうび」= 「誕生日」(မွေးနေ့)။ 「結婚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "そつぎょう",
+        "romaji": "Sotsugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「そつぎょう」= 「卒業」(ကျောင်းပြီးခြင်း)။ 「結婚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "にゅうがく",
+        "romaji": "Nyuugaku",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうがく」= 「入学」(ကျောင်းဝင်ခြင်း)။ 「結婚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "けっこん",
+        "romaji": "Kekkon",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「結婚」= けっこん (လက်ထပ်ခြင်း)။ 「結」= けっ · 「婚」= こん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 結婚 = けっこん · 誕生日 = たんじょうび · 卒業 = そつぎょう · 入学 = にゅうがく"
+  },
+  {
+    "id": 1796985746530,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「試験」の読み方は何ですか？",
+    "question_my": "「試験」(စာမေးပွဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅぎょう",
+        "romaji": "Jugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅぎょう」= 「授業」(သင်ခန်းစာ)။ 「試験」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しけん",
+        "romaji": "Shiken",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「試験」= しけん (စာမေးပွဲ)။ 「試」= し · 「験」= けん。"
+      },
+      {
+        "id": 3,
+        "text": "しゅくだい",
+        "romaji": "Shukudai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくだい」= 「宿題」(အိမ်စာ)။ 「試験」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "きょうかしょ",
+        "romaji": "Kyoukasho",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうかしょ」= 「教科書」(ပြဋ္ဌာန်းစာအုပ်)။ 「試験」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 試験 = しけん · 授業 = じゅぎょう · 宿題 = しゅくだい · 教科書 = きょうかしょ"
+  },
+  {
+    "id": 1796985746531,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「医者」の読み方は何ですか？",
+    "question_my": "「医者」(ဆရာဝန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せんせい",
+        "romaji": "Sensei",
+        "is_correct": false,
+        "explain_my": "❌ 「せんせい」= 「先生」(ဆရာ)။ 「医者」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "てんいん",
+        "romaji": "Tenin",
+        "is_correct": false,
+        "explain_my": "❌ 「てんいん」= 「店員」(ဆိုင်ဝန်ထမ်း)။ 「医者」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "いしゃ",
+        "romaji": "Isha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「医者」= いしゃ (ဆရာဝန်)။ 「医」= い · 「者」= しゃ。"
+      },
+      {
+        "id": 4,
+        "text": "けいさつ",
+        "romaji": "Keisatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「けいさつ」= 「警察」(ရဲ)။ 「医者」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 医者 = いしゃ · 先生 = せんせい · 店員 = てんいん · 警察 = けいさつ"
+  },
+  {
+    "id": 1796985746532,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「電話」の読み方は何ですか？",
+    "question_my": "「電話」(ဖုန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でんわ",
+        "romaji": "Denwa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「電話」= でんわ (ဖုန်း)။ 「電」= でん · 「話」= わ。"
+      },
+      {
+        "id": 2,
+        "text": "けいたい",
+        "romaji": "Keitai",
+        "is_correct": false,
+        "explain_my": "❌ 「けいたい」= 「携帯」(မိုဘိုင်းဖုန်း)။ 「電話」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "パソコン",
+        "romaji": "Pasokon",
+        "is_correct": false,
+        "explain_my": "❌ 「パソコン」= パソコン (ကွန်ပျူတာ)။ 「電話」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "テレビ",
+        "romaji": "Terebi",
+        "is_correct": false,
+        "explain_my": "❌ 「テレビ」= テレビ (တီဗီ)။ 「電話」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 電話 = でんわ · 携帯 = けいたい · パソコン = パソコン · テレビ = テレビ"
+  },
+  {
+    "id": 1796985746533,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「食事」の読み方は何ですか？",
+    "question_my": "「食事」(ထမင်းစားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りょうり",
+        "romaji": "Ryouri",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうり」= 「料理」(ဟင်းလျာ)။ 「食事」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しょくじ",
+        "romaji": "Shokuji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「食事」= しょくじ (ထမင်းစားခြင်း)။ 「食」= しょく · 「事」= じ。"
+      },
+      {
+        "id": 3,
+        "text": "おかし",
+        "romaji": "Okashi",
+        "is_correct": false,
+        "explain_my": "❌ 「おかし」= 「お菓子」(မုန့်)။ 「食事」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "しょくどう",
+        "romaji": "Shokudou",
+        "is_correct": false,
+        "explain_my": "❌ 「しょくどう」= 「食堂」(ထမင်းဆိုင်)။ 「食事」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 食事 = しょくじ · 料理 = りょうり · お菓子 = おかし · 食堂 = しょくどう"
+  },
+  {
+    "id": 1796985746534,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「天気」の読み方は何ですか？",
+    "question_my": "「天気」(ရာသီဥတု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「雨」(မိုး)။ 「天気」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ゆき",
+        "romaji": "Yuki",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆき」= 「雪」(နှင်း)။ 「天気」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かぜ",
+        "romaji": "Kaze",
+        "is_correct": false,
+        "explain_my": "❌ 「かぜ」= 「風」(လေ)။ 「天気」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "てんき",
+        "romaji": "Tenki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「天気」= てんき (ရာသီဥတု)။ 「天」= てん · 「気」= き。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 天気 = てんき · 雨 = あめ · 雪 = ゆき · 風 = かぜ"
+  },
+  {
+    "id": 1796985746535,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「映画」の読み方は何ですか？",
+    "question_my": "「映画」(ရုပ်ရှင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんぶん",
+        "romaji": "Shinbun",
+        "is_correct": false,
+        "explain_my": "❌ 「しんぶん」= 「新聞」(သတင်းစာ)။ 「映画」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しゃしん",
+        "romaji": "Shashin",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃしん」= 「写真」(ဓာတ်ပုံ)။ 「映画」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "えいが",
+        "romaji": "Eiga",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「映画」= えいが (ရုပ်ရှင်)။ 「映」= えい · 「画」= が。"
+      },
+      {
+        "id": 4,
+        "text": "ほん",
+        "romaji": "Hon",
+        "is_correct": false,
+        "explain_my": "❌ 「ほん」= 「本」(စာအုပ်)။ 「映画」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 映画 = えいが · 新聞 = しんぶん · 写真 = しゃしん · 本 = ほん"
+  },
+  {
+    "id": 1796985746536,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「音楽」の読み方は何ですか？",
+    "question_my": "「音楽」(ဂီတ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おんがく",
+        "romaji": "Ongaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「音楽」= おんがく (ဂီတ)။ 「音」= おん · 「楽」= がく。"
+      },
+      {
+        "id": 2,
+        "text": "うた",
+        "romaji": "Uta",
+        "is_correct": false,
+        "explain_my": "❌ 「うた」= 「歌」(သီချင်း)။ 「音楽」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ダンス",
+        "romaji": "Dansu",
+        "is_correct": false,
+        "explain_my": "❌ 「ダンス」= ダンス (အက)။ 「音楽」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ピアノ",
+        "romaji": "Piano",
+        "is_correct": false,
+        "explain_my": "❌ 「ピアノ」= ピアノ (ပီယာနို)။ 「音楽」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 音楽 = おんがく · 歌 = うた · ダンス = ダンス · ピアノ = ピアノ"
+  },
+  {
+    "id": 1796985746537,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「仕事」の読み方は何ですか？",
+    "question_my": "「仕事」(အလုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "べんきょう",
+        "romaji": "Benkyou",
+        "is_correct": false,
+        "explain_my": "❌ 「べんきょう」= 「勉強」(စာလေ့လာခြင်း)။ 「仕事」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しごと",
+        "romaji": "Shigoto",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「仕事」= しごと (အလုပ်)။ 「仕」= し · 「事」= ごと。"
+      },
+      {
+        "id": 3,
+        "text": "うんどう",
+        "romaji": "Undou",
+        "is_correct": false,
+        "explain_my": "❌ 「うんどう」= 「運動」(လေ့ကျင့်ခန်း)။ 「仕事」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かいもの",
+        "romaji": "Kaimono",
+        "is_correct": false,
+        "explain_my": "❌ 「かいもの」= 「買い物」(ဈေးဝယ်ခြင်း)။ 「仕事」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 仕事 = しごと · 勉強 = べんきょう · 運動 = うんどう · 買い物 = かいもの"
+  }
+]
