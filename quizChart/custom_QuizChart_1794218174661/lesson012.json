@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796984923906,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「机」の読み方は何ですか？",
+    "question_my": "「机」(စားပွဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": false,
+        "explain_my": "❌ 「いす」= 「椅子」(ထိုင်ခုံ)။ 「机」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「机」= つくえ (စားပွဲ)။"
+      },
+      {
+        "id": 3,
+        "text": "かばん",
+        "romaji": "Kaban",
+        "is_correct": false,
+        "explain_my": "❌ 「かばん」= 「鞄」(အိတ်)။ 「机」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ほん",
+        "romaji": "Hon",
+        "is_correct": false,
+        "explain_my": "❌ 「ほん」= 「本」(စာအုပ်)။ 「机」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 机 = つくえ · 椅子 = いす · 鞄 = かばん · 本 = ほん"
+  },
+  {
+    "id": 1796984923907,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「椅子」の読み方は何ですか？",
+    "question_my": "「椅子」(ထိုင်ခုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": false,
+        "explain_my": "❌ 「つくえ」= 「机」(စားပွဲ)။ 「椅子」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かさ",
+        "romaji": "Kasa",
+        "is_correct": false,
+        "explain_my": "❌ 「かさ」= 「傘」(ထီး)။ 「椅子」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「椅子」= いす (ထိုင်ခုံ)။"
+      },
+      {
+        "id": 4,
+        "text": "くつ",
+        "romaji": "Kutsu",
+        "is_correct": false,
+        "explain_my": "❌ 「くつ」= 「靴」(ဖိနပ်)။ 「椅子」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 椅子 = いす · 机 = つくえ · 傘 = かさ · 靴 = くつ"
+  },
+  {
+    "id": 1796984923908,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「鞄」の読み方は何ですか？",
+    "question_my": "「鞄」(အိတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぼうし",
+        "romaji": "Boushi",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうし」= 「帽子」(ဦးထုပ်)။ 「鞄」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "めがね",
+        "romaji": "Megane",
+        "is_correct": false,
+        "explain_my": "❌ 「めがね」= 「眼鏡」(မျက်မှန်)။ 「鞄」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "てがみ",
+        "romaji": "Tegami",
+        "is_correct": false,
+        "explain_my": "❌ 「てがみ」= 「手紙」(စာ)။ 「鞄」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かばん",
+        "romaji": "Kaban",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「鞄」= かばん (အိတ်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 鞄 = かばん · 帽子 = ぼうし · 眼鏡 = めがね · 手紙 = てがみ"
+  },
+  {
+    "id": 1796984923909,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「眼鏡」の読み方は何ですか？",
+    "question_my": "「眼鏡」(မျက်မှန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "めがね",
+        "romaji": "Megane",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「眼鏡」= めがね (မျက်မှန်)။"
+      },
+      {
+        "id": 2,
+        "text": "でんわ",
+        "romaji": "Denwa",
+        "is_correct": false,
+        "explain_my": "❌ 「でんわ」= 「電話」(ဖုန်း)။ 「眼鏡」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "くるま",
+        "romaji": "Kuruma",
+        "is_correct": false,
+        "explain_my": "❌ 「くるま」= 「車」(ကား)။ 「眼鏡」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かさ",
+        "romaji": "Kasa",
+        "is_correct": false,
+        "explain_my": "❌ 「かさ」= 「傘」(ထီး)။ 「眼鏡」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 眼鏡 = めがね · 電話 = でんわ · 車 = くるま · 傘 = かさ"
+  },
+  {
+    "id": 1796984923910,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「傘」の読み方は何ですか？",
+    "question_my": "「傘」(ထီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くつ",
+        "romaji": "Kutsu",
+        "is_correct": false,
+        "explain_my": "❌ 「くつ」= 「靴」(ဖိနပ်)။ 「傘」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ぼうし",
+        "romaji": "Boushi",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうし」= 「帽子」(ဦးထုပ်)။ 「傘」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かさ",
+        "romaji": "Kasa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「傘」= かさ (ထီး)။"
+      },
+      {
+        "id": 4,
+        "text": "てがみ",
+        "romaji": "Tegami",
+        "is_correct": false,
+        "explain_my": "❌ 「てがみ」= 「手紙」(စာ)။ 「傘」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 傘 = かさ · 靴 = くつ · 帽子 = ぼうし · 手紙 = てがみ"
+  },
+  {
+    "id": 1796984923911,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「靴」の読み方は何ですか？",
+    "question_my": "「靴」(ဖိနပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かばん",
+        "romaji": "Kaban",
+        "is_correct": false,
+        "explain_my": "❌ 「かばん」= 「鞄」(အိတ်)။ 「靴」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くつ",
+        "romaji": "Kutsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「靴」= くつ (ဖိနပ်)။"
+      },
+      {
+        "id": 3,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": false,
+        "explain_my": "❌ 「いす」= 「椅子」(ထိုင်ခုံ)။ 「靴」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "めがね",
+        "romaji": "Megane",
+        "is_correct": false,
+        "explain_my": "❌ 「めがね」= 「眼鏡」(မျက်မှန်)။ 「靴」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 靴 = くつ · 鞄 = かばん · 椅子 = いす · 眼鏡 = めがね"
+  },
+  {
+    "id": 1796984923912,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「帽子」の読み方は何ですか？",
+    "question_my": "「帽子」(ဦးထုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かさ",
+        "romaji": "Kasa",
+        "is_correct": false,
+        "explain_my": "❌ 「かさ」= 「傘」(ထီး)။ 「帽子」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くるま",
+        "romaji": "Kuruma",
+        "is_correct": false,
+        "explain_my": "❌ 「くるま」= 「車」(ကား)။ 「帽子」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "でんわ",
+        "romaji": "Denwa",
+        "is_correct": false,
+        "explain_my": "❌ 「でんわ」= 「電話」(ဖုန်း)။ 「帽子」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ぼうし",
+        "romaji": "Boushi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「帽子」= ぼうし (ဦးထုပ်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 帽子 = ぼうし · 傘 = かさ · 車 = くるま · 電話 = でんわ"
+  },
+  {
+    "id": 1796984923913,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「手紙」の読み方は何ですか？",
+    "question_my": "「手紙」(စာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てがみ",
+        "romaji": "Tegami",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「手紙」= てがみ (စာ)။"
+      },
+      {
+        "id": 2,
+        "text": "ほん",
+        "romaji": "Hon",
+        "is_correct": false,
+        "explain_my": "❌ 「ほん」= 「本」(စာအုပ်)။ 「手紙」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "しんぶん",
+        "romaji": "Shinbun",
+        "is_correct": false,
+        "explain_my": "❌ 「しんぶん」= 「新聞」(သတင်းစာ)။ 「手紙」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かみ",
+        "romaji": "Kami",
+        "is_correct": false,
+        "explain_my": "❌ 「かみ」= 「紙」(စက္ကူ)။ 「手紙」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 手紙 = てがみ · 本 = ほん · 新聞 = しんぶん · 紙 = かみ"
+  },
+  {
+    "id": 1796984923914,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「電話」の読み方は何ですか？",
+    "question_my": "「電話」(ဖုန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "テレビ",
+        "romaji": "Terebi",
+        "is_correct": false,
+        "explain_my": "❌ 「テレビ」= 「テレビ」(တီဗီ)။ 「電話」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "でんわ",
+        "romaji": "Denwa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「電話」= でんわ (ဖုန်း)။"
+      },
+      {
+        "id": 3,
+        "text": "じてんしゃ",
+        "romaji": "Jitensha",
+        "is_correct": false,
+        "explain_my": "❌ 「じてんしゃ」= 「自転車」(စက်ဘီး)။ 「電話」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くるま",
+        "romaji": "Kuruma",
+        "is_correct": false,
+        "explain_my": "❌ 「くるま」= 「車」(ကား)။ 「電話」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 電話 = でんわ · テレビ = テレビ · 自転車 = じてんしゃ · 車 = くるま"
+  },
+  {
+    "id": 1796984923915,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「車」の読み方は何ですか？",
+    "question_my": "「車」(ကား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でんしゃ",
+        "romaji": "Densha",
+        "is_correct": false,
+        "explain_my": "❌ 「でんしゃ」= 「電車」(ရထား)။ 「車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "じてんしゃ",
+        "romaji": "Jitensha",
+        "is_correct": false,
+        "explain_my": "❌ 「じてんしゃ」= 「自転車」(စက်ဘီး)။ 「車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "くるま",
+        "romaji": "Kuruma",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「車」= くるま (ကား)။"
+      },
+      {
+        "id": 4,
+        "text": "バス",
+        "romaji": "Basu",
+        "is_correct": false,
+        "explain_my": "❌ 「バス」= 「バス」(ဘတ်စ်ကား)။ 「車」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 車 = くるま · 電車 = でんしゃ · 自転車 = じてんしゃ · バス = バス"
+  },
+  {
+    "id": 1796984923916,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「自転車」の読み方は何ですか？",
+    "question_my": "「自転車」(စက်ဘီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くるま",
+        "romaji": "Kuruma",
+        "is_correct": false,
+        "explain_my": "❌ 「くるま」= 「車」(ကား)။ 「自転車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "でんしゃ",
+        "romaji": "Densha",
+        "is_correct": false,
+        "explain_my": "❌ 「でんしゃ」= 「電車」(ရထား)။ 「自転車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "バス",
+        "romaji": "Basu",
+        "is_correct": false,
+        "explain_my": "❌ 「バス」= 「バス」(ဘတ်စ်ကား)။ 「自転車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "じてんしゃ",
+        "romaji": "Jitensha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「自転車」= じてんしゃ (စက်ဘီး)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 自転車 = じてんしゃ · 車 = くるま · 電車 = でんしゃ · バス = バス"
+  }
+]
