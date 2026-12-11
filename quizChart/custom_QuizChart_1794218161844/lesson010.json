@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986163332,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「大きい」の読み方は何ですか？",
+    "question_my": "「大きい」(ကြီးသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おおきい",
+        "romaji": "Ookii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「大きい」= おおきい (ကြီးသော)。"
+      },
+      {
+        "id": 2,
+        "text": "ちいさい",
+        "romaji": "Chiisai",
+        "is_correct": false,
+        "explain_my": "❌ 「ちいさい」= 「小さい」 (သေးသော)။ 「大きい」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ながい",
+        "romaji": "Nagai",
+        "is_correct": false,
+        "explain_my": "❌ 「ながい」= 「長い」 (ရှည်သော)။ 「大きい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "たかい",
+        "romaji": "Takai",
+        "is_correct": false,
+        "explain_my": "❌ 「たかい」= 「高い」 (မြင့်သော)။ 「大きい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 大きい = おおきい · 小さい = ちいさい · 長い = ながい · 高い = たかい"
+  },
+  {
+    "id": 1796986163333,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「小さい」の読み方は何ですか？",
+    "question_my": "「小さい」(သေးသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おおきい",
+        "romaji": "Ookii",
+        "is_correct": false,
+        "explain_my": "❌ 「おおきい」= 「大きい」 (ကြီးသော)။ 「小さい」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちいさい",
+        "romaji": "Chiisai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「小さい」= ちいさい (သေးသော)。"
+      },
+      {
+        "id": 3,
+        "text": "みじかい",
+        "romaji": "Mijikai",
+        "is_correct": false,
+        "explain_my": "❌ 「みじかい」= 「短い」 (တိုသော)။ 「小さい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "やすい",
+        "romaji": "Yasui",
+        "is_correct": false,
+        "explain_my": "❌ 「やすい」= 「安い」 (ဈေးချိုသော)။ 「小さい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 小さい = ちいさい · 大きい = おおきい · 短い = みじかい · 安い = やすい"
+  },
+  {
+    "id": 1796986163334,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「新しい」の読み方は何ですか？",
+    "question_my": "「新しい」(အသစ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふるい",
+        "romaji": "Furui",
+        "is_correct": false,
+        "explain_my": "❌ 「ふるい」= 「古い」 (အဟောင်း)။ 「新しい」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たかい",
+        "romaji": "Takai",
+        "is_correct": false,
+        "explain_my": "❌ 「たかい」= 「高い」 (မြင့်သော)။ 「新しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あたらしい",
+        "romaji": "Atarashii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「新しい」= あたらしい (အသစ်)。"
+      },
+      {
+        "id": 4,
+        "text": "はやい",
+        "romaji": "Hayai",
+        "is_correct": false,
+        "explain_my": "❌ 「はやい」= 「早い」 (စောသော)။ 「新しい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 新しい = あたらしい · 古い = ふるい · 高い = たかい · 早い = はやい"
+  },
+  {
+    "id": 1796986163335,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「古い」の読み方は何ですか？",
+    "question_my": "「古い」(အဟောင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あたらしい",
+        "romaji": "Atarashii",
+        "is_correct": false,
+        "explain_my": "❌ 「あたらしい」= 「新しい」 (အသစ်)။ 「古い」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "やすい",
+        "romaji": "Yasui",
+        "is_correct": false,
+        "explain_my": "❌ 「やすい」= 「安い」 (ဈေးချိုသော)။ 「古い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "おそい",
+        "romaji": "Osoi",
+        "is_correct": false,
+        "explain_my": "❌ 「おそい」= 「遅い」 (နောက်ကျသော)။ 「古い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ふるい",
+        "romaji": "Furui",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「古い」= ふるい (အဟောင်း)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 古い = ふるい · 新しい = あたらしい · 安い = やすい · 遅い = おそい"
+  },
+  {
+    "id": 1796986163336,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「高い」の読み方は何ですか？",
+    "question_my": "「高い」(မြင့်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たかい",
+        "romaji": "Takai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「高い」= たかい (မြင့်သော)。"
+      },
+      {
+        "id": 2,
+        "text": "やすい",
+        "romaji": "Yasui",
+        "is_correct": false,
+        "explain_my": "❌ 「やすい」= 「安い」 (ဈေးချိုသော)။ 「高い」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ながい",
+        "romaji": "Nagai",
+        "is_correct": false,
+        "explain_my": "❌ 「ながい」= 「長い」 (ရှည်သော)။ 「高い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あたらしい",
+        "romaji": "Atarashii",
+        "is_correct": false,
+        "explain_my": "❌ 「あたらしい」= 「新しい」 (အသစ်)။ 「高い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 高い = たかい · 安い = やすい · 長い = ながい · 新しい = あたらしい"
+  },
+  {
+    "id": 1796986163337,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「安い」の読み方は何ですか？",
+    "question_my": "「安い」(ဈေးချိုသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たかい",
+        "romaji": "Takai",
+        "is_correct": false,
+        "explain_my": "❌ 「たかい」= 「高い」 (မြင့်သော)။ 「安い」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "やすい",
+        "romaji": "Yasui",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「安い」= やすい (ဈေးချိုသော)。"
+      },
+      {
+        "id": 3,
+        "text": "ちいさい",
+        "romaji": "Chiisai",
+        "is_correct": false,
+        "explain_my": "❌ 「ちいさい」= 「小さい」 (သေးသော)။ 「安い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ふるい",
+        "romaji": "Furui",
+        "is_correct": false,
+        "explain_my": "❌ 「ふるい」= 「古い」 (အဟောင်း)။ 「安い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 安い = やすい · 高い = たかい · 小さい = ちいさい · 古い = ふるい"
+  },
+  {
+    "id": 1796986163338,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「長い」の読み方は何ですか？",
+    "question_my": "「長い」(ရှည်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みじかい",
+        "romaji": "Mijikai",
+        "is_correct": false,
+        "explain_my": "❌ 「みじかい」= 「短い」 (တိုသော)။ 「長い」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おおきい",
+        "romaji": "Ookii",
+        "is_correct": false,
+        "explain_my": "❌ 「おおきい」= 「大きい」 (ကြီးသော)။ 「長い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ながい",
+        "romaji": "Nagai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「長い」= ながい (ရှည်သော)。"
+      },
+      {
+        "id": 4,
+        "text": "はやい",
+        "romaji": "Hayai",
+        "is_correct": false,
+        "explain_my": "❌ 「はやい」= 「早い」 (စောသော)။ 「長い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 長い = ながい · 短い = みじかい · 大きい = おおきい · 早い = はやい"
+  },
+  {
+    "id": 1796986163339,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「短い」の読み方は何ですか？",
+    "question_my": "「短い」(တိုသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ながい",
+        "romaji": "Nagai",
+        "is_correct": false,
+        "explain_my": "❌ 「ながい」= 「長い」 (ရှည်သော)။ 「短い」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちいさい",
+        "romaji": "Chiisai",
+        "is_correct": false,
+        "explain_my": "❌ 「ちいさい」= 「小さい」 (သေးသော)။ 「短い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "おそい",
+        "romaji": "Osoi",
+        "is_correct": false,
+        "explain_my": "❌ 「おそい」= 「遅い」 (နောက်ကျသော)။ 「短い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "みじかい",
+        "romaji": "Mijikai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「短い」= みじかい (တိုသော)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 短い = みじかい · 長い = ながい · 小さい = ちいさい · 遅い = おそい"
+  },
+  {
+    "id": 1796986163340,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「早い」の読み方は何ですか？",
+    "question_my": "「早い」(စောသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はやい",
+        "romaji": "Hayai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「早い」= はやい (စောသော)。"
+      },
+      {
+        "id": 2,
+        "text": "おそい",
+        "romaji": "Osoi",
+        "is_correct": false,
+        "explain_my": "❌ 「おそい」= 「遅い」 (နောက်ကျသော)။ 「早い」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "あたらしい",
+        "romaji": "Atarashii",
+        "is_correct": false,
+        "explain_my": "❌ 「あたらしい」= 「新しい」 (အသစ်)။ 「早い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "いそがしい",
+        "romaji": "Isogashii",
+        "is_correct": false,
+        "explain_my": "❌ 「いそがしい」= 「忙しい」 (အလုပ်များသော)။ 「早い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 早い = はやい · 遅い = おそい · 新しい = あたらしい · 忙しい = いそがしい"
+  },
+  {
+    "id": 1796986163341,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「遅い」の読み方は何ですか？",
+    "question_my": "「遅い」(နောက်ကျသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はやい",
+        "romaji": "Hayai",
+        "is_correct": false,
+        "explain_my": "❌ 「はやい」= 「早い」 (စောသော)။ 「遅い」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おそい",
+        "romaji": "Osoi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「遅い」= おそい (နောက်ကျသော)。"
+      },
+      {
+        "id": 3,
+        "text": "ふるい",
+        "romaji": "Furui",
+        "is_correct": false,
+        "explain_my": "❌ 「ふるい」= 「古い」 (အဟောင်း)။ 「遅い」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "みじかい",
+        "romaji": "Mijikai",
+        "is_correct": false,
+        "explain_my": "❌ 「みじかい」= 「短い」 (တိုသော)။ 「遅い」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 遅い = おそい · 早い = はやい · 古い = ふるい · 短い = みじかい"
+  },
+  {
+    "id": 1796986163342,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「忙しい」の読み方は何ですか？",
+    "question_my": "「忙しい」(အလုပ်များသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はやい",
+        "romaji": "Hayai",
+        "is_correct": false,
+        "explain_my": "❌ 「はやい」= 「早い」 (စောသော)။ 「忙しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "おそい",
+        "romaji": "Osoi",
+        "is_correct": false,
+        "explain_my": "❌ 「おそい」= 「遅い」 (နောက်ကျသော)။ 「忙しい」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "いそがしい",
+        "romaji": "Isogashii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「忙しい」= いそがしい (အလုပ်များသော)。"
+      },
+      {
+        "id": 4,
+        "text": "あたらしい",
+        "romaji": "Atarashii",
+        "is_correct": false,
+        "explain_my": "❌ 「あたらしい」= 「新しい」 (အသစ်)။ 「忙しい」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 忙しい = いそがしい · 早い = はやい · 遅い = おそい · 新しい = あたらしい"
+  }
+]
