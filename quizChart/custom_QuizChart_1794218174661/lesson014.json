@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796984974088,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「母」の読み方は何ですか？",
+    "question_my": "「母」(အမေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちち",
+        "romaji": "Chichi",
+        "is_correct": false,
+        "explain_my": "❌ 「ちち」= 「父」(အဖေ)။ 「母」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "はは",
+        "romaji": "Haha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「母」= はは (အမေ)။"
+      },
+      {
+        "id": 3,
+        "text": "あね",
+        "romaji": "Ane",
+        "is_correct": false,
+        "explain_my": "❌ 「あね」= 「姉」(အစ်မ)။ 「母」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あに",
+        "romaji": "Ani",
+        "is_correct": false,
+        "explain_my": "❌ 「あに」= 「兄」(အစ်ကို)။ 「母」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 父 = ちち · 母 = はは · 姉 = あね · 兄 = あに"
+  },
+  {
+    "id": 1796984974089,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「姉」の読み方は何ですか？",
+    "question_my": "「姉」(အစ်မ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あね",
+        "romaji": "Ane",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「姉」= あね (အစ်မ)။"
+      },
+      {
+        "id": 2,
+        "text": "はは",
+        "romaji": "Haha",
+        "is_correct": false,
+        "explain_my": "❌ 「はは」= 「母」(အမေ)။ 「姉」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あに",
+        "romaji": "Ani",
+        "is_correct": false,
+        "explain_my": "❌ 「あに」= 「兄」(အစ်ကို)။ 「姉」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "いもうと",
+        "romaji": "Imouto",
+        "is_correct": false,
+        "explain_my": "❌ 「いもうと」= 「妹」(ညီမ)။ 「姉」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 姉 = あね · 母 = はは · 兄 = あに · 妹 = いもうと"
+  },
+  {
+    "id": 1796984974090,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「兄」の読み方は何ですか？",
+    "question_my": "「兄」(အစ်ကို) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あね",
+        "romaji": "Ane",
+        "is_correct": false,
+        "explain_my": "❌ 「あね」= 「姉」(အစ်မ)။ 「兄」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "いもうと",
+        "romaji": "Imouto",
+        "is_correct": false,
+        "explain_my": "❌ 「いもうと」= 「妹」(ညီမ)။ 「兄」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あに",
+        "romaji": "Ani",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「兄」= あに (အစ်ကို)။"
+      },
+      {
+        "id": 4,
+        "text": "はは",
+        "romaji": "Haha",
+        "is_correct": false,
+        "explain_my": "❌ 「はは」= 「母」(အမေ)။ 「兄」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 姉 = あね · 妹 = いもうと · 兄 = あに · 母 = はは"
+  },
+  {
+    "id": 1796984974091,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「妹」の読み方は何ですか？",
+    "question_my": "「妹」(ညီမ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あに",
+        "romaji": "Ani",
+        "is_correct": false,
+        "explain_my": "❌ 「あに」= 「兄」(အစ်ကို)။ 「妹」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "あね",
+        "romaji": "Ane",
+        "is_correct": false,
+        "explain_my": "❌ 「あね」= 「姉」(အစ်မ)။ 「妹」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "おとうと",
+        "romaji": "Otouto",
+        "is_correct": false,
+        "explain_my": "❌ 「おとうと」= 「弟」(ညီလေး)။ 「妹」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "いもうと",
+        "romaji": "Imouto",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「妹」= いもうと (ညီမ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 兄 = あに · 姉 = あね · 弟 = おとうと · 妹 = いもうと"
+  },
+  {
+    "id": 1796984974092,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「学生」の読み方は何ですか？",
+    "question_my": "「学生」(ကျောင်းသား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ともだち",
+        "romaji": "Tomodachi",
+        "is_correct": false,
+        "explain_my": "❌ 「ともだち」= 「友達」(သူငယ်ချင်း)။ 「学生」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "せんせい",
+        "romaji": "Sensei",
+        "is_correct": false,
+        "explain_my": "❌ 「せんせい」= 「先生」(ဆရာ/ဆရာမ)။ 「学生」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "こども",
+        "romaji": "Kodomo",
+        "is_correct": false,
+        "explain_my": "❌ 「こども」= 「子ども」(ကလေး)။ 「学生」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "がくせい",
+        "romaji": "Gakusei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「学生」= がくせい (ကျောင်းသား)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 学生 = がくせい · 友達 = ともだち · 先生 = せんせい · 子ども = こども"
+  },
+  {
+    "id": 1796984974093,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「友達」の読み方は何ですか？",
+    "question_my": "「友達」(သူငယ်ချင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せんせい",
+        "romaji": "Sensei",
+        "is_correct": false,
+        "explain_my": "❌ 「せんせい」= 「先生」(ဆရာ/ဆရာမ)။ 「友達」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かぞく",
+        "romaji": "Kazoku",
+        "is_correct": false,
+        "explain_my": "❌ 「かぞく」= 「家族」(မိသားစု)။ 「友達」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ともだち",
+        "romaji": "Tomodachi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「友達」= ともだち (သူငယ်ချင်း)။"
+      },
+      {
+        "id": 4,
+        "text": "こども",
+        "romaji": "Kodomo",
+        "is_correct": false,
+        "explain_my": "❌ 「こども」= 「子ども」(ကလေး)။ 「友達」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 先生 = せんせい · 家族 = かぞく · 友達 = ともだち · 子ども = こども"
+  },
+  {
+    "id": 1796984974094,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「子ども」の読み方は何ですか？",
+    "question_my": "「子ども」(ကလေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こども",
+        "romaji": "Kodomo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「子ども」= こども (ကလေး)။"
+      },
+      {
+        "id": 2,
+        "text": "おんな",
+        "romaji": "Onna",
+        "is_correct": false,
+        "explain_my": "❌ 「おんな」= 「女」(အမျိုးသမီး)။ 「子ども」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "おとこ",
+        "romaji": "Otoko",
+        "is_correct": false,
+        "explain_my": "❌ 「おとこ」= 「男」(အမျိုးသား)။ 「子ども」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ともだち",
+        "romaji": "Tomodachi",
+        "is_correct": false,
+        "explain_my": "❌ 「ともだち」= 「友達」(သူငယ်ချင်း)။ 「子ども」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 子ども = こども · 女 = おんな · 男 = おとこ · 友達 = ともだち"
+  },
+  {
+    "id": 1796984974095,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「女」の読み方は何ですか？",
+    "question_my": "「女」(အမျိုးသမီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おとこ",
+        "romaji": "Otoko",
+        "is_correct": false,
+        "explain_my": "❌ 「おとこ」= 「男」(အမျိုးသား)။ 「女」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "こども",
+        "romaji": "Kodomo",
+        "is_correct": false,
+        "explain_my": "❌ 「こども」= 「子ども」(ကလေး)။ 「女」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はは",
+        "romaji": "Haha",
+        "is_correct": false,
+        "explain_my": "❌ 「はは」= 「母」(အမေ)။ 「女」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "おんな",
+        "romaji": "Onna",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「女」= おんな (အမျိုးသမီး)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 男 = おとこ · 子ども = こども · 母 = はは · 女 = おんな"
+  },
+  {
+    "id": 1796984974096,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「目」の読み方は何ですか？",
+    "question_my": "「目」(မျက်လုံး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みみ",
+        "romaji": "Mimi",
+        "is_correct": false,
+        "explain_my": "❌ 「みみ」= 「耳」(နား)။ 「目」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「目」= め (မျက်လုံး)။"
+      },
+      {
+        "id": 3,
+        "text": "はな",
+        "romaji": "Hana",
+        "is_correct": false,
+        "explain_my": "❌ 「はな」= 「鼻」(နှာခေါင်း)။ 「目」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くち",
+        "romaji": "Kuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「くち」= 「口」(ပါးစပ်)။ 「目」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 耳 = みみ · 目 = め · 鼻 = はな · 口 = くち"
+  },
+  {
+    "id": 1796984974097,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「耳」の読み方は何ですか？",
+    "question_my": "「耳」(နား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": false,
+        "explain_my": "❌ 「め」= 「目」(မျက်လုံး)။ 「耳」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "て",
+        "romaji": "Te",
+        "is_correct": false,
+        "explain_my": "❌ 「て」= 「手」(လက်)။ 「耳」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "みみ",
+        "romaji": "Mimi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「耳」= みみ (နား)။"
+      },
+      {
+        "id": 4,
+        "text": "あし",
+        "romaji": "Ashi",
+        "is_correct": false,
+        "explain_my": "❌ 「あし」= 「足」(ခြေထောက်)။ 「耳」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 目 = め · 手 = て · 耳 = みみ · 足 = あし"
+  },
+  {
+    "id": 1796984974098,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「手」の読み方は何ですか？",
+    "question_my": "「手」(လက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "て",
+        "romaji": "Te",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「手」= て (လက်)။"
+      },
+      {
+        "id": 2,
+        "text": "あし",
+        "romaji": "Ashi",
+        "is_correct": false,
+        "explain_my": "❌ 「あし」= 「足」(ခြေထောက်)။ 「手」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": false,
+        "explain_my": "❌ 「め」= 「目」(မျက်လုံး)။ 「手」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かお",
+        "romaji": "Kao",
+        "is_correct": false,
+        "explain_my": "❌ 「かお」= 「顔」(မျက်နှာ)။ 「手」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 手 = て · 足 = あし · 目 = め · 顔 = かお"
+  }
+]
