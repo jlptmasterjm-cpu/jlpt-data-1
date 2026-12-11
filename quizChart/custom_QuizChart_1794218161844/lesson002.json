@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796985705657,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「会議」の読み方は何ですか？",
+    "question_my": "「会議」(အစည်းအဝေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいわ",
+        "romaji": "Kaiwa",
+        "is_correct": false,
+        "explain_my": "❌ 「かいわ」= 「会話」(စကားပြောဆိုမှု)။ 「会議」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かいぎ",
+        "romaji": "Kaigi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「会議」= かいぎ (အစည်းအဝေး)။ 「会」= かい · 「議」= ぎ。"
+      },
+      {
+        "id": 3,
+        "text": "かいいん",
+        "romaji": "Kaiin",
+        "is_correct": false,
+        "explain_my": "❌ 「かいいん」= 「会員」(အဖွဲ့ဝင်)။ 「会議」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しゃかい",
+        "romaji": "Shakai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃかい」= 「社会」(လူ့အဖွဲ့အစည်း)။ 「会議」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 会議 = かいぎ · 会話 = かいわ · 会員 = かいいん · 社会 = しゃかい"
+  },
+  {
+    "id": 1796985705658,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「残念」の読み方は何ですか？",
+    "question_my": "「残念」(နှမြောစရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ざんぎょう",
+        "romaji": "Zangyou",
+        "is_correct": false,
+        "explain_my": "❌ 「ざんぎょう」= 「残業」(အချိန်ပိုအလုပ်)။ 「残念」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ざんだか",
+        "romaji": "Zandaka",
+        "is_correct": false,
+        "explain_my": "❌ 「ざんだか」= 「残高」(လက်ကျန်ငွေ)။ 「残念」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "のこり",
+        "romaji": "Nokori",
+        "is_correct": false,
+        "explain_my": "❌ 「のこり」= 「残り」(ကျန်ရှိတာ)။ 「残念」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ざんねん",
+        "romaji": "Zannen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「残念」= ざんねん (နှမြောစရာ)။ 「残」= ざん · 「念」= ねん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 残念 = ざんねん · 残業 = ざんぎょう · 残高 = ざんだか · 残り = のこり"
+  },
+  {
+    "id": 1796985705659,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「大切」の読み方は何ですか？",
+    "question_my": "「大切」(တန်ဖိုးရှိသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たいせつ",
+        "romaji": "Taisetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「大切」= たいせつ (တန်ဖိုးရှိသော)။ 「大」= たい · 「切」= せつ。"
+      },
+      {
+        "id": 2,
+        "text": "だいじ",
+        "romaji": "Daiji",
+        "is_correct": false,
+        "explain_my": "❌ 「だいじ」= 「大事」(အရေးကြီးသော)။ 「大切」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "たいへん",
+        "romaji": "Taihen",
+        "is_correct": false,
+        "explain_my": "❌ 「たいへん」= 「大変」(အလွန်ပင်ပန်းသော)။ 「大切」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おとな",
+        "romaji": "Otona",
+        "is_correct": false,
+        "explain_my": "❌ 「おとな」= 「大人」(လူကြီး)။ 「大切」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 大切 = たいせつ · 大事 = だいじ · 大変 = たいへん · 大人 = おとな"
+  },
+  {
+    "id": 1796985705660,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「便利」の読み方は何ですか？",
+    "question_my": "「便利」(အဆင်ပြေသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "べんきょう",
+        "romaji": "Benkyou",
+        "is_correct": false,
+        "explain_my": "❌ 「べんきょう」= 「勉強」(စာလေ့လာခြင်း)။ 「便利」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "べんとう",
+        "romaji": "Bentou",
+        "is_correct": false,
+        "explain_my": "❌ 「べんとう」= 「弁当」(ထမင်းဘူး)။ 「便利」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "べんり",
+        "romaji": "Benri",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「便利」= べんり (အဆင်ပြေသော)။ 「便」= べん · 「利」= り。"
+      },
+      {
+        "id": 4,
+        "text": "べんじょ",
+        "romaji": "Benjo",
+        "is_correct": false,
+        "explain_my": "❌ 「べんじょ」= 「便所」(အိမ်သာ)။ 「便利」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 便利 = べんり · 勉強 = べんきょう · 弁当 = べんとう · 便所 = べんじょ"
+  },
+  {
+    "id": 1796985705661,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「健康」の読み方は何ですか？",
+    "question_my": "「健康」(ကျန်းမာရေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんきゅう",
+        "romaji": "Kenkyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「けんきゅう」= 「研究」(သုတေသန)။ 「健康」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "けんこう",
+        "romaji": "Kenkou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「健康」= けんこう (ကျန်းမာရေး)။ 「健」= けん · 「康」= こう。"
+      },
+      {
+        "id": 3,
+        "text": "けんさ",
+        "romaji": "Kensa",
+        "is_correct": false,
+        "explain_my": "❌ 「けんさ」= 「検査」(စစ်ဆေးခြင်း)။ 「健康」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "けんせつ",
+        "romaji": "Kensetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「けんせつ」= 「建設」(ဆောက်လုပ်ခြင်း)။ 「健康」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 健康 = けんこう · 研究 = けんきゅう · 検査 = けんさ · 建設 = けんせつ"
+  },
+  {
+    "id": 1796985705662,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「出発」の読み方は何ですか？",
+    "question_my": "「出発」(ထွက်ခွာခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅっしん",
+        "romaji": "Shusshin",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅっしん」= 「出身」(မွေးရပ်ဇာတိ)။ 「出発」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅっせき",
+        "romaji": "Shusseki",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅっせき」= 「出席」(တက်ရောက်ခြင်း)။ 「出発」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅっちょう",
+        "romaji": "Shutchou",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅっちょう」= 「出張」(အလုပ်ခရီးထွက်ခြင်း)။ 「出発」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅっぱつ",
+        "romaji": "Shuppatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「出発」= しゅっぱつ (ထွက်ခွာခြင်း)။ 「出」= しゅっ · 「発」= ぱつ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 出発 = しゅっぱつ · 出身 = しゅっしん · 出席 = しゅっせき · 出張 = しゅっちょう"
+  },
+  {
+    "id": 1796985705663,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「到着」の読み方は何ですか？",
+    "question_my": "「到着」(ရောက်ရှိခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とうちゃく",
+        "romaji": "Touchaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「到着」= とうちゃく (ရောက်ရှိခြင်း)။ 「到」= とう · 「着」= ちゃく。"
+      },
+      {
+        "id": 2,
+        "text": "とちゅう",
+        "romaji": "Tochuu",
+        "is_correct": false,
+        "explain_my": "❌ 「とちゅう」= 「途中」(လမ်းခုလတ်)။ 「到着」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "とうざい",
+        "romaji": "Touzai",
+        "is_correct": false,
+        "explain_my": "❌ 「とうざい」= 「東西」(အရှေ့အနောက်)။ 「到着」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "とうじょう",
+        "romaji": "Toujou",
+        "is_correct": false,
+        "explain_my": "❌ 「とうじょう」= 「登場」(ပေါ်ထွက်လာခြင်း)။ 「到着」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 到着 = とうちゃく · 途中 = とちゅう · 東西 = とうざい · 登場 = とうじょう"
+  },
+  {
+    "id": 1796985705664,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「返事」の読み方は何ですか？",
+    "question_my": "「返事」(အဖြေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へんきゃく",
+        "romaji": "Henkyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「へんきゃく」= 「返却」(ပြန်အပ်ခြင်း)။ 「返事」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "へんきん",
+        "romaji": "Henkin",
+        "is_correct": false,
+        "explain_my": "❌ 「へんきん」= 「返金」(ငွေပြန်အမ်းခြင်း)။ 「返事」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "へんじ",
+        "romaji": "Henji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「返事」= へんじ (အဖြေ)။ 「返」= へん · 「事」= じ。"
+      },
+      {
+        "id": 4,
+        "text": "へんこう",
+        "romaji": "Henkou",
+        "is_correct": false,
+        "explain_my": "❌ 「へんこう」= 「変更」(ပြောင်းလဲခြင်း)။ 「返事」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 返事 = へんじ · 返却 = へんきゃく · 返金 = へんきん · 変更 = へんこう"
+  },
+  {
+    "id": 1796985705665,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「原因」の読み方は何ですか？",
+    "question_my": "「原因」(အကြောင်းရင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "げんりょう",
+        "romaji": "Genryou",
+        "is_correct": false,
+        "explain_my": "❌ 「げんりょう」= 「原料」(ကုန်ကြမ်း)။ 「原因」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "げんいん",
+        "romaji": "Genin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「原因」= げんいん (အကြောင်းရင်း)။ 「原」= げん · 「因」= いん。"
+      },
+      {
+        "id": 3,
+        "text": "げんきん",
+        "romaji": "Genkin",
+        "is_correct": false,
+        "explain_my": "❌ 「げんきん」= 「現金」(ငွေသား)။ 「原因」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "げんてい",
+        "romaji": "Gentei",
+        "is_correct": false,
+        "explain_my": "❌ 「げんてい」= 「限定」(ကန့်သတ်ခြင်း)။ 「原因」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 原因 = げんいん · 原料 = げんりょう · 現金 = げんきん · 限定 = げんてい"
+  },
+  {
+    "id": 1796985705666,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「決心」の読み方は何ですか？",
+    "question_my": "「決心」(ဆုံးဖြတ်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けってい",
+        "romaji": "Kettei",
+        "is_correct": false,
+        "explain_my": "❌ 「けってい」= 「決定」(ဆုံးဖြတ်ခြင်း)။ 「決心」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "けつい",
+        "romaji": "Ketsui",
+        "is_correct": false,
+        "explain_my": "❌ 「けつい」= 「決意」(စိတ်ပိုင်းဖြတ်ခြင်း)။ 「決心」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "けっさん",
+        "romaji": "Kessan",
+        "is_correct": false,
+        "explain_my": "❌ 「けっさん」= 「決算」(စာရင်းချုပ်ခြင်း)။ 「決心」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "けっしん",
+        "romaji": "Kesshin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「決心」= けっしん (ဆုံးဖြတ်ချက်)။ 「決」= けっ · 「心」= しん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 決心 = けっしん · 決定 = けってい · 決意 = けつい · 決算 = けっさん"
+  },
+  {
+    "id": 1796985705667,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「参加」の読み方は何ですか？",
+    "question_my": "「参加」(ပါဝင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さんか",
+        "romaji": "Sanka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「参加」= さんか (ပါဝင်ခြင်း)။ 「参」= さん · 「加」= か。"
+      },
+      {
+        "id": 2,
+        "text": "さんこう",
+        "romaji": "Sankou",
+        "is_correct": false,
+        "explain_my": "❌ 「さんこう」= 「参考」(ကိုးကားခြင်း)။ 「参加」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "さんせい",
+        "romaji": "Sansei",
+        "is_correct": false,
+        "explain_my": "❌ 「さんせい」= 「賛成」(ထောက်ခံခြင်း)။ 「参加」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "さんぽ",
+        "romaji": "Sanpo",
+        "is_correct": false,
+        "explain_my": "❌ 「さんぽ」= 「散歩」(လမ်းလျှောက်ခြင်း)။ 「参加」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 参加 = さんか · 参考 = さんこう · 賛成 = さんせい · 散歩 = さんぽ"
+  }
+]
