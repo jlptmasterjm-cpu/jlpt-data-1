@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986056616,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「出かける」の読み方は何ですか？",
+    "question_my": "「出かける」(အပြင်ထွက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でかける",
+        "romaji": "Dekakeru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「出かける」= でかける (အပြင်ထွက်သည်)。"
+      },
+      {
+        "id": 2,
+        "text": "かえる",
+        "romaji": "Kaeru",
+        "is_correct": false,
+        "explain_my": "❌ 「かえる」= 「帰る」 (ပြန်သည်)။ 「出かける」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": false,
+        "explain_my": "❌ 「いく」= 「行く」 (သွားသည်)။ 「出かける」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」 (လာသည်)။ 「出かける」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 出かける = でかける · 帰る = かえる · 行く = いく · 来る = くる"
+  },
+  {
+    "id": 1796986056617,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「帰る」の読み方は何ですか？",
+    "question_my": "「帰る」(ပြန်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でかける",
+        "romaji": "Dekakeru",
+        "is_correct": false,
+        "explain_my": "❌ 「でかける」= 「出かける」 (အပြင်ထွက်သည်)။ 「帰る」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かえる",
+        "romaji": "Kaeru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「帰る」= かえる (ပြန်သည်)。"
+      },
+      {
+        "id": 3,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": false,
+        "explain_my": "❌ 「いく」= 「行く」 (သွားသည်)။ 「帰る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」 (လာသည်)။ 「帰る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 帰る = かえる · 出かける = でかける · 行く = いく · 来る = くる"
+  },
+  {
+    "id": 1796986056618,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「行く」の読み方は何ですか？",
+    "question_my": "「行く」(သွားသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」 (လာသည်)။ 「行く」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かえる",
+        "romaji": "Kaeru",
+        "is_correct": false,
+        "explain_my": "❌ 「かえる」= 「帰る」 (ပြန်သည်)။ 「行く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「行く」= いく (သွားသည်)。"
+      },
+      {
+        "id": 4,
+        "text": "でかける",
+        "romaji": "Dekakeru",
+        "is_correct": false,
+        "explain_my": "❌ 「でかける」= 「出かける」 (အပြင်ထွက်သည်)။ 「行く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 行く = いく · 来る = くる · 帰る = かえる · 出かける = でかける"
+  },
+  {
+    "id": 1796986056619,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「来る」の読み方は何ですか？",
+    "question_my": "「来る」(လာသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": false,
+        "explain_my": "❌ 「いく」= 「行く」 (သွားသည်)။ 「来る」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かえる",
+        "romaji": "Kaeru",
+        "is_correct": false,
+        "explain_my": "❌ 「かえる」= 「帰る」 (ပြန်သည်)။ 「来る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あう",
+        "romaji": "Au",
+        "is_correct": false,
+        "explain_my": "❌ 「あう」= 「会う」 (တွေ့သည်)။ 「来る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「来る」= くる (လာသည်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 来る = くる · 行く = いく · 帰る = かえる · 会う = あう"
+  },
+  {
+    "id": 1796986056620,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「会う」の読み方は何ですか？",
+    "question_my": "「会う」(တွေ့သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あう",
+        "romaji": "Au",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「会う」= あう (တွေ့သည်)。"
+      },
+      {
+        "id": 2,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」 (ပြောသည်)။ 「会う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "きく",
+        "romaji": "Kiku",
+        "is_correct": false,
+        "explain_my": "❌ 「きく」= 「聞く」 (နားထောင်သည်)။ 「会う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」 (ကြည့်သည်)။ 「会う」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 会う = あう · 話す = はなす · 聞く = きく · 見る = みる"
+  },
+  {
+    "id": 1796986056621,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「買う」の読み方は何ですか？",
+    "question_my": "「買う」(ဝယ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たべる",
+        "romaji": "Taberu",
+        "is_correct": false,
+        "explain_my": "❌ 「たべる」= 「食べる」 (စားသည်)။ 「買う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「買う」= かう (ဝယ်သည်)。"
+      },
+      {
+        "id": 3,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": false,
+        "explain_my": "❌ 「のむ」= 「飲む」 (သောက်သည်)။ 「買う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」 (ကြည့်သည်)။ 「買う」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 買う = かう · 食べる = たべる · 飲む = のむ · 見る = みる"
+  },
+  {
+    "id": 1796986056622,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「食べる」の読み方は何ですか？",
+    "question_my": "「食べる」(စားသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": false,
+        "explain_my": "❌ 「のむ」= 「飲む」 (သောက်သည်)။ 「食べる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": false,
+        "explain_my": "❌ 「かう」= 「買う」 (ဝယ်သည်)။ 「食べる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "たべる",
+        "romaji": "Taberu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「食べる」= たべる (စားသည်)。"
+      },
+      {
+        "id": 4,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」 (ပြောသည်)။ 「食べる」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 食べる = たべる · 飲む = のむ · 買う = かう · 話す = はなす"
+  },
+  {
+    "id": 1796986056623,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「飲む」の読み方は何ですか？",
+    "question_my": "「飲む」(သောက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たべる",
+        "romaji": "Taberu",
+        "is_correct": false,
+        "explain_my": "❌ 「たべる」= 「食べる」 (စားသည်)။ 「飲む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": false,
+        "explain_my": "❌ 「かう」= 「買う」 (ဝယ်သည်)။ 「飲む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "きく",
+        "romaji": "Kiku",
+        "is_correct": false,
+        "explain_my": "❌ 「きく」= 「聞く」 (နားထောင်သည်)။ 「飲む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「飲む」= のむ (သောက်သည်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 飲む = のむ · 食べる = たべる · 買う = かう · 聞く = きく"
+  },
+  {
+    "id": 1796986056624,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「見る」の読み方は何ですか？",
+    "question_my": "「見る」(ကြည့်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「見る」= みる (ကြည့်သည်)。"
+      },
+      {
+        "id": 2,
+        "text": "きく",
+        "romaji": "Kiku",
+        "is_correct": false,
+        "explain_my": "❌ 「きく」= 「聞く」 (နားထောင်သည်)။ 「見る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」 (ပြောသည်)။ 「見る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あう",
+        "romaji": "Au",
+        "is_correct": false,
+        "explain_my": "❌ 「あう」= 「会う」 (တွေ့သည်)။ 「見る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 見る = みる · 聞く = きく · 話す = はなす · 会う = あう"
+  },
+  {
+    "id": 1796986056625,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「聞く」の読み方は何ですか？",
+    "question_my": "「聞く」(နားထောင်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」 (ကြည့်သည်)။ 「聞く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "きく",
+        "romaji": "Kiku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「聞く」= きく (နားထောင်သည်)。"
+      },
+      {
+        "id": 3,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」 (ပြောသည်)။ 「聞く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あう",
+        "romaji": "Au",
+        "is_correct": false,
+        "explain_my": "❌ 「あう」= 「会う」 (တွေ့သည်)။ 「聞く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 聞く = きく · 見る = みる · 話す = はなす · 会う = あう"
+  },
+  {
+    "id": 1796986056626,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「話す」の読み方は何ですか？",
+    "question_my": "「話す」(ပြောသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きく",
+        "romaji": "Kiku",
+        "is_correct": false,
+        "explain_my": "❌ 「きく」= 「聞く」 (နားထောင်သည်)။ 「話す」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」 (ကြည့်သည်)။ 「話す」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「話す」= はなす (ပြောသည်)。"
+      },
+      {
+        "id": 4,
+        "text": "あう",
+        "romaji": "Au",
+        "is_correct": false,
+        "explain_my": "❌ 「あう」= 「会う」 (တွေ့သည်)။ 「話す」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 話す = はなす · 聞く = きく · 見る = みる · 会う = あう"
+  }
+]
