@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986192152,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「頭」の読み方は何ですか？",
+    "question_my": "「頭」(ဦးခေါင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あたま",
+        "romaji": "Atama",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「頭」= あたま (ဦးခေါင်း)。"
+      },
+      {
+        "id": 2,
+        "text": "かお",
+        "romaji": "Kao",
+        "is_correct": false,
+        "explain_my": "❌ 「かお」= 「顔」 (မျက်နှာ)။ 「頭」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": false,
+        "explain_my": "❌ 「め」= 「目」 (မျက်စိ)။ 「頭」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かみ",
+        "romaji": "Kami",
+        "is_correct": false,
+        "explain_my": "❌ 「かみ」= 「髪」 (ဆံပင်)။ 「頭」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 頭 = あたま · 顔 = かお · 目 = め · 髪 = かみ"
+  },
+  {
+    "id": 1796986192153,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「顔」の読み方は何ですか？",
+    "question_my": "「顔」(မျက်နှာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": false,
+        "explain_my": "❌ 「め」= 「目」 (မျက်စိ)။ 「顔」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かお",
+        "romaji": "Kao",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「顔」= かお (မျက်နှာ)。"
+      },
+      {
+        "id": 3,
+        "text": "くち",
+        "romaji": "Kuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「くち」= 「口」 (ပါးစပ်)။ 「顔」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あたま",
+        "romaji": "Atama",
+        "is_correct": false,
+        "explain_my": "❌ 「あたま」= 「頭」 (ဦးခေါင်း)။ 「顔」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 顔 = かお · 目 = め · 口 = くち · 頭 = あたま"
+  },
+  {
+    "id": 1796986192154,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「目」の読み方は何ですか？",
+    "question_my": "「目」(မျက်စိ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みみ",
+        "romaji": "Mimi",
+        "is_correct": false,
+        "explain_my": "❌ 「みみ」= 「耳」 (နား)။ 「目」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かお",
+        "romaji": "Kao",
+        "is_correct": false,
+        "explain_my": "❌ 「かお」= 「顔」 (မျက်နှာ)။ 「目」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「目」= め (မျက်စိ)。"
+      },
+      {
+        "id": 4,
+        "text": "くち",
+        "romaji": "Kuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「くち」= 「口」 (ပါးစပ်)။ 「目」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 目 = め · 耳 = みみ · 顔 = かお · 口 = くち"
+  },
+  {
+    "id": 1796986192155,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「耳」の読み方は何ですか？",
+    "question_my": "「耳」(နား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": false,
+        "explain_my": "❌ 「め」= 「目」 (မျက်စိ)။ 「耳」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くち",
+        "romaji": "Kuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「くち」= 「口」 (ပါးစပ်)။ 「耳」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はな",
+        "romaji": "Hana",
+        "is_correct": false,
+        "explain_my": "❌ 「はな」= 「鼻」 (နှာခေါင်း)။ 「耳」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "みみ",
+        "romaji": "Mimi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「耳」= みみ (နား)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 耳 = みみ · 目 = め · 口 = くち · 鼻 = はな"
+  },
+  {
+    "id": 1796986192156,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「口」の読み方は何ですか？",
+    "question_my": "「口」(ပါးစပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くち",
+        "romaji": "Kuchi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「口」= くち (ပါးစပ်)。"
+      },
+      {
+        "id": 2,
+        "text": "みみ",
+        "romaji": "Mimi",
+        "is_correct": false,
+        "explain_my": "❌ 「みみ」= 「耳」 (နား)။ 「口」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": false,
+        "explain_my": "❌ 「め」= 「目」 (မျက်စိ)။ 「口」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "て",
+        "romaji": "Te",
+        "is_correct": false,
+        "explain_my": "❌ 「て」= 「手」 (လက်)။ 「口」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 口 = くち · 耳 = みみ · 目 = め · 手 = て"
+  },
+  {
+    "id": 1796986192157,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「手」の読み方は何ですか？",
+    "question_my": "「手」(လက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あし",
+        "romaji": "Ashi",
+        "is_correct": false,
+        "explain_my": "❌ 「あし」= 「足」 (ခြေထောက်)။ 「手」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "て",
+        "romaji": "Te",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「手」= て (လက်)。"
+      },
+      {
+        "id": 3,
+        "text": "くち",
+        "romaji": "Kuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「くち」= 「口」 (ပါးစပ်)။ 「手」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "からだ",
+        "romaji": "Karada",
+        "is_correct": false,
+        "explain_my": "❌ 「からだ」= 「体」 (ခန္ဓာကိုယ်)။ 「手」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 手 = て · 足 = あし · 口 = くち · 体 = からだ"
+  },
+  {
+    "id": 1796986192158,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「足」の読み方は何ですか？",
+    "question_my": "「足」(ခြေထောက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "て",
+        "romaji": "Te",
+        "is_correct": false,
+        "explain_my": "❌ 「て」= 「手」 (လက်)။ 「足」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "からだ",
+        "romaji": "Karada",
+        "is_correct": false,
+        "explain_my": "❌ 「からだ」= 「体」 (ခန္ဓာကိုယ်)။ 「足」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あし",
+        "romaji": "Ashi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「足」= あし (ခြေထောက်)。"
+      },
+      {
+        "id": 4,
+        "text": "あたま",
+        "romaji": "Atama",
+        "is_correct": false,
+        "explain_my": "❌ 「あたま」= 「頭」 (ဦးခေါင်း)။ 「足」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 足 = あし · 手 = て · 体 = からだ · 頭 = あたま"
+  },
+  {
+    "id": 1796986192159,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「体」の読み方は何ですか？",
+    "question_my": "「体」(ခန္ဓာကိုယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "て",
+        "romaji": "Te",
+        "is_correct": false,
+        "explain_my": "❌ 「て」= 「手」 (လက်)။ 「体」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "あし",
+        "romaji": "Ashi",
+        "is_correct": false,
+        "explain_my": "❌ 「あし」= 「足」 (ခြေထောက်)။ 「体」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "こころ",
+        "romaji": "Kokoro",
+        "is_correct": false,
+        "explain_my": "❌ 「こころ」= 「心」 (နှလုံး)။ 「体」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "からだ",
+        "romaji": "Karada",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「体」= からだ (ခန္ဓာကိုယ်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 体 = からだ · 手 = て · 足 = あし · 心 = こころ"
+  },
+  {
+    "id": 1796986192160,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「心」の読み方は何ですか？",
+    "question_my": "「心」(နှလုံး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こころ",
+        "romaji": "Kokoro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「心」= こころ (နှလုံး)。"
+      },
+      {
+        "id": 2,
+        "text": "からだ",
+        "romaji": "Karada",
+        "is_correct": false,
+        "explain_my": "❌ 「からだ」= 「体」 (ခန္ဓာကိုယ်)။ 「心」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "こえ",
+        "romaji": "Koe",
+        "is_correct": false,
+        "explain_my": "❌ 「こえ」= 「声」 (အသံ)။ 「心」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あたま",
+        "romaji": "Atama",
+        "is_correct": false,
+        "explain_my": "❌ 「あたま」= 「頭」 (ဦးခေါင်း)။ 「心」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 心 = こころ · 体 = からだ · 声 = こえ · 頭 = あたま"
+  },
+  {
+    "id": 1796986192161,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「声」の読み方は何ですか？",
+    "question_my": "「声」(အသံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くち",
+        "romaji": "Kuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「くち」= 「口」 (ပါးစပ်)။ 「声」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "こえ",
+        "romaji": "Koe",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「声」= こえ (အသံ)。"
+      },
+      {
+        "id": 3,
+        "text": "みみ",
+        "romaji": "Mimi",
+        "is_correct": false,
+        "explain_my": "❌ 「みみ」= 「耳」 (နား)။ 「声」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "こころ",
+        "romaji": "Kokoro",
+        "is_correct": false,
+        "explain_my": "❌ 「こころ」= 「心」 (နှလုံး)။ 「声」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 声 = こえ · 口 = くち · 耳 = みみ · 心 = こころ"
+  },
+  {
+    "id": 1796986192162,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「髪」の読み方は何ですか？",
+    "question_my": "「髪」(ဆံပင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あたま",
+        "romaji": "Atama",
+        "is_correct": false,
+        "explain_my": "❌ 「あたま」= 「頭」 (ဦးခေါင်း)။ 「髪」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かお",
+        "romaji": "Kao",
+        "is_correct": false,
+        "explain_my": "❌ 「かお」= 「顔」 (မျက်နှာ)။ 「髪」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かみ",
+        "romaji": "Kami",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「髪」= かみ (ဆံပင်)。"
+      },
+      {
+        "id": 4,
+        "text": "め",
+        "romaji": "Me",
+        "is_correct": false,
+        "explain_my": "❌ 「め」= 「目」 (မျက်စိ)။ 「髪」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 髪 = かみ · 頭 = あたま · 顔 = かお · 目 = め"
+  }
+]
