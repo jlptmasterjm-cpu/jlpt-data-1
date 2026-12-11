@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796985982670,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「朝食」の読み方は何ですか？",
+    "question_my": "「朝食」(မနက်စာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちょうしょく",
+        "romaji": "Choushoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「朝食」= ちょうしょく (မနက်စာ)。 「朝」= ちょう · 「食」= しょく。"
+      },
+      {
+        "id": 2,
+        "text": "ちゅうしょく",
+        "romaji": "Chuushoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゅうしょく」= 「昼食」 (နေ့လည်စာ)။ 「朝食」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ゆうしょく",
+        "romaji": "Yuushoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうしょく」= 「夕食」 (ညစာ)။ 「朝食」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ごはん",
+        "romaji": "Gohan",
+        "is_correct": false,
+        "explain_my": "❌ 「ごはん」= 「ご飯」 (ထမင်း)။ 「朝食」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 朝食 = ちょうしょく · 昼食 = ちゅうしょく · 夕食 = ゆうしょく · ご飯 = ごはん"
+  },
+  {
+    "id": 1796985982671,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「昼食」の読み方は何ですか？",
+    "question_my": "「昼食」(နေ့လည်စာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちょうしょく",
+        "romaji": "Choushoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうしょく」= 「朝食」 (မနက်စာ)။ 「昼食」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちゅうしょく",
+        "romaji": "Chuushoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「昼食」= ちゅうしょく (နေ့လည်စာ)。 「昼」= ちゅう · 「食」= しょく。"
+      },
+      {
+        "id": 3,
+        "text": "ゆうしょく",
+        "romaji": "Yuushoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうしょく」= 「夕食」 (ညစာ)။ 「昼食」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おかし",
+        "romaji": "Okashi",
+        "is_correct": false,
+        "explain_my": "❌ 「おかし」= 「お菓子」 (မုန့်)။ 「昼食」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 昼食 = ちゅうしょく · 朝食 = ちょうしょく · 夕食 = ゆうしょく · お菓子 = おかし"
+  },
+  {
+    "id": 1796985982672,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「夕食」の読み方は何ですか？",
+    "question_my": "「夕食」(ညစာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちょうしょく",
+        "romaji": "Choushoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうしょく」= 「朝食」 (မနက်စာ)။ 「夕食」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちゅうしょく",
+        "romaji": "Chuushoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゅうしょく」= 「昼食」 (နေ့လည်စာ)။ 「夕食」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ゆうしょく",
+        "romaji": "Yuushoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「夕食」= ゆうしょく (ညစာ)。 「夕」= ゆう · 「食」= しょく。"
+      },
+      {
+        "id": 4,
+        "text": "りょうり",
+        "romaji": "Ryouri",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうり」= 「料理」 (ဟင်းလျာ)။ 「夕食」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 夕食 = ゆうしょく · 朝食 = ちょうしょく · 昼食 = ちゅうしょく · 料理 = りょうり"
+  },
+  {
+    "id": 1796985982673,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「料理」の読み方は何ですか？",
+    "question_my": "「料理」(ဟင်းလျာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょくじ",
+        "romaji": "Shokuji",
+        "is_correct": false,
+        "explain_my": "❌ 「しょくじ」= 「食事」 (ထမင်းစားခြင်း)။ 「料理」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おかし",
+        "romaji": "Okashi",
+        "is_correct": false,
+        "explain_my": "❌ 「おかし」= 「お菓子」 (မုန့်)။ 「料理」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": false,
+        "explain_my": "❌ 「くだもの」= 「果物」 (သစ်သီး)။ 「料理」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "りょうり",
+        "romaji": "Ryouri",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「料理」= りょうり (ဟင်းလျာ)。 「料」= りょう · 「理」= り。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 料理 = りょうり · 食事 = しょくじ · お菓子 = おかし · 果物 = くだもの"
+  },
+  {
+    "id": 1796985982674,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「お菓子」の読み方は何ですか？",
+    "question_my": "「お菓子」(မုန့်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おかし",
+        "romaji": "Okashi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「お菓子」= おかし (မုန့်)。"
+      },
+      {
+        "id": 2,
+        "text": "りょうり",
+        "romaji": "Ryouri",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうり」= 「料理」 (ဟင်းလျာ)။ 「お菓子」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": false,
+        "explain_my": "❌ 「くだもの」= 「果物」 (သစ်သီး)။ 「お菓子」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": false,
+        "explain_my": "❌ 「パン」= パン (ပေါင်မုန့်)။ 「お菓子」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: お菓子 = おかし · 料理 = りょうり · 果物 = くだもの · パン = パン"
+  },
+  {
+    "id": 1796985982675,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「果物」の読み方は何ですか？",
+    "question_my": "「果物」(သစ်သီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "やさい",
+        "romaji": "Yasai",
+        "is_correct": false,
+        "explain_my": "❌ 「やさい」= 「野菜」 (ဟင်းသီးဟင်းရွက်)။ 「果物」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「果物」= くだもの (သစ်သီး)。 「果」= くだ · 「物」= もの。"
+      },
+      {
+        "id": 3,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": false,
+        "explain_my": "❌ 「にく」= 「肉」 (အသား)။ 「果物」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "さかな",
+        "romaji": "Sakana",
+        "is_correct": false,
+        "explain_my": "❌ 「さかな」= 「魚」 (ငါး)။ 「果物」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 果物 = くだもの · 野菜 = やさい · 肉 = にく · 魚 = さかな"
+  },
+  {
+    "id": 1796985982676,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「野菜」の読み方は何ですか？",
+    "question_my": "「野菜」(ဟင်းသီးဟင်းရွက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": false,
+        "explain_my": "❌ 「くだもの」= 「果物」 (သစ်သီး)။ 「野菜」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": false,
+        "explain_my": "❌ 「にく」= 「肉」 (အသား)။ 「野菜」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "やさい",
+        "romaji": "Yasai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「野菜」= やさい (ဟင်းသီးဟင်းရွက်)。 「野」= や · 「菜」= さい。"
+      },
+      {
+        "id": 4,
+        "text": "こめ",
+        "romaji": "Kome",
+        "is_correct": false,
+        "explain_my": "❌ 「こめ」= 「米」 (ဆန်)။ 「野菜」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 野菜 = やさい · 果物 = くだもの · 肉 = にく · 米 = こめ"
+  },
+  {
+    "id": 1796985982677,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「肉」の読み方は何ですか？",
+    "question_my": "「肉」(အသား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さかな",
+        "romaji": "Sakana",
+        "is_correct": false,
+        "explain_my": "❌ 「さかな」= 「魚」 (ငါး)။ 「肉」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "やさい",
+        "romaji": "Yasai",
+        "is_correct": false,
+        "explain_my": "❌ 「やさい」= 「野菜」 (ဟင်းသီးဟင်းရွက်)။ 「肉」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "こめ",
+        "romaji": "Kome",
+        "is_correct": false,
+        "explain_my": "❌ 「こめ」= 「米」 (ဆန်)။ 「肉」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「肉」= にく (အသား)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 肉 = にく · 魚 = さかな · 野菜 = やさい · 米 = こめ"
+  },
+  {
+    "id": 1796985982678,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「魚」の読み方は何ですか？",
+    "question_my": "「魚」(ငါး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さかな",
+        "romaji": "Sakana",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「魚」= さかな (ငါး)。"
+      },
+      {
+        "id": 2,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": false,
+        "explain_my": "❌ 「にく」= 「肉」 (အသား)။ 「魚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "やさい",
+        "romaji": "Yasai",
+        "is_correct": false,
+        "explain_my": "❌ 「やさい」= 「野菜」 (ဟင်းသီးဟင်းရွက်)။ 「魚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": false,
+        "explain_my": "❌ 「くだもの」= 「果物」 (သစ်သီး)။ 「魚」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 魚 = さかな · 肉 = にく · 野菜 = やさい · 果物 = くだもの"
+  },
+  {
+    "id": 1796985982679,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「米」の読み方は何ですか？",
+    "question_my": "「米」(ဆန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": false,
+        "explain_my": "❌ 「パン」= パン (ပေါင်မုန့်)။ 「米」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "こめ",
+        "romaji": "Kome",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「米」= こめ (ဆန်)。"
+      },
+      {
+        "id": 3,
+        "text": "ごはん",
+        "romaji": "Gohan",
+        "is_correct": false,
+        "explain_my": "❌ 「ごはん」= 「ご飯」 (ထမင်း)။ 「米」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "みず",
+        "romaji": "Mizu",
+        "is_correct": false,
+        "explain_my": "❌ 「みず」= 「水」 (ရေ)။ 「米」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 米 = こめ · パン = パン · ご飯 = ごはん · 水 = みず"
+  },
+  {
+    "id": 1796985982680,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「パン」の読み方は何ですか？",
+    "question_my": "「パン」(ပေါင်မုန့်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こめ",
+        "romaji": "Kome",
+        "is_correct": false,
+        "explain_my": "❌ 「こめ」= 「米」 (ဆန်)။ 「パン」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ごはん",
+        "romaji": "Gohan",
+        "is_correct": false,
+        "explain_my": "❌ 「ごはん」= 「ご飯」 (ထမင်း)။ 「パン」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「パン」= パン (ပေါင်မုန့်)。"
+      },
+      {
+        "id": 4,
+        "text": "おかし",
+        "romaji": "Okashi",
+        "is_correct": false,
+        "explain_my": "❌ 「おかし」= 「お菓子」 (မုန့်)။ 「パン」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: パン = パン · 米 = こめ · ご飯 = ごはん · お菓子 = おかし"
+  }
+]
