@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796985827193,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「卒業」の読み方は何ですか？",
+    "question_my": "「卒業」(ကျောင်းပြီးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "にゅうがく",
+        "romaji": "Nyuugaku",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうがく」= 「入学」(ကျောင်းဝင်ခြင်း)။ 「卒業」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "そつぎょう",
+        "romaji": "Sotsugyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「卒業」= そつぎょう (ကျောင်းပြီးခြင်း)။ 「卒」= そつ · 「業」= ぎょう。"
+      },
+      {
+        "id": 3,
+        "text": "けっこん",
+        "romaji": "Kekkon",
+        "is_correct": false,
+        "explain_my": "❌ 「けっこん」= 「結婚」(လက်ထပ်ခြင်း)။ 「卒業」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "たんじょうび",
+        "romaji": "Tanjoubi",
+        "is_correct": false,
+        "explain_my": "❌ 「たんじょうび」= 「誕生日」(မွေးနေ့)။ 「卒業」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 卒業 = そつぎょう · 入学 = にゅうがく · 結婚 = けっこん · 誕生日 = たんじょうび"
+  },
+  {
+    "id": 1796985827194,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「入学」の読み方は何ですか？",
+    "question_my": "「入学」(ကျောင်းဝင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そつぎょう",
+        "romaji": "Sotsugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「そつぎょう」= 「卒業」(ကျောင်းပြီးခြင်း)။ 「入学」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅぎょう",
+        "romaji": "Jugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅぎょう」= 「授業」(သင်ခန်းစာ)။ 「入学」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "がっこう",
+        "romaji": "Gakkou",
+        "is_correct": false,
+        "explain_my": "❌ 「がっこう」= 「学校」(ကျောင်း)။ 「入学」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "にゅうがく",
+        "romaji": "Nyuugaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「入学」= にゅうがく (ကျောင်းဝင်ခြင်း)။ 「入」= にゅう · 「学」= がく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 入学 = にゅうがく · 卒業 = そつぎょう · 授業 = じゅぎょう · 学校 = がっこう"
+  },
+  {
+    "id": 1796985827195,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「誕生日」の読み方は何ですか？",
+    "question_my": "「誕生日」(မွေးနေ့) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たんじょうび",
+        "romaji": "Tanjoubi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「誕生日」= たんじょうび (မွေးနေ့)။ 「誕」= たん · 「生」= じょう · 「日」= び。"
+      },
+      {
+        "id": 2,
+        "text": "けっこん",
+        "romaji": "Kekkon",
+        "is_correct": false,
+        "explain_my": "❌ 「けっこん」= 「結婚」(လက်ထပ်ခြင်း)။ 「誕生日」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "そつぎょう",
+        "romaji": "Sotsugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「そつぎょう」= 「卒業」(ကျောင်းပြီးခြင်း)။ 「誕生日」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "にゅうがく",
+        "romaji": "Nyuugaku",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうがく」= 「入学」(ကျောင်းဝင်ခြင်း)။ 「誕生日」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 誕生日 = たんじょうび · 結婚 = けっこん · 卒業 = そつぎょう · 入学 = にゅうがく"
+  },
+  {
+    "id": 1796985827196,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「授業」の読み方は何ですか？",
+    "question_my": "「授業」(သင်ခန်းစာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しけん",
+        "romaji": "Shiken",
+        "is_correct": false,
+        "explain_my": "❌ 「しけん」= 「試験」(စာမေးပွဲ)။ 「授業」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しゅくだい",
+        "romaji": "Shukudai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくだい」= 「宿題」(အိမ်စာ)။ 「授業」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "じゅぎょう",
+        "romaji": "Jugyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「授業」= じゅぎょう (သင်ခန်းစာ)။ 「授」= じゅ · 「業」= ぎょう。"
+      },
+      {
+        "id": 4,
+        "text": "きょうかしょ",
+        "romaji": "Kyoukasho",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうかしょ」= 「教科書」(ပြဋ္ဌာန်းစာအုပ်)။ 「授業」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 授業 = じゅぎょう · 試験 = しけん · 宿題 = しゅくだい · 教科書 = きょうかしょ"
+  },
+  {
+    "id": 1796985827197,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「宿題」の読み方は何ですか？",
+    "question_my": "「宿題」(အိမ်စာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅぎょう",
+        "romaji": "Jugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅぎょう」= 「授業」(သင်ခန်းစာ)။ 「宿題」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しゅくだい",
+        "romaji": "Shukudai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「宿題」= しゅくだい (အိမ်စာ)။ 「宿」= しゅく · 「題」= だい。"
+      },
+      {
+        "id": 3,
+        "text": "しけん",
+        "romaji": "Shiken",
+        "is_correct": false,
+        "explain_my": "❌ 「しけん」= 「試験」(စာမေးပွဲ)။ 「宿題」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "きょうかしょ",
+        "romaji": "Kyoukasho",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうかしょ」= 「教科書」(ပြဋ္ဌာန်းစာအုပ်)။ 「宿題」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 宿題 = しゅくだい · 授業 = じゅぎょう · 試験 = しけん · 教科書 = きょうかしょ"
+  },
+  {
+    "id": 1796985827198,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「教科書」の読み方は何ですか？",
+    "question_my": "「教科書」(ပြဋ္ဌာန်းစာအုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅぎょう",
+        "romaji": "Jugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅぎょう」= 「授業」(သင်ခန်းစာ)။ 「教科書」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しゅくだい",
+        "romaji": "Shukudai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくだい」= 「宿題」(အိမ်စာ)။ 「教科書」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ほん",
+        "romaji": "Hon",
+        "is_correct": false,
+        "explain_my": "❌ 「ほん」= 「本」(စာအုပ်)။ 「教科書」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きょうかしょ",
+        "romaji": "Kyoukasho",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「教科書」= きょうかしょ (ပြဋ္ဌာန်းစာအုပ်)။ 「教」= きょう · 「科」= か · 「書」= しょ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 教科書 = きょうかしょ · 授業 = じゅぎょう · 宿題 = しゅくだい · 本 = ほん"
+  },
+  {
+    "id": 1796985827199,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「学校」の読み方は何ですか？",
+    "question_my": "「学校」(ကျောင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がっこう",
+        "romaji": "Gakkou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「学校」= がっこう (ကျောင်း)။ 「学」= がっ · 「校」= こう。"
+      },
+      {
+        "id": 2,
+        "text": "がくせい",
+        "romaji": "Gakusei",
+        "is_correct": false,
+        "explain_my": "❌ 「がくせい」= 「学生」(ကျောင်းသား)။ 「学校」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "せんせい",
+        "romaji": "Sensei",
+        "is_correct": false,
+        "explain_my": "❌ 「せんせい」= 「先生」(ဆရာ)။ 「学校」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "じゅぎょう",
+        "romaji": "Jugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅぎょう」= 「授業」(သင်ခန်းစာ)။ 「学校」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 学校 = がっこう · 学生 = がくせい · 先生 = せんせい · 授業 = じゅぎょう"
+  },
+  {
+    "id": 1796985827200,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「学生」の読み方は何ですか？",
+    "question_my": "「学生」(ကျောင်းသား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がっこう",
+        "romaji": "Gakkou",
+        "is_correct": false,
+        "explain_my": "❌ 「がっこう」= 「学校」(ကျောင်း)။ 「学生」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せんせい",
+        "romaji": "Sensei",
+        "is_correct": false,
+        "explain_my": "❌ 「せんせい」= 「先生」(ဆရာ)။ 「学生」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "がくせい",
+        "romaji": "Gakusei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「学生」= がくせい (ကျောင်းသား)။ 「学」= がく · 「生」= せい。"
+      },
+      {
+        "id": 4,
+        "text": "ともだち",
+        "romaji": "Tomodachi",
+        "is_correct": false,
+        "explain_my": "❌ 「ともだち」= 「友達」(သူငယ်ချင်း)။ 「学生」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 学生 = がくせい · 学校 = がっこう · 先生 = せんせい · 友達 = ともだち"
+  },
+  {
+    "id": 1796985827201,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「先生」の読み方は何ですか？",
+    "question_my": "「先生」(ဆရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がくせい",
+        "romaji": "Gakusei",
+        "is_correct": false,
+        "explain_my": "❌ 「がくせい」= 「学生」(ကျောင်းသား)။ 「先生」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "せんせい",
+        "romaji": "Sensei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「先生」= せんせい (ဆရာ)။ 「先」= せん · 「生」= せい。"
+      },
+      {
+        "id": 3,
+        "text": "ともだち",
+        "romaji": "Tomodachi",
+        "is_correct": false,
+        "explain_my": "❌ 「ともだち」= 「友達」(သူငယ်ချင်း)။ 「先生」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "がっこう",
+        "romaji": "Gakkou",
+        "is_correct": false,
+        "explain_my": "❌ 「がっこう」= 「学校」(ကျောင်း)။ 「先生」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 先生 = せんせい · 学生 = がくせい · 友達 = ともだち · 学校 = がっこう"
+  },
+  {
+    "id": 1796985827202,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「午前」の読み方は何ですか？",
+    "question_my": "「午前」(နံနက်ပိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ごご",
+        "romaji": "Gogo",
+        "is_correct": false,
+        "explain_my": "❌ 「ごご」= 「午後」(နေ့လည်ပိုင်း)။ 「午前」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "よる",
+        "romaji": "Yoru",
+        "is_correct": false,
+        "explain_my": "❌ 「よる」= 「夜」(ည)။ 「午前」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あさ",
+        "romaji": "Asa",
+        "is_correct": false,
+        "explain_my": "❌ 「あさ」= 「朝」(မနက်)။ 「午前」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ごぜん",
+        "romaji": "Gozen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「午前」= ごぜん (နံနက်ပိုင်း)။ 「午」= ご · 「前」= ぜん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 午前 = ごぜん · 午後 = ごご · 夜 = よる · 朝 = あさ"
+  },
+  {
+    "id": 1796985827203,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「午後」の読み方は何ですか？",
+    "question_my": "「午後」(နေ့လည်ပိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ごご",
+        "romaji": "Gogo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「午後」= ごご (နေ့လည်ပိုင်း)။ 「午」= ご · 「後」= ご。"
+      },
+      {
+        "id": 2,
+        "text": "ごぜん",
+        "romaji": "Gozen",
+        "is_correct": false,
+        "explain_my": "❌ 「ごぜん」= 「午前」(နံနက်ပိုင်း)။ 「午後」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よる",
+        "romaji": "Yoru",
+        "is_correct": false,
+        "explain_my": "❌ 「よる」= 「夜」(ည)။ 「午後」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆうがた",
+        "romaji": "Yuugata",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうがた」= 「夕方」(ညနေပိုင်း)။ 「午後」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 午後 = ごご · 午前 = ごぜん · 夜 = よる · 夕方 = ゆうがた"
+  }
+]
