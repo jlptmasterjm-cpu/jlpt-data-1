@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796984813253,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「海」の読み方は何ですか？",
+    "question_my": "「海」(ပင်လယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "やま",
+        "romaji": "Yama",
+        "is_correct": false,
+        "explain_my": "❌ 「やま」= 「山」(တောင်)။ 「海」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "うみ",
+        "romaji": "Umi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「海」= うみ (ပင်လယ်)။"
+      },
+      {
+        "id": 3,
+        "text": "かわ",
+        "romaji": "Kawa",
+        "is_correct": false,
+        "explain_my": "❌ 「かわ」= 「川」(မြစ်)။ 「海」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "もり",
+        "romaji": "Mori",
+        "is_correct": false,
+        "explain_my": "❌ 「もり」= 「森」(တော)။ 「海」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 海 = うみ · 山 = やま · 川 = かわ · 森 = もり"
+  },
+  {
+    "id": 1796984813254,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「空」の読み方は何ですか？",
+    "question_my": "「空」(ကောင်းကင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほし",
+        "romaji": "Hoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ほし」= 「星」(ကြယ်)။ 「空」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「雨」(မိုး)။ 「空」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かぜ",
+        "romaji": "Kaze",
+        "is_correct": false,
+        "explain_my": "❌ 「かぜ」= 「風」(လေ)။ 「空」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "そら",
+        "romaji": "Sora",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「空」= そら (ကောင်းကင်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 空 = そら · 星 = ほし · 雨 = あめ · 風 = かぜ"
+  },
+  {
+    "id": 1796984813255,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「星」の読み方は何ですか？",
+    "question_my": "「星」(ကြယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほし",
+        "romaji": "Hoshi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「星」= ほし (ကြယ်)။"
+      },
+      {
+        "id": 2,
+        "text": "つき",
+        "romaji": "Tsuki",
+        "is_correct": false,
+        "explain_my": "❌ 「つき」= 「月」(လ)။ 「星」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ひ",
+        "romaji": "Hi",
+        "is_correct": false,
+        "explain_my": "❌ 「ひ」= 「火」(မီး)။ 「星」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆき",
+        "romaji": "Yuki",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆき」= 「雪」(နှင်း)။ 「星」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 星 = ほし · 月 = つき · 火 = ひ · 雪 = ゆき"
+  },
+  {
+    "id": 1796984813256,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「月」の読み方は何ですか？",
+    "question_my": "「月」(လ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひ",
+        "romaji": "Hi",
+        "is_correct": false,
+        "explain_my": "❌ 「ひ」= 「火」(မီး)။ 「月」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かぜ",
+        "romaji": "Kaze",
+        "is_correct": false,
+        "explain_my": "❌ 「かぜ」= 「風」(လေ)။ 「月」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "つき",
+        "romaji": "Tsuki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「月」= つき (လ)။ တစ်လုံးတည်းဆို つき၊ စကားလုံးပေါင်းရင် げつ (月曜日 = げつようび)။"
+      },
+      {
+        "id": 4,
+        "text": "そら",
+        "romaji": "Sora",
+        "is_correct": false,
+        "explain_my": "❌ 「そら」= 「空」(ကောင်းကင်)။ 「月」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 月 = つき · 火 = ひ · 風 = かぜ · 空 = そら"
+  },
+  {
+    "id": 1796984813257,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「火」の読み方は何ですか？",
+    "question_my": "「火」(မီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かね",
+        "romaji": "Kane",
+        "is_correct": false,
+        "explain_my": "❌ 「かね」= 「金」(ရွှေ/ငွေ)။ 「火」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ひ",
+        "romaji": "Hi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「火」= ひ (မီး)။"
+      },
+      {
+        "id": 3,
+        "text": "つち",
+        "romaji": "Tsuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「つち」= 「土」(မြေ)။ 「火」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「雨」(မိုး)။ 「火」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 火 = ひ · 金 = かね · 土 = つち · 雨 = あめ"
+  },
+  {
+    "id": 1796984813258,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「木」の読み方は何ですか？",
+    "question_my": "「木」(သစ်ပင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はな",
+        "romaji": "Hana",
+        "is_correct": false,
+        "explain_my": "❌ 「はな」= 「花」(ပန်း)။ 「木」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かわ",
+        "romaji": "Kawa",
+        "is_correct": false,
+        "explain_my": "❌ 「かわ」= 「川」(မြစ်)။ 「木」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "やま",
+        "romaji": "Yama",
+        "is_correct": false,
+        "explain_my": "❌ 「やま」= 「山」(တောင်)။ 「木」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "き",
+        "romaji": "Ki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「木」= き (သစ်ပင်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 木 = き · 花 = はな · 川 = かわ · 山 = やま"
+  },
+  {
+    "id": 1796984813259,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「金」の読み方は何ですか？",
+    "question_my": "「金」(ရွှေ/ငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かね",
+        "romaji": "Kane",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「金」= かね (ရွှေ/ငွေ)။"
+      },
+      {
+        "id": 2,
+        "text": "つち",
+        "romaji": "Tsuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「つち」= 「土」(မြေ)။ 「金」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "き",
+        "romaji": "Ki",
+        "is_correct": false,
+        "explain_my": "❌ 「き」= 「木」(သစ်ပင်)။ 「金」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "うみ",
+        "romaji": "Umi",
+        "is_correct": false,
+        "explain_my": "❌ 「うみ」= 「海」(ပင်လယ်)။ 「金」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 金 = かね · 土 = つち · 木 = き · 海 = うみ"
+  },
+  {
+    "id": 1796984813260,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「土」の読み方は何ですか？",
+    "question_my": "「土」(မြေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆき",
+        "romaji": "Yuki",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆき」= 「雪」(နှင်း)။ 「土」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "もり",
+        "romaji": "Mori",
+        "is_correct": false,
+        "explain_my": "❌ 「もり」= 「森」(တော)။ 「土」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "つち",
+        "romaji": "Tsuchi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「土」= つち (မြေ)။"
+      },
+      {
+        "id": 4,
+        "text": "ほし",
+        "romaji": "Hoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ほし」= 「星」(ကြယ်)။ 「土」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 土 = つち · 雪 = ゆき · 森 = もり · 星 = ほし"
+  },
+  {
+    "id": 1796984813261,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「雨」の読み方は何ですか？",
+    "question_my": "「雨」(မိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆき",
+        "romaji": "Yuki",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆき」= 「雪」(နှင်း)။ 「雨」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「雨」= あめ (မိုး)။"
+      },
+      {
+        "id": 3,
+        "text": "かぜ",
+        "romaji": "Kaze",
+        "is_correct": false,
+        "explain_my": "❌ 「かぜ」= 「風」(လေ)။ 「雨」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くも",
+        "romaji": "Kumo",
+        "is_correct": false,
+        "explain_my": "❌ 「くも」= 「雲」(တိမ်)။ 「雨」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 雨 = あめ · 雪 = ゆき · 風 = かぜ · 雲 = くも"
+  },
+  {
+    "id": 1796984813262,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「雪」の読み方は何ですか？",
+    "question_my": "「雪」(နှင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「雨」(မိုး)။ 「雪」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "そら",
+        "romaji": "Sora",
+        "is_correct": false,
+        "explain_my": "❌ 「そら」= 「空」(ကောင်းကင်)။ 「雪」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かぜ",
+        "romaji": "Kaze",
+        "is_correct": false,
+        "explain_my": "❌ 「かぜ」= 「風」(လေ)။ 「雪」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆき",
+        "romaji": "Yuki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「雪」= ゆき (နှင်း)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 雪 = ゆき · 雨 = あめ · 空 = そら · 風 = かぜ"
+  },
+  {
+    "id": 1796984813263,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「風」の読み方は何ですか？",
+    "question_my": "「風」(လေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あめ",
+        "romaji": "Ame",
+        "is_correct": false,
+        "explain_my": "❌ 「あめ」= 「雨」(မိုး)။ 「風」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くも",
+        "romaji": "Kumo",
+        "is_correct": false,
+        "explain_my": "❌ 「くも」= 「雲」(တိမ်)။ 「風」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かぜ",
+        "romaji": "Kaze",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「風」= かぜ (လေ)။"
+      },
+      {
+        "id": 4,
+        "text": "ひ",
+        "romaji": "Hi",
+        "is_correct": false,
+        "explain_my": "❌ 「ひ」= 「火」(မီး)။ 「風」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 風 = かぜ · 雨 = あめ · 雲 = くも · 火 = ひ"
+  }
+]
