@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986276158,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「起きる」の読み方は何ですか？",
+    "question_my": "「起きる」(နိုးထသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おきる",
+        "romaji": "Okiru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「起きる」= おきる (နိုးထသည်)。"
+      },
+      {
+        "id": 2,
+        "text": "ねる",
+        "romaji": "Neru",
+        "is_correct": false,
+        "explain_my": "❌ 「ねる」= 「寝る」 (အိပ်သည်)။ 「起きる」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はたらく",
+        "romaji": "Hataraku",
+        "is_correct": false,
+        "explain_my": "❌ 「はたらく」= 「働く」 (အလုပ်လုပ်သည်)။ 「起きる」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」 (လမ်းလျှောက်သည်)။ 「起きる」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 起きる = おきる · 寝る = ねる · 働く = はたらく · 歩く = あるく"
+  },
+  {
+    "id": 1796986276159,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「寝る」の読み方は何ですか？",
+    "question_my": "「寝る」(အိပ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おきる",
+        "romaji": "Okiru",
+        "is_correct": false,
+        "explain_my": "❌ 「おきる」= 「起きる」 (နိုးထသည်)။ 「寝る」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ねる",
+        "romaji": "Neru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「寝る」= ねる (အိပ်သည်)。"
+      },
+      {
+        "id": 3,
+        "text": "やすむ",
+        "romaji": "Yasumu",
+        "is_correct": false,
+        "explain_my": "❌ 「やすむ」= 「休む」 (အနားယူသည်)။ 「寝る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "すわる",
+        "romaji": "Suwaru",
+        "is_correct": false,
+        "explain_my": "❌ 「すわる」= 「座る」 (ထိုင်သည်)။ 「寝る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 寝る = ねる · 起きる = おきる · 休む = やすむ · 座る = すわる"
+  },
+  {
+    "id": 1796986276160,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「働く」の読み方は何ですか？",
+    "question_my": "「働く」(အလုပ်လုပ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "やすむ",
+        "romaji": "Yasumu",
+        "is_correct": false,
+        "explain_my": "❌ 「やすむ」= 「休む」 (အနားယူသည်)။ 「働く」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」 (လမ်းလျှောက်သည်)။ 「働く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はたらく",
+        "romaji": "Hataraku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「働く」= はたらく (အလုပ်လုပ်သည်)。"
+      },
+      {
+        "id": 4,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": false,
+        "explain_my": "❌ 「はしる」= 「走る」 (ပြေးသည်)။ 「働く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 働く = はたらく · 休む = やすむ · 歩く = あるく · 走る = はしる"
+  },
+  {
+    "id": 1796986276161,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「休む」の読み方は何ですか？",
+    "question_my": "「休む」(အနားယူသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はたらく",
+        "romaji": "Hataraku",
+        "is_correct": false,
+        "explain_my": "❌ 「はたらく」= 「働く」 (အလုပ်လုပ်သည်)။ 「休む」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ねる",
+        "romaji": "Neru",
+        "is_correct": false,
+        "explain_my": "❌ 「ねる」= 「寝る」 (အိပ်သည်)။ 「休む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "すわる",
+        "romaji": "Suwaru",
+        "is_correct": false,
+        "explain_my": "❌ 「すわる」= 「座る」 (ထိုင်သည်)။ 「休む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "やすむ",
+        "romaji": "Yasumu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「休む」= やすむ (အနားယူသည်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 休む = やすむ · 働く = はたらく · 寝る = ねる · 座る = すわる"
+  },
+  {
+    "id": 1796986276162,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「歩く」の読み方は何ですか？",
+    "question_my": "「歩く」(လမ်းလျှောက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「歩く」= あるく (လမ်းလျှောက်သည်)。"
+      },
+      {
+        "id": 2,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": false,
+        "explain_my": "❌ 「はしる」= 「走る」 (ပြေးသည်)။ 「歩く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "たつ",
+        "romaji": "Tatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「たつ」= 「立つ」 (ရပ်သည်)။ 「歩く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "すわる",
+        "romaji": "Suwaru",
+        "is_correct": false,
+        "explain_my": "❌ 「すわる」= 「座る」 (ထိုင်သည်)။ 「歩く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 歩く = あるく · 走る = はしる · 立つ = たつ · 座る = すわる"
+  },
+  {
+    "id": 1796986276163,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「走る」の読み方は何ですか？",
+    "question_my": "「走る」(ပြေးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」 (လမ်းလျှောက်သည်)။ 「走る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「走る」= はしる (ပြေးသည်)。"
+      },
+      {
+        "id": 3,
+        "text": "たつ",
+        "romaji": "Tatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「たつ」= 「立つ」 (ရပ်သည်)။ 「走る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "はたらく",
+        "romaji": "Hataraku",
+        "is_correct": false,
+        "explain_my": "❌ 「はたらく」= 「働く」 (အလုပ်လုပ်သည်)။ 「走る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 走る = はしる · 歩く = あるく · 立つ = たつ · 働く = はたらく"
+  },
+  {
+    "id": 1796986276164,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「座る」の読み方は何ですか？",
+    "question_my": "「座る」(ထိုင်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たつ",
+        "romaji": "Tatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「たつ」= 「立つ」 (ရပ်သည်)။ 「座る」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ねる",
+        "romaji": "Neru",
+        "is_correct": false,
+        "explain_my": "❌ 「ねる」= 「寝る」 (အိပ်သည်)။ 「座る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "すわる",
+        "romaji": "Suwaru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「座る」= すわる (ထိုင်သည်)。"
+      },
+      {
+        "id": 4,
+        "text": "やすむ",
+        "romaji": "Yasumu",
+        "is_correct": false,
+        "explain_my": "❌ 「やすむ」= 「休む」 (အနားယူသည်)။ 「座る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 座る = すわる · 立つ = たつ · 寝る = ねる · 休む = やすむ"
+  },
+  {
+    "id": 1796986276165,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「立つ」の読み方は何ですか？",
+    "question_my": "「立つ」(ရပ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "すわる",
+        "romaji": "Suwaru",
+        "is_correct": false,
+        "explain_my": "❌ 「すわる」= 「座る」 (ထိုင်သည်)။ 「立つ」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」 (လမ်းလျှောက်သည်)။ 「立つ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": false,
+        "explain_my": "❌ 「はしる」= 「走る」 (ပြေးသည်)။ 「立つ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "たつ",
+        "romaji": "Tatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「立つ」= たつ (ရပ်သည်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 立つ = たつ · 座る = すわる · 歩く = あるく · 走る = はしる"
+  },
+  {
+    "id": 1796986276166,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「開ける」の読み方は何ですか？",
+    "question_my": "「開ける」(ဖွင့်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あける",
+        "romaji": "Akeru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「開ける」= あける (ဖွင့်သည်)。"
+      },
+      {
+        "id": 2,
+        "text": "しめる",
+        "romaji": "Shimeru",
+        "is_correct": false,
+        "explain_my": "❌ 「しめる」= 「閉める」 (ပိတ်သည်)။ 「開ける」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "あらう",
+        "romaji": "Arau",
+        "is_correct": false,
+        "explain_my": "❌ 「あらう」= 「洗う」 (ဆေးသည်)။ 「開ける」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "はたらく",
+        "romaji": "Hataraku",
+        "is_correct": false,
+        "explain_my": "❌ 「はたらく」= 「働く」 (အလုပ်လုပ်သည်)။ 「開ける」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 開ける = あける · 閉める = しめる · 洗う = あらう · 働く = はたらく"
+  },
+  {
+    "id": 1796986276167,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「閉める」の読み方は何ですか？",
+    "question_my": "「閉める」(ပိတ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あける",
+        "romaji": "Akeru",
+        "is_correct": false,
+        "explain_my": "❌ 「あける」= 「開ける」 (ဖွင့်သည်)။ 「閉める」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しめる",
+        "romaji": "Shimeru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「閉める」= しめる (ပိတ်သည်)。"
+      },
+      {
+        "id": 3,
+        "text": "あらう",
+        "romaji": "Arau",
+        "is_correct": false,
+        "explain_my": "❌ 「あらう」= 「洗う」 (ဆေးသည်)။ 「閉める」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ねる",
+        "romaji": "Neru",
+        "is_correct": false,
+        "explain_my": "❌ 「ねる」= 「寝る」 (အိပ်သည်)။ 「閉める」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 閉める = しめる · 開ける = あける · 洗う = あらう · 寝る = ねる"
+  },
+  {
+    "id": 1796986276168,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「洗う」の読み方は何ですか？",
+    "question_my": "「洗う」(ဆေးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あける",
+        "romaji": "Akeru",
+        "is_correct": false,
+        "explain_my": "❌ 「あける」= 「開ける」 (ဖွင့်သည်)။ 「洗う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しめる",
+        "romaji": "Shimeru",
+        "is_correct": false,
+        "explain_my": "❌ 「しめる」= 「閉める」 (ပိတ်သည်)။ 「洗う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あらう",
+        "romaji": "Arau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「洗う」= あらう (ဆေးသည်)。"
+      },
+      {
+        "id": 4,
+        "text": "はたらく",
+        "romaji": "Hataraku",
+        "is_correct": false,
+        "explain_my": "❌ 「はたらく」= 「働く」 (အလုပ်လုပ်သည်)။ 「洗う」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 洗う = あらう · 開ける = あける · 閉める = しめる · 働く = はたらく"
+  }
+]
