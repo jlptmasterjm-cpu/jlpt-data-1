@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986236150,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今日」の読み方は何ですか？",
+    "question_my": "「今日」(ဒီနေ့) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょう",
+        "romaji": "Kyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今日」= きょう (ဒီနေ့)。"
+      },
+      {
+        "id": 2,
+        "text": "あした",
+        "romaji": "Ashita",
+        "is_correct": false,
+        "explain_my": "❌ 「あした」= 「明日」 (မနက်ဖြန်)။ 「今日」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きのう",
+        "romaji": "Kinou",
+        "is_correct": false,
+        "explain_my": "❌ 「きのう」= 「昨日」 (မနေ့က)။ 「今日」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "こんしゅう",
+        "romaji": "Konshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんしゅう」= 「今週」 (ဒီအပတ်)။ 「今日」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今日 = きょう · 明日 = あした · 昨日 = きのう · 今週 = こんしゅう"
+  },
+  {
+    "id": 1796986236151,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「明日」の読み方は何ですか？",
+    "question_my": "「明日」(မနက်ဖြန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょう",
+        "romaji": "Kyou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょう」= 「今日」 (ဒီနေ့)။ 「明日」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あした",
+        "romaji": "Ashita",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「明日」= あした (မနက်ဖြန်)。"
+      },
+      {
+        "id": 3,
+        "text": "きのう",
+        "romaji": "Kinou",
+        "is_correct": false,
+        "explain_my": "❌ 「きのう」= 「昨日」 (မနေ့က)။ 「明日」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "らいしゅう",
+        "romaji": "Raishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいしゅう」= 「来週」 (နောက်အပတ်)။ 「明日」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 明日 = あした · 今日 = きょう · 昨日 = きのう · 来週 = らいしゅう"
+  },
+  {
+    "id": 1796986236152,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「昨日」の読み方は何ですか？",
+    "question_my": "「昨日」(မနေ့က) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょう",
+        "romaji": "Kyou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょう」= 「今日」 (ဒီနေ့)။ 「昨日」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あした",
+        "romaji": "Ashita",
+        "is_correct": false,
+        "explain_my": "❌ 「あした」= 「明日」 (မနက်ဖြန်)။ 「昨日」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きのう",
+        "romaji": "Kinou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「昨日」= きのう (မနေ့က)。"
+      },
+      {
+        "id": 4,
+        "text": "せんしゅう",
+        "romaji": "Senshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんしゅう」= 「先週」 (ပြီးခဲ့တဲ့အပတ်)။ 「昨日」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 昨日 = きのう · 今日 = きょう · 明日 = あした · 先週 = せんしゅう"
+  },
+  {
+    "id": 1796986236153,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今週」の読み方は何ですか？",
+    "question_my": "「今週」(ဒီအပတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "らいしゅう",
+        "romaji": "Raishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいしゅう」= 「来週」 (နောက်အပတ်)။ 「今週」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せんしゅう",
+        "romaji": "Senshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんしゅう」= 「先週」 (ပြီးခဲ့တဲ့အပတ်)။ 「今週」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "こんげつ",
+        "romaji": "Kongetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんげつ」= 「今月」 (ဒီလ)။ 「今週」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "こんしゅう",
+        "romaji": "Konshuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今週」= こんしゅう (ဒီအပတ်)。 「今」= こん · 「週」= しゅう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今週 = こんしゅう · 来週 = らいしゅう · 先週 = せんしゅう · 今月 = こんげつ"
+  },
+  {
+    "id": 1796986236154,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「来週」の読み方は何ですか？",
+    "question_my": "「来週」(နောက်အပတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "らいしゅう",
+        "romaji": "Raishuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「来週」= らいしゅう (နောက်အပတ်)。 「来」= らい · 「週」= しゅう。"
+      },
+      {
+        "id": 2,
+        "text": "こんしゅう",
+        "romaji": "Konshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんしゅう」= 「今週」 (ဒီအပတ်)။ 「来週」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "せんしゅう",
+        "romaji": "Senshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんしゅう」= 「先週」 (ပြီးခဲ့တဲ့အပတ်)။ 「来週」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "らいげつ",
+        "romaji": "Raigetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいげつ」= 「来月」 (နောက်လ)။ 「来週」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 来週 = らいしゅう · 今週 = こんしゅう · 先週 = せんしゅう · 来月 = らいげつ"
+  },
+  {
+    "id": 1796986236155,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「先週」の読み方は何ですか？",
+    "question_my": "「先週」(ပြီးခဲ့တဲ့အပတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんしゅう",
+        "romaji": "Konshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんしゅう」= 「今週」 (ဒီအပတ်)။ 「先週」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せんしゅう",
+        "romaji": "Senshuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「先週」= せんしゅう (ပြီးခဲ့တဲ့အပတ်)。 「先」= せん · 「週」= しゅう。"
+      },
+      {
+        "id": 3,
+        "text": "らいしゅう",
+        "romaji": "Raishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいしゅう」= 「来週」 (နောက်အပတ်)။ 「先週」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "せんげつ",
+        "romaji": "Sengetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんげつ」= 「先月」 (ပြီးခဲ့တဲ့လ)။ 「先週」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 先週 = せんしゅう · 今週 = こんしゅう · 来週 = らいしゅう · 先月 = せんげつ"
+  },
+  {
+    "id": 1796986236156,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今月」の読み方は何ですか？",
+    "question_my": "「今月」(ဒီလ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "らいげつ",
+        "romaji": "Raigetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいげつ」= 「来月」 (နောက်လ)။ 「今月」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せんげつ",
+        "romaji": "Sengetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんげつ」= 「先月」 (ပြီးခဲ့တဲ့လ)။ 「今月」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "こんげつ",
+        "romaji": "Kongetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今月」= こんげつ (ဒီလ)。 「今」= こん · 「月」= げつ。"
+      },
+      {
+        "id": 4,
+        "text": "こんしゅう",
+        "romaji": "Konshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんしゅう」= 「今週」 (ဒီအပတ်)။ 「今月」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今月 = こんげつ · 来月 = らいげつ · 先月 = せんげつ · 今週 = こんしゅう"
+  },
+  {
+    "id": 1796986236157,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「来月」の読み方は何ですか？",
+    "question_my": "「来月」(နောက်လ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんげつ",
+        "romaji": "Kongetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんげつ」= 「今月」 (ဒီလ)။ 「来月」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せんげつ",
+        "romaji": "Sengetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんげつ」= 「先月」 (ပြီးခဲ့တဲ့လ)။ 「来月」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "らいしゅう",
+        "romaji": "Raishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいしゅう」= 「来週」 (နောက်အပတ်)။ 「来月」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "らいげつ",
+        "romaji": "Raigetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「来月」= らいげつ (နောက်လ)。 「来」= らい · 「月」= げつ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 来月 = らいげつ · 今月 = こんげつ · 先月 = せんげつ · 来週 = らいしゅう"
+  },
+  {
+    "id": 1796986236158,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「先月」の読み方は何ですか？",
+    "question_my": "「先月」(ပြီးခဲ့တဲ့လ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せんげつ",
+        "romaji": "Sengetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「先月」= せんげつ (ပြီးခဲ့တဲ့လ)。 「先」= せん · 「月」= げつ。"
+      },
+      {
+        "id": 2,
+        "text": "こんげつ",
+        "romaji": "Kongetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんげつ」= 「今月」 (ဒီလ)။ 「先月」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "らいげつ",
+        "romaji": "Raigetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいげつ」= 「来月」 (နောက်လ)။ 「先月」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "せんしゅう",
+        "romaji": "Senshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんしゅう」= 「先週」 (ပြီးခဲ့တဲ့အပတ်)။ 「先月」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 先月 = せんげつ · 今月 = こんげつ · 来月 = らいげつ · 先週 = せんしゅう"
+  },
+  {
+    "id": 1796986236159,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今年」の読み方は何ですか？",
+    "question_my": "「今年」(ဒီနှစ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょねん",
+        "romaji": "Kyonen",
+        "is_correct": false,
+        "explain_my": "❌ 「きょねん」= 「去年」 (မနှစ်က)။ 「今年」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ことし",
+        "romaji": "Kotoshi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今年」= ことし (ဒီနှစ်)。 「今」= こ · 「年」= とし。"
+      },
+      {
+        "id": 3,
+        "text": "こんげつ",
+        "romaji": "Kongetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんげつ」= 「今月」 (ဒီလ)။ 「今年」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "こんしゅう",
+        "romaji": "Konshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんしゅう」= 「今週」 (ဒီအပတ်)။ 「今年」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今年 = ことし · 去年 = きょねん · 今月 = こんげつ · 今週 = こんしゅう"
+  },
+  {
+    "id": 1796986236160,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「去年」の読み方は何ですか？",
+    "question_my": "「去年」(မနှစ်က) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ことし",
+        "romaji": "Kotoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ことし」= 「今年」 (ဒီနှစ်)။ 「去年」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せんげつ",
+        "romaji": "Sengetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんげつ」= 「先月」 (ပြီးခဲ့တဲ့လ)။ 「去年」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "きょねん",
+        "romaji": "Kyonen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「去年」= きょねん (မနှစ်က)。 「去」= きょ · 「年」= ねん。"
+      },
+      {
+        "id": 4,
+        "text": "せんしゅう",
+        "romaji": "Senshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんしゅう」= 「先週」 (ပြီးခဲ့တဲ့အပတ်)။ 「去年」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 去年 = きょねん · 今年 = ことし · 先月 = せんげつ · 先週 = せんしゅう"
+  }
+]
