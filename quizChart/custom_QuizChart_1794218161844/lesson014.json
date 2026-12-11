@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986257926,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「赤」の読み方は何ですか？",
+    "question_my": "「赤」(အနီရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あか",
+        "romaji": "Aka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「赤」= あか (အနီရောင်)。"
+      },
+      {
+        "id": 2,
+        "text": "あお",
+        "romaji": "Ao",
+        "is_correct": false,
+        "explain_my": "❌ 「あお」= 「青」 (အပြာရောင်)။ 「赤」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "しろ",
+        "romaji": "Shiro",
+        "is_correct": false,
+        "explain_my": "❌ 「しろ」= 「白」 (အဖြူရောင်)။ 「赤」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くろ",
+        "romaji": "Kuro",
+        "is_correct": false,
+        "explain_my": "❌ 「くろ」= 「黒」 (အမည်းရောင်)။ 「赤」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 赤 = あか · 青 = あお · 白 = しろ · 黒 = くろ"
+  },
+  {
+    "id": 1796986257927,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「青」の読み方は何ですか？",
+    "question_my": "「青」(အပြာရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あか",
+        "romaji": "Aka",
+        "is_correct": false,
+        "explain_my": "❌ 「あか」= 「赤」 (အနီရောင်)။ 「青」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "あお",
+        "romaji": "Ao",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「青」= あお (အပြာရောင်)。"
+      },
+      {
+        "id": 3,
+        "text": "みどり",
+        "romaji": "Midori",
+        "is_correct": false,
+        "explain_my": "❌ 「みどり」= 「緑」 (အစိမ်းရောင်)။ 「青」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "しろ",
+        "romaji": "Shiro",
+        "is_correct": false,
+        "explain_my": "❌ 「しろ」= 「白」 (အဖြူရောင်)။ 「青」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 青 = あお · 赤 = あか · 緑 = みどり · 白 = しろ"
+  },
+  {
+    "id": 1796986257928,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「白」の読み方は何ですか？",
+    "question_my": "「白」(အဖြူရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くろ",
+        "romaji": "Kuro",
+        "is_correct": false,
+        "explain_my": "❌ 「くろ」= 「黒」 (အမည်းရောင်)။ 「白」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あか",
+        "romaji": "Aka",
+        "is_correct": false,
+        "explain_my": "❌ 「あか」= 「赤」 (အနီရောင်)။ 「白」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "しろ",
+        "romaji": "Shiro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「白」= しろ (အဖြူရောင်)。"
+      },
+      {
+        "id": 4,
+        "text": "あお",
+        "romaji": "Ao",
+        "is_correct": false,
+        "explain_my": "❌ 「あお」= 「青」 (အပြာရောင်)။ 「白」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 白 = しろ · 黒 = くろ · 赤 = あか · 青 = あお"
+  },
+  {
+    "id": 1796986257929,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「黒」の読み方は何ですか？",
+    "question_my": "「黒」(အမည်းရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しろ",
+        "romaji": "Shiro",
+        "is_correct": false,
+        "explain_my": "❌ 「しろ」= 「白」 (အဖြူရောင်)။ 「黒」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あか",
+        "romaji": "Aka",
+        "is_correct": false,
+        "explain_my": "❌ 「あか」= 「赤」 (အနီရောင်)။ 「黒」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はいいろ",
+        "romaji": "Haiiro",
+        "is_correct": false,
+        "explain_my": "❌ 「はいいろ」= 「灰色」 (မီးခိုးရောင်)။ 「黒」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くろ",
+        "romaji": "Kuro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「黒」= くろ (အမည်းရောင်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 黒 = くろ · 白 = しろ · 赤 = あか · 灰色 = はいいろ"
+  },
+  {
+    "id": 1796986257930,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「緑」の読み方は何ですか？",
+    "question_my": "「緑」(အစိမ်းရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みどり",
+        "romaji": "Midori",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「緑」= みどり (အစိမ်းရောင်)。"
+      },
+      {
+        "id": 2,
+        "text": "あお",
+        "romaji": "Ao",
+        "is_correct": false,
+        "explain_my": "❌ 「あお」= 「青」 (အပြာရောင်)။ 「緑」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "きいろ",
+        "romaji": "Kiiro",
+        "is_correct": false,
+        "explain_my": "❌ 「きいろ」= 「黄色」 (အဝါရောင်)။ 「緑」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ちゃいろ",
+        "romaji": "Chairo",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゃいろ」= 「茶色」 (အညိုရောင်)။ 「緑」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 緑 = みどり · 青 = あお · 黄色 = きいろ · 茶色 = ちゃいろ"
+  },
+  {
+    "id": 1796986257931,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「黄色」の読み方は何ですか？",
+    "question_my": "「黄色」(အဝါရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みどり",
+        "romaji": "Midori",
+        "is_correct": false,
+        "explain_my": "❌ 「みどり」= 「緑」 (အစိမ်းရောင်)။ 「黄色」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "きいろ",
+        "romaji": "Kiiro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「黄色」= きいろ (အဝါရောင်)。 「黄」= き · 「色」= いろ。"
+      },
+      {
+        "id": 3,
+        "text": "オレンジ",
+        "romaji": "Orenji",
+        "is_correct": false,
+        "explain_my": "❌ 「オレンジ」= オレンジ (လိမ္မော်ရောင်)။ 「黄色」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "むらさき",
+        "romaji": "Murasaki",
+        "is_correct": false,
+        "explain_my": "❌ 「むらさき」= 「紫」 (ခရမ်းရောင်)။ 「黄色」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 黄色 = きいろ · 緑 = みどり · オレンジ = オレンジ · 紫 = むらさき"
+  },
+  {
+    "id": 1796986257932,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ピンク」の読み方は何ですか？",
+    "question_my": "「ピンク」(ပန်းရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "オレンジ",
+        "romaji": "Orenji",
+        "is_correct": false,
+        "explain_my": "❌ 「オレンジ」= オレンジ (လိမ္မော်ရောင်)။ 「ピンク」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "むらさき",
+        "romaji": "Murasaki",
+        "is_correct": false,
+        "explain_my": "❌ 「むらさき」= 「紫」 (ခရမ်းရောင်)။ 「ピンク」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ピンク",
+        "romaji": "Pinku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ピンク」= ピンク (ပန်းရောင်)。"
+      },
+      {
+        "id": 4,
+        "text": "あか",
+        "romaji": "Aka",
+        "is_correct": false,
+        "explain_my": "❌ 「あか」= 「赤」 (အနီရောင်)။ 「ピンク」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ピンク = ピンク · オレンジ = オレンジ · 紫 = むらさき · 赤 = あか"
+  },
+  {
+    "id": 1796986257933,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「オレンジ」の読み方は何ですか？",
+    "question_my": "「オレンジ」(လိမ္မော်ရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ピンク",
+        "romaji": "Pinku",
+        "is_correct": false,
+        "explain_my": "❌ 「ピンク」= ピンク (ပန်းရောင်)။ 「オレンジ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "きいろ",
+        "romaji": "Kiiro",
+        "is_correct": false,
+        "explain_my": "❌ 「きいろ」= 「黄色」 (အဝါရောင်)။ 「オレンジ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ちゃいろ",
+        "romaji": "Chairo",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゃいろ」= 「茶色」 (အညိုရောင်)။ 「オレンジ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "オレンジ",
+        "romaji": "Orenji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「オレンジ」= オレンジ (လိမ္မော်ရောင်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: オレンジ = オレンジ · ピンク = ピンク · 黄色 = きいろ · 茶色 = ちゃいろ"
+  },
+  {
+    "id": 1796986257934,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「紫」の読み方は何ですか？",
+    "question_my": "「紫」(ခရမ်းရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "むらさき",
+        "romaji": "Murasaki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「紫」= むらさき (ခရမ်းရောင်)。"
+      },
+      {
+        "id": 2,
+        "text": "ピンク",
+        "romaji": "Pinku",
+        "is_correct": false,
+        "explain_my": "❌ 「ピンク」= ピンク (ပန်းရောင်)။ 「紫」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あお",
+        "romaji": "Ao",
+        "is_correct": false,
+        "explain_my": "❌ 「あお」= 「青」 (အပြာရောင်)။ 「紫」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くろ",
+        "romaji": "Kuro",
+        "is_correct": false,
+        "explain_my": "❌ 「くろ」= 「黒」 (အမည်းရောင်)။ 「紫」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 紫 = むらさき · ピンク = ピンク · 青 = あお · 黒 = くろ"
+  },
+  {
+    "id": 1796986257935,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「茶色」の読み方は何ですか？",
+    "question_my": "「茶色」(အညိုရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はいいろ",
+        "romaji": "Haiiro",
+        "is_correct": false,
+        "explain_my": "❌ 「はいいろ」= 「灰色」 (မီးခိုးရောင်)။ 「茶色」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ちゃいろ",
+        "romaji": "Chairo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「茶色」= ちゃいろ (အညိုရောင်)。 「茶」= ちゃ · 「色」= いろ。"
+      },
+      {
+        "id": 3,
+        "text": "みどり",
+        "romaji": "Midori",
+        "is_correct": false,
+        "explain_my": "❌ 「みどり」= 「緑」 (အစိမ်းရောင်)။ 「茶色」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "オレンジ",
+        "romaji": "Orenji",
+        "is_correct": false,
+        "explain_my": "❌ 「オレンジ」= オレンジ (လိမ္မော်ရောင်)။ 「茶色」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 茶色 = ちゃいろ · 灰色 = はいいろ · 緑 = みどり · オレンジ = オレンジ"
+  },
+  {
+    "id": 1796986257936,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「灰色」の読み方は何ですか？",
+    "question_my": "「灰色」(မီးခိုးရောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しろ",
+        "romaji": "Shiro",
+        "is_correct": false,
+        "explain_my": "❌ 「しろ」= 「白」 (အဖြူရောင်)။ 「灰色」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くろ",
+        "romaji": "Kuro",
+        "is_correct": false,
+        "explain_my": "❌ 「くろ」= 「黒」 (အမည်းရောင်)။ 「灰色」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はいいろ",
+        "romaji": "Haiiro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「灰色」= はいいろ (မီးခိုးရောင်)。 「灰」= はい · 「色」= いろ。"
+      },
+      {
+        "id": 4,
+        "text": "ちゃいろ",
+        "romaji": "Chairo",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゃいろ」= 「茶色」 (အညိုရောင်)။ 「灰色」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 灰色 = はいいろ · 白 = しろ · 黒 = くろ · 茶色 = ちゃいろ"
+  }
+]
