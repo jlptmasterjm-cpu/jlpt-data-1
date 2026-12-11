@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796985001190,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「行く」の読み方は何ですか？",
+    "question_my": "「行く」(သွားသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」(လာသည်)။ 「行く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「行く」= いく (သွားသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」(ကြည့်သည်)။ 「行く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": false,
+        "explain_my": "❌ 「かう」= 「買う」(ဝယ်သည်)။ 「行く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 行く = いく · 来る = くる · 見る = みる · 買う = かう"
+  },
+  {
+    "id": 1796985001191,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「来る」の読み方は何ですか？",
+    "question_my": "「来る」(လာသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": false,
+        "explain_my": "❌ 「いく」= 「行く」(သွားသည်)။ 「来る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かく",
+        "romaji": "Kaku",
+        "is_correct": false,
+        "explain_my": "❌ 「かく」= 「書く」(ရေးသည်)။ 「来る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「来る」= くる (လာသည်)။"
+      },
+      {
+        "id": 4,
+        "text": "よむ",
+        "romaji": "Yomu",
+        "is_correct": false,
+        "explain_my": "❌ 「よむ」= 「読む」(ဖတ်သည်)။ 「来る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 来る = くる · 行く = いく · 書く = かく · 読む = よむ"
+  },
+  {
+    "id": 1796985001192,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「見る」の読み方は何ですか？",
+    "question_my": "「見る」(ကြည့်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」(လာသည်)။ 「見る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「見る」= みる (ကြည့်သည်)။"
+      },
+      {
+        "id": 3,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": false,
+        "explain_my": "❌ 「かう」= 「買う」(ဝယ်သည်)။ 「見る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」(ပြောသည်)။ 「見る」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 見る = みる · 来る = くる · 買う = かう · 話す = はなす"
+  },
+  {
+    "id": 1796985001193,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「買う」の読み方は何ですか？",
+    "question_my": "「買う」(ဝယ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」(ကြည့်သည်)။ 「買う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": false,
+        "explain_my": "❌ 「のむ」= 「飲む」(သောက်သည်)။ 「買う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "うたう",
+        "romaji": "Utau",
+        "is_correct": false,
+        "explain_my": "❌ 「うたう」= 「歌う」(သီချင်းဆိုသည်)။ 「買う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「買う」= かう (ဝယ်သည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 買う = かう · 見る = みる · 飲む = のむ · 歌う = うたう"
+  },
+  {
+    "id": 1796985001194,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「書く」の読み方は何ですか？",
+    "question_my": "「書く」(ရေးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かく",
+        "romaji": "Kaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「書く」= かく (ရေးသည်)။"
+      },
+      {
+        "id": 2,
+        "text": "よむ",
+        "romaji": "Yomu",
+        "is_correct": false,
+        "explain_my": "❌ 「よむ」= 「読む」(ဖတ်သည်)။ 「書く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」(ပြောသည်)။ 「書く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」(လမ်းလျှောက်သည်)။ 「書く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 書く = かく · 読む = よむ · 話す = はなす · 歩く = あるく"
+  },
+  {
+    "id": 1796985001195,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「読む」の読み方は何ですか？",
+    "question_my": "「読む」(ဖတ်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かく",
+        "romaji": "Kaku",
+        "is_correct": false,
+        "explain_my": "❌ 「かく」= 「書く」(ရေးသည်)။ 「読む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "うたう",
+        "romaji": "Utau",
+        "is_correct": false,
+        "explain_my": "❌ 「うたう」= 「歌う」(သီချင်းဆိုသည်)။ 「読む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "よむ",
+        "romaji": "Yomu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「読む」= よむ (ဖတ်သည်)။"
+      },
+      {
+        "id": 4,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": false,
+        "explain_my": "❌ 「はしる」= 「走る」(ပြေးသည်)။ 「読む」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 読む = よむ · 書く = かく · 歌う = うたう · 走る = はしる"
+  },
+  {
+    "id": 1796985001196,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「話す」の読み方は何ですか？",
+    "question_my": "「話す」(ပြောသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "よむ",
+        "romaji": "Yomu",
+        "is_correct": false,
+        "explain_my": "❌ 「よむ」= 「読む」(ဖတ်သည်)။ 「話す」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「話す」= はなす (ပြောသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": false,
+        "explain_my": "❌ 「のむ」= 「飲む」(သောက်သည်)။ 「話す」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」(လမ်းလျှောက်သည်)။ 「話す」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 話す = はなす · 読む = よむ · 飲む = のむ · 歩く = あるく"
+  },
+  {
+    "id": 1796985001197,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「飲む」の読み方は何ですか？",
+    "question_my": "「飲む」(သောက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はなす",
+        "romaji": "Hanasu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなす」= 「話す」(ပြောသည်)။ 「飲む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かう",
+        "romaji": "Kau",
+        "is_correct": false,
+        "explain_my": "❌ 「かう」= 「買う」(ဝယ်သည်)။ 「飲む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」(ကြည့်သည်)။ 「飲む」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「飲む」= のむ (သောက်သည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 飲む = のむ · 話す = はなす · 買う = かう · 見る = みる"
+  },
+  {
+    "id": 1796985001198,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「歌う」の読み方は何ですか？",
+    "question_my": "「歌う」(သီချင်းဆိုသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "のむ",
+        "romaji": "Nomu",
+        "is_correct": false,
+        "explain_my": "❌ 「のむ」= 「飲む」(သောက်သည်)။ 「歌う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "うたう",
+        "romaji": "Utau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「歌う」= うたう (သီချင်းဆိုသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "かく",
+        "romaji": "Kaku",
+        "is_correct": false,
+        "explain_my": "❌ 「かく」= 「書く」(ရေးသည်)။ 「歌う」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "いく",
+        "romaji": "Iku",
+        "is_correct": false,
+        "explain_my": "❌ 「いく」= 「行く」(သွားသည်)။ 「歌う」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 歌う = うたう · 飲む = のむ · 書く = かく · 行く = いく"
+  },
+  {
+    "id": 1796985001199,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「歩く」の読み方は何ですか？",
+    "question_my": "「歩く」(လမ်းလျှောက်သည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": false,
+        "explain_my": "❌ 「はしる」= 「走る」(ပြေးသည်)။ 「歩く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "うたう",
+        "romaji": "Utau",
+        "is_correct": false,
+        "explain_my": "❌ 「うたう」= 「歌う」(သီချင်းဆိုသည်)။ 「歩く」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「歩く」= あるく (လမ်းလျှောက်သည်)။"
+      },
+      {
+        "id": 4,
+        "text": "くる",
+        "romaji": "Kuru",
+        "is_correct": false,
+        "explain_my": "❌ 「くる」= 「来る」(လာသည်)။ 「歩く」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 歩く = あるく · 走る = はしる · 歌う = うたう · 来る = くる"
+  },
+  {
+    "id": 1796985001200,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「走る」の読み方は何ですか？",
+    "question_my": "「走る」(ပြေးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あるく",
+        "romaji": "Aruku",
+        "is_correct": false,
+        "explain_my": "❌ 「あるく」= 「歩く」(လမ်းလျှောက်သည်)။ 「走る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みる",
+        "romaji": "Miru",
+        "is_correct": false,
+        "explain_my": "❌ 「みる」= 「見る」(ကြည့်သည်)။ 「走る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "よむ",
+        "romaji": "Yomu",
+        "is_correct": false,
+        "explain_my": "❌ 「よむ」= 「読む」(ဖတ်သည်)။ 「走る」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "はしる",
+        "romaji": "Hashiru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「走る」= はしる (ပြေးသည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 走る = はしる · 歩く = あるく · 見る = みる · 読む = よむ"
+  }
+]
