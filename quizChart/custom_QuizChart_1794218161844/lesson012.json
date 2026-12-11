@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986217284,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「窓」の読み方は何ですか？",
+    "question_my": "「窓」(ပြတင်းပေါက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まど",
+        "romaji": "Mado",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「窓」= まど (ပြတင်းပေါက်)。"
+      },
+      {
+        "id": 2,
+        "text": "ドア",
+        "romaji": "Doa",
+        "is_correct": false,
+        "explain_my": "❌ 「ドア」= ドア (တံခါး)။ 「窓」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かべ",
+        "romaji": "Kabe",
+        "is_correct": false,
+        "explain_my": "❌ 「かべ」= 「壁」 (နံရံ)။ 「窓」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆか",
+        "romaji": "Yuka",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆか」= 「床」 (ကြမ်းပြင်)။ 「窓」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 窓 = まど · ドア = ドア · 壁 = かべ · 床 = ゆか"
+  },
+  {
+    "id": 1796986217285,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ドア」の読み方は何ですか？",
+    "question_my": "「ドア」(တံခါး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まど",
+        "romaji": "Mado",
+        "is_correct": false,
+        "explain_my": "❌ 「まど」= 「窓」 (ပြတင်းပေါက်)။ 「ドア」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ドア",
+        "romaji": "Doa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ドア」= ドア (တံခါး)。"
+      },
+      {
+        "id": 3,
+        "text": "かべ",
+        "romaji": "Kabe",
+        "is_correct": false,
+        "explain_my": "❌ 「かべ」= 「壁」 (နံရံ)။ 「ドア」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "へや",
+        "romaji": "Heya",
+        "is_correct": false,
+        "explain_my": "❌ 「へや」= 「部屋」 (အခန်း)။ 「ドア」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ドア = ドア · 窓 = まど · 壁 = かべ · 部屋 = へや"
+  },
+  {
+    "id": 1796986217286,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「壁」の読み方は何ですか？",
+    "question_my": "「壁」(နံရံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まど",
+        "romaji": "Mado",
+        "is_correct": false,
+        "explain_my": "❌ 「まど」= 「窓」 (ပြတင်းပေါက်)။ 「壁」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ゆか",
+        "romaji": "Yuka",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆか」= 「床」 (ကြမ်းပြင်)။ 「壁」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かべ",
+        "romaji": "Kabe",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「壁」= かべ (နံရံ)。"
+      },
+      {
+        "id": 4,
+        "text": "へや",
+        "romaji": "Heya",
+        "is_correct": false,
+        "explain_my": "❌ 「へや」= 「部屋」 (အခန်း)။ 「壁」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 壁 = かべ · 窓 = まど · 床 = ゆか · 部屋 = へや"
+  },
+  {
+    "id": 1796986217287,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「床」の読み方は何ですか？",
+    "question_my": "「床」(ကြမ်းပြင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かべ",
+        "romaji": "Kabe",
+        "is_correct": false,
+        "explain_my": "❌ 「かべ」= 「壁」 (နံရံ)။ 「床」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": false,
+        "explain_my": "❌ 「つくえ」= 「机」 (စားပွဲ)။ 「床」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": false,
+        "explain_my": "❌ 「いす」= 「いす」 (ထိုင်ခုံ)။ 「床」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆか",
+        "romaji": "Yuka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「床」= ゆか (ကြမ်းပြင်)。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 床 = ゆか · 壁 = かべ · 机 = つくえ · いす = いす"
+  },
+  {
+    "id": 1796986217288,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「机」の読み方は何ですか？",
+    "question_my": "「机」(စားပွဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「机」= つくえ (စားပွဲ)。"
+      },
+      {
+        "id": 2,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": false,
+        "explain_my": "❌ 「いす」= 「いす」 (ထိုင်ခုံ)။ 「机」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ほんだな",
+        "romaji": "Hondana",
+        "is_correct": false,
+        "explain_my": "❌ 「ほんだな」= 「本棚」 (စာအုပ်စင်)။ 「机」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆか",
+        "romaji": "Yuka",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆか」= 「床」 (ကြမ်းပြင်)။ 「机」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 机 = つくえ · いす = いす · 本棚 = ほんだな · 床 = ゆか"
+  },
+  {
+    "id": 1796986217289,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「いす」の読み方は何ですか？",
+    "question_my": "「いす」(ထိုင်ခုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": false,
+        "explain_my": "❌ 「つくえ」= 「机」 (စားပွဲ)။ 「いす」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「いす」= いす (ထိုင်ခုံ)。"
+      },
+      {
+        "id": 3,
+        "text": "ベッド",
+        "romaji": "Beddo",
+        "is_correct": false,
+        "explain_my": "❌ 「ベッド」= ベッド (ကုတင်)။ 「いす」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆか",
+        "romaji": "Yuka",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆか」= 「床」 (ကြမ်းပြင်)။ 「いす」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: いす = いす · 机 = つくえ · ベッド = ベッド · 床 = ゆか"
+  },
+  {
+    "id": 1796986217290,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ベッド」の読み方は何ですか？",
+    "question_my": "「ベッド」(ကုတင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いす",
+        "romaji": "Isu",
+        "is_correct": false,
+        "explain_my": "❌ 「いす」= 「いす」 (ထိုင်ခုံ)။ 「ベッド」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": false,
+        "explain_my": "❌ 「つくえ」= 「机」 (စားပွဲ)။ 「ベッド」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ベッド",
+        "romaji": "Beddo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ベッド」= ベッド (ကုတင်)。"
+      },
+      {
+        "id": 4,
+        "text": "へや",
+        "romaji": "Heya",
+        "is_correct": false,
+        "explain_my": "❌ 「へや」= 「部屋」 (အခန်း)။ 「ベッド」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ベッド = ベッド · いす = いす · 机 = つくえ · 部屋 = へや"
+  },
+  {
+    "id": 1796986217292,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「本棚」の読み方は何ですか？",
+    "question_my": "「本棚」(စာအုပ်စင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": false,
+        "explain_my": "❌ 「つくえ」= 「机」 (စားပွဲ)။ 「本棚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ほん",
+        "romaji": "Hon",
+        "is_correct": false,
+        "explain_my": "❌ 「ほん」= 「本」 (စာအုပ်)။ 「本棚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "へや",
+        "romaji": "Heya",
+        "is_correct": false,
+        "explain_my": "❌ 「へや」= 「部屋」 (အခန်း)။ 「本棚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ほんだな",
+        "romaji": "Hondana",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「本棚」= ほんだな (စာအုပ်စင်)。 「本」= ほん · 「棚」= だな。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 本棚 = ほんだな · 机 = つくえ · 本 = ほん · 部屋 = へや"
+  },
+  {
+    "id": 1796986217293,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「冷蔵庫」の読み方は何ですか？",
+    "question_my": "「冷蔵庫」(ရေခဲသေတ္တာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "れいぞうこ",
+        "romaji": "Reizouko",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「冷蔵庫」= れいぞうこ (ရေခဲသေတ္တာ)。 「冷」= れい · 「蔵」= ぞう · 「庫」= こ。"
+      },
+      {
+        "id": 2,
+        "text": "テレビ",
+        "romaji": "Terebi",
+        "is_correct": false,
+        "explain_my": "❌ 「テレビ」= テレビ (တီဗီ)။ 「冷蔵庫」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ベッド",
+        "romaji": "Beddo",
+        "is_correct": false,
+        "explain_my": "❌ 「ベッド」= ベッド (ကုတင်)။ 「冷蔵庫」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ほんだな",
+        "romaji": "Hondana",
+        "is_correct": false,
+        "explain_my": "❌ 「ほんだな」= 「本棚」 (စာအုပ်စင်)။ 「冷蔵庫」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 冷蔵庫 = れいぞうこ · テレビ = テレビ · ベッド = ベッド · 本棚 = ほんだな"
+  },
+  {
+    "id": 1796986217294,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「テレビ」の読み方は何ですか？",
+    "question_my": "「テレビ」(တီဗီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "れいぞうこ",
+        "romaji": "Reizouko",
+        "is_correct": false,
+        "explain_my": "❌ 「れいぞうこ」= 「冷蔵庫」 (ရေခဲသေတ္တာ)။ 「テレビ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "テレビ",
+        "romaji": "Terebi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「テレビ」= テレビ (တီဗီ)。"
+      },
+      {
+        "id": 3,
+        "text": "つくえ",
+        "romaji": "Tsukue",
+        "is_correct": false,
+        "explain_my": "❌ 「つくえ」= 「机」 (စားပွဲ)။ 「テレビ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "へや",
+        "romaji": "Heya",
+        "is_correct": false,
+        "explain_my": "❌ 「へや」= 「部屋」 (အခန်း)။ 「テレビ」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: テレビ = テレビ · 冷蔵庫 = れいぞうこ · 机 = つくえ · 部屋 = へや"
+  },
+  {
+    "id": 1796986217295,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「部屋」の読み方は何ですか？",
+    "question_my": "「部屋」(အခန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まど",
+        "romaji": "Mado",
+        "is_correct": false,
+        "explain_my": "❌ 「まど」= 「窓」 (ပြတင်းပေါက်)။ 「部屋」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ドア",
+        "romaji": "Doa",
+        "is_correct": false,
+        "explain_my": "❌ 「ドア」= ドア (တံခါး)။ 「部屋」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "へや",
+        "romaji": "Heya",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「部屋」= へや (အခန်း)。 「部」= へ · 「屋」= や。"
+      },
+      {
+        "id": 4,
+        "text": "かべ",
+        "romaji": "Kabe",
+        "is_correct": false,
+        "explain_my": "❌ 「かべ」= 「壁」 (နံရံ)။ 「部屋」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 部屋 = へや · 窓 = まど · ドア = ドア · 壁 = かべ"
+  }
+]
