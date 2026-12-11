@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796984950591,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「パン」の読み方は何ですか？",
+    "question_my": "「パン」(ပေါင်မုန့်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「パン」= パン (ပေါင်မုန့်)။"
+      },
+      {
+        "id": 2,
+        "text": "ごはん",
+        "romaji": "Gohan",
+        "is_correct": false,
+        "explain_my": "❌ 「ごはん」= 「ご飯」(ထမင်း)။ 「パン」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": false,
+        "explain_my": "❌ 「にく」= 「肉」(အသား)။ 「パン」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "さかな",
+        "romaji": "Sakana",
+        "is_correct": false,
+        "explain_my": "❌ 「さかな」= 「魚」(ငါး)။ 「パン」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: パン = パン · ご飯 = ごはん · 肉 = にく · 魚 = さかな"
+  },
+  {
+    "id": 1796984950592,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「牛乳」の読み方は何ですか？",
+    "question_my": "「牛乳」(နွားနို့) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おちゃ",
+        "romaji": "Ocha",
+        "is_correct": false,
+        "explain_my": "❌ 「おちゃ」= 「お茶」(လက်ဖက်ရည်)။ 「牛乳」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ジュース",
+        "romaji": "Juusu",
+        "is_correct": false,
+        "explain_my": "❌ 「ジュース」= ジュース (ဖျော်ရည်)။ 「牛乳」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ぎゅうにゅう",
+        "romaji": "Gyuunyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「牛乳」= ぎゅうにゅう (နွားနို့)။"
+      },
+      {
+        "id": 4,
+        "text": "みず",
+        "romaji": "Mizu",
+        "is_correct": false,
+        "explain_my": "❌ 「みず」= 「水」(ရေ)။ 「牛乳」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 牛乳 = ぎゅうにゅう · お茶 = おちゃ · ジュース = ジュース · 水 = みず"
+  },
+  {
+    "id": 1796984950593,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「肉」の読み方は何ですか？",
+    "question_my": "「肉」(အသား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さかな",
+        "romaji": "Sakana",
+        "is_correct": false,
+        "explain_my": "❌ 「さかな」= 「魚」(ငါး)။ 「肉」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「肉」= にく (အသား)။"
+      },
+      {
+        "id": 3,
+        "text": "やさい",
+        "romaji": "Yasai",
+        "is_correct": false,
+        "explain_my": "❌ 「やさい」= 「野菜」(ဟင်းသီးဟင်းရွက်)။ 「肉」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": false,
+        "explain_my": "❌ 「パン」= パン (ပေါင်မုန့်)။ 「肉」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 肉 = にく · 魚 = さかな · 野菜 = やさい · パン = パン"
+  },
+  {
+    "id": 1796984950594,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「魚」の読み方は何ですか？",
+    "question_my": "「魚」(ငါး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": false,
+        "explain_my": "❌ 「にく」= 「肉」(အသား)။ 「魚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "たまご",
+        "romaji": "Tamago",
+        "is_correct": false,
+        "explain_my": "❌ 「たまご」= 「卵」(ကြက်ဥ)။ 「魚」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "さかな",
+        "romaji": "Sakana",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「魚」= さかな (ငါး)။"
+      },
+      {
+        "id": 4,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": false,
+        "explain_my": "❌ 「くだもの」= 「果物」(သစ်သီး)။ 「魚」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 魚 = さかな · 肉 = にく · 卵 = たまご · 果物 = くだもの"
+  },
+  {
+    "id": 1796984950595,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「野菜」の読み方は何ですか？",
+    "question_my": "「野菜」(ဟင်းသီးဟင်းရွက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": false,
+        "explain_my": "❌ 「くだもの」= 「果物」(သစ်သီး)။ 「野菜」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "しお",
+        "romaji": "Shio",
+        "is_correct": false,
+        "explain_my": "❌ 「しお」= 「塩」(ဆား)။ 「野菜」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "にく",
+        "romaji": "Niku",
+        "is_correct": false,
+        "explain_my": "❌ 「にく」= 「肉」(အသား)။ 「野菜」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "やさい",
+        "romaji": "Yasai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「野菜」= やさい (ဟင်းသီးဟင်းရွက်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 野菜 = やさい · 果物 = くだもの · 塩 = しお · 肉 = にく"
+  },
+  {
+    "id": 1796984950596,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「果物」の読み方は何ですか？",
+    "question_my": "「果物」(သစ်သီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「果物」= くだもの (သစ်သီး)။"
+      },
+      {
+        "id": 2,
+        "text": "やさい",
+        "romaji": "Yasai",
+        "is_correct": false,
+        "explain_my": "❌ 「やさい」= 「野菜」(ဟင်းသီးဟင်းရွက်)။ 「果物」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "りんご",
+        "romaji": "Ringo",
+        "is_correct": false,
+        "explain_my": "❌ 「りんご」= 「りんご」(ပန်းသီး)။ 「果物」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "バナナ",
+        "romaji": "Banana",
+        "is_correct": false,
+        "explain_my": "❌ 「バナナ」= バナナ (ငှက်ပျောသီး)။ 「果物」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 果物 = くだもの · 野菜 = やさい · りんご = りんご · バナナ = バナナ"
+  },
+  {
+    "id": 1796984950597,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ご飯」の読み方は何ですか？",
+    "question_my": "「ご飯」(ထမင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": false,
+        "explain_my": "❌ 「パン」= パン (ပေါင်မုန့်)။ 「ご飯」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "おちゃ",
+        "romaji": "Ocha",
+        "is_correct": false,
+        "explain_my": "❌ 「おちゃ」= 「お茶」(လက်ဖက်ရည်)။ 「ご飯」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ごはん",
+        "romaji": "Gohan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ご飯」= ごはん (ထမင်း)။"
+      },
+      {
+        "id": 4,
+        "text": "ケーキ",
+        "romaji": "Keeki",
+        "is_correct": false,
+        "explain_my": "❌ 「ケーキ」= ケーキ (ကိတ်)။ 「ご飯」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ご飯 = ごはん · パン = パン · お茶 = おちゃ · ケーキ = ケーキ"
+  },
+  {
+    "id": 1796984950598,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「お茶」の読み方は何ですか？",
+    "question_my": "「お茶」(လက်ဖက်ရည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぎゅうにゅう",
+        "romaji": "Gyuunyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎゅうにゅう」= 「牛乳」(နွားနို့)။ 「お茶」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ジュース",
+        "romaji": "Juusu",
+        "is_correct": false,
+        "explain_my": "❌ 「ジュース」= ジュース (ဖျော်ရည်)။ 「お茶」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "みず",
+        "romaji": "Mizu",
+        "is_correct": false,
+        "explain_my": "❌ 「みず」= 「水」(ရေ)။ 「お茶」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "おちゃ",
+        "romaji": "Ocha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「お茶」= おちゃ (လက်ဖက်ရည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: お茶 = おちゃ · 牛乳 = ぎゅうにゅう · ジュース = ジュース · 水 = みず"
+  },
+  {
+    "id": 1796984950599,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ジュース」の読み方は何ですか？",
+    "question_my": "「ジュース」(ဖျော်ရည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おちゃ",
+        "romaji": "Ocha",
+        "is_correct": false,
+        "explain_my": "❌ 「おちゃ」= 「お茶」(လက်ဖက်ရည်)။ 「ジュース」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ジュース",
+        "romaji": "Juusu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ジュース」= ジュース (ဖျော်ရည်)။"
+      },
+      {
+        "id": 3,
+        "text": "コーヒー",
+        "romaji": "Koohii",
+        "is_correct": false,
+        "explain_my": "❌ 「コーヒー」= コーヒー (ကော်ဖီ)။ 「ジュース」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ぎゅうにゅう",
+        "romaji": "Gyuunyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎゅうにゅう」= 「牛乳」(နွားနို့)။ 「ジュース」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ジュース = ジュース · お茶 = おちゃ · コーヒー = コーヒー · 牛乳 = ぎゅうにゅう"
+  },
+  {
+    "id": 1796984950600,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ケーキ」の読み方は何ですか？",
+    "question_my": "「ケーキ」(ကိတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "パン",
+        "romaji": "Pan",
+        "is_correct": false,
+        "explain_my": "❌ 「パン」= パン (ပေါင်မုန့်)။ 「ケーキ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "おかし",
+        "romaji": "Okashi",
+        "is_correct": false,
+        "explain_my": "❌ 「おかし」= 「お菓子」(မုန့်)။ 「ケーキ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ごはん",
+        "romaji": "Gohan",
+        "is_correct": false,
+        "explain_my": "❌ 「ごはん」= 「ご飯」(ထမင်း)။ 「ケーキ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ケーキ",
+        "romaji": "Keeki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ケーキ」= ケーキ (ကိတ်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ケーキ = ケーキ · パン = パン · お菓子 = おかし · ご飯 = ごはん"
+  },
+  {
+    "id": 1796984950601,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「バナナ」の読み方は何ですか？",
+    "question_my": "「バナナ」(ငှက်ပျောသီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りんご",
+        "romaji": "Ringo",
+        "is_correct": false,
+        "explain_my": "❌ 「りんご」= 「りんご」(ပန်းသီး)။ 「バナナ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "くだもの",
+        "romaji": "Kudamono",
+        "is_correct": false,
+        "explain_my": "❌ 「くだもの」= 「果物」(သစ်သီး)။ 「バナナ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "たまご",
+        "romaji": "Tamago",
+        "is_correct": false,
+        "explain_my": "❌ 「たまご」= 「卵」(ကြက်ဥ)။ 「バナナ」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "バナナ",
+        "romaji": "Banana",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「バナナ」= バナナ (ငှက်ပျောသီး)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: バナナ = バナナ · りんご = りんご · 果物 = くだもの · 卵 = たまご"
+  }
+]
