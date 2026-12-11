@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796986036183,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「駅」の読み方は何ですか？",
+    "question_my": "「駅」(ဘူတာရုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えき",
+        "romaji": "Eki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「駅」= えき (ဘူတာရုံ)。"
+      },
+      {
+        "id": 2,
+        "text": "くうこう",
+        "romaji": "Kuukou",
+        "is_correct": false,
+        "explain_my": "❌ 「くうこう」= 「空港」 (လေဆိပ်)။ 「駅」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": false,
+        "explain_my": "❌ 「みせ」= 「店」 (ဆိုင်)။ 「駅」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "がっこう",
+        "romaji": "Gakkou",
+        "is_correct": false,
+        "explain_my": "❌ 「がっこう」= 「学校」 (ကျောင်း)။ 「駅」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 駅 = えき · 空港 = くうこう · 店 = みせ · 学校 = がっこう"
+  },
+  {
+    "id": 1796986036184,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「店」の読み方は何ですか？",
+    "question_my": "「店」(ဆိုင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしゃ」= 「会社」 (ကုမ္ပဏီ)။ 「店」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「店」= みせ (ဆိုင်)。"
+      },
+      {
+        "id": 3,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんこう」= 「銀行」 (ဘဏ်)။ 「店」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "えき",
+        "romaji": "Eki",
+        "is_correct": false,
+        "explain_my": "❌ 「えき」= 「駅」 (ဘူတာရုံ)။ 「店」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 店 = みせ · 会社 = かいしゃ · 銀行 = ぎんこう · 駅 = えき"
+  },
+  {
+    "id": 1796986036185,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「会社」の読み方は何ですか？",
+    "question_my": "「会社」(ကုမ္ပဏီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がっこう",
+        "romaji": "Gakkou",
+        "is_correct": false,
+        "explain_my": "❌ 「がっこう」= 「学校」 (ကျောင်း)။ 「会社」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんこう」= 「銀行」 (ဘဏ်)။ 「会社」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「会社」= かいしゃ (ကုမ္ပဏီ)。 「会」= かい · 「社」= しゃ。"
+      },
+      {
+        "id": 4,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": false,
+        "explain_my": "❌ 「みせ」= 「店」 (ဆိုင်)။ 「会社」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 会社 = かいしゃ · 学校 = がっこう · 銀行 = ぎんこう · 店 = みせ"
+  },
+  {
+    "id": 1796986036186,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「郵便局」の読み方は何ですか？",
+    "question_my": "「郵便局」(စာတိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんこう」= 「銀行」 (ဘဏ်)။ 「郵便局」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "としょかん",
+        "romaji": "Toshokan",
+        "is_correct": false,
+        "explain_my": "❌ 「としょかん」= 「図書館」 (စာကြည့်တိုက်)။ 「郵便局」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "えき",
+        "romaji": "Eki",
+        "is_correct": false,
+        "explain_my": "❌ 「えき」= 「駅」 (ဘူတာရုံ)။ 「郵便局」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆうびんきょく",
+        "romaji": "Yuubinkyoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「郵便局」= ゆうびんきょく (စာတိုက်)。 「郵」= ゆう · 「便」= びん · 「局」= きょく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 郵便局 = ゆうびんきょく · 銀行 = ぎんこう · 図書館 = としょかん · 駅 = えき"
+  },
+  {
+    "id": 1796986036187,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「映画館」の読み方は何ですか？",
+    "question_my": "「映画館」(ရုပ်ရှင်ရုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えいがかん",
+        "romaji": "Eigakan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「映画館」= えいがかん (ရုပ်ရှင်ရုံ)。 「映」= えい · 「画」= が · 「館」= かん。"
+      },
+      {
+        "id": 2,
+        "text": "びじゅつかん",
+        "romaji": "Bijutsukan",
+        "is_correct": false,
+        "explain_my": "❌ 「びじゅつかん」= 「美術館」 (အနုပညာပြတိုက်)။ 「映画館」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "としょかん",
+        "romaji": "Toshokan",
+        "is_correct": false,
+        "explain_my": "❌ 「としょかん」= 「図書館」 (စာကြည့်တိုက်)။ 「映画館」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "えいが",
+        "romaji": "Eiga",
+        "is_correct": false,
+        "explain_my": "❌ 「えいが」= 「映画」 (ရုပ်ရှင်)။ 「映画館」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 映画館 = えいがかん · 美術館 = びじゅつかん · 図書館 = としょかん · 映画 = えいが"
+  },
+  {
+    "id": 1796986036188,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「美術館」の読み方は何ですか？",
+    "question_my": "「美術館」(အနုပညာပြတိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えいがかん",
+        "romaji": "Eigakan",
+        "is_correct": false,
+        "explain_my": "❌ 「えいがかん」= 「映画館」 (ရုပ်ရှင်ရုံ)။ 「美術館」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "びじゅつかん",
+        "romaji": "Bijutsukan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「美術館」= びじゅつかん (အနုပညာပြတိုက်)。 「美」= び · 「術」= じゅつ · 「館」= かん。"
+      },
+      {
+        "id": 3,
+        "text": "としょかん",
+        "romaji": "Toshokan",
+        "is_correct": false,
+        "explain_my": "❌ 「としょかん」= 「図書館」 (စာကြည့်တိုက်)။ 「美術館」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はくぶつかん",
+        "romaji": "Hakubutsukan",
+        "is_correct": false,
+        "explain_my": "❌ 「はくぶつかん」= 「博物館」 (ပြတိုက်)။ 「美術館」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 美術館 = びじゅつかん · 映画館 = えいがかん · 図書館 = としょかん · 博物館 = はくぶつかん"
+  },
+  {
+    "id": 1796986036189,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ホテル」の読み方は何ですか？",
+    "question_my": "「ホテル」(ဟိုတယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くうこう",
+        "romaji": "Kuukou",
+        "is_correct": false,
+        "explain_my": "❌ 「くうこう」= 「空港」 (လေဆိပ်)။ 「ホテル」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "えき",
+        "romaji": "Eki",
+        "is_correct": false,
+        "explain_my": "❌ 「えき」= 「駅」 (ဘူတာရုံ)။ 「ホテル」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ホテル",
+        "romaji": "Hoteru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ホテル」= ホテル (ဟိုတယ်)。"
+      },
+      {
+        "id": 4,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": false,
+        "explain_my": "❌ 「みせ」= 「店」 (ဆိုင်)။ 「ホテル」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ホテル = ホテル · 空港 = くうこう · 駅 = えき · 店 = みせ"
+  },
+  {
+    "id": 1796986036190,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「空港」の読み方は何ですか？",
+    "question_my": "「空港」(လေဆိပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えき",
+        "romaji": "Eki",
+        "is_correct": false,
+        "explain_my": "❌ 「えき」= 「駅」 (ဘူတာရုံ)။ 「空港」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ひこうき",
+        "romaji": "Hikouki",
+        "is_correct": false,
+        "explain_my": "❌ 「ひこうき」= 「飛行機」 (လေယာဉ်)။ 「空港」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ホテル",
+        "romaji": "Hoteru",
+        "is_correct": false,
+        "explain_my": "❌ 「ホテル」= ホテル (ဟိုတယ်)။ 「空港」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "くうこう",
+        "romaji": "Kuukou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「空港」= くうこう (လေဆိပ်)。 「空」= くう · 「港」= こう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 空港 = くうこう · 駅 = えき · 飛行機 = ひこうき · ホテル = ホテル"
+  },
+  {
+    "id": 1796986036191,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「電車」の読み方は何ですか？",
+    "question_my": "「電車」(ရထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でんしゃ",
+        "romaji": "Densha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「電車」= でんしゃ (ရထား)。 「電」= でん · 「車」= しゃ。"
+      },
+      {
+        "id": 2,
+        "text": "ひこうき",
+        "romaji": "Hikouki",
+        "is_correct": false,
+        "explain_my": "❌ 「ひこうき」= 「飛行機」 (လေယာဉ်)။ 「電車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ふね",
+        "romaji": "Fune",
+        "is_correct": false,
+        "explain_my": "❌ 「ふね」= 「船」 (သင်္ဘော)။ 「電車」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ちかてつ",
+        "romaji": "Chikatetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちかてつ」= 「地下鉄」 (မြေအောက်ရထား)။ 「電車」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 電車 = でんしゃ · 飛行機 = ひこうき · 船 = ふね · 地下鉄 = ちかてつ"
+  },
+  {
+    "id": 1796986036192,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「バス」の読み方は何ですか？",
+    "question_my": "「バス」(ဘတ်စ်ကား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でんしゃ",
+        "romaji": "Densha",
+        "is_correct": false,
+        "explain_my": "❌ 「でんしゃ」= 「電車」 (ရထား)။ 「バス」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "バス",
+        "romaji": "Basu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「バス」= バス (ဘတ်စ်ကား)。"
+      },
+      {
+        "id": 3,
+        "text": "ひこうき",
+        "romaji": "Hikouki",
+        "is_correct": false,
+        "explain_my": "❌ 「ひこうき」= 「飛行機」 (လေယာဉ်)။ 「バス」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ふね",
+        "romaji": "Fune",
+        "is_correct": false,
+        "explain_my": "❌ 「ふね」= 「船」 (သင်္ဘော)။ 「バス」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: バス = バス · 電車 = でんしゃ · 飛行機 = ひこうき · 船 = ふね"
+  },
+  {
+    "id": 1796986036193,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「地下鉄」の読み方は何ですか？",
+    "question_my": "「地下鉄」(မြေအောက်ရထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でんしゃ",
+        "romaji": "Densha",
+        "is_correct": false,
+        "explain_my": "❌ 「でんしゃ」= 「電車」 (ရထား)။ 「地下鉄」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "バス",
+        "romaji": "Basu",
+        "is_correct": false,
+        "explain_my": "❌ 「バス」= バス (ဘတ်စ်ကား)။ 「地下鉄」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ちかてつ",
+        "romaji": "Chikatetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「地下鉄」= ちかてつ (မြေအောက်ရထား)。 「地」= ち · 「下」= か · 「鉄」= てつ。"
+      },
+      {
+        "id": 4,
+        "text": "ひこうき",
+        "romaji": "Hikouki",
+        "is_correct": false,
+        "explain_my": "❌ 「ひこうき」= 「飛行機」 (လေယာဉ်)။ 「地下鉄」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 地下鉄 = ちかてつ · 電車 = でんしゃ · バス = バス · 飛行機 = ひこうき"
+  }
+]
