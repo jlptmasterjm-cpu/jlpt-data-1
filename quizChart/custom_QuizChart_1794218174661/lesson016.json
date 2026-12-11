@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1796985184903,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「病院」の読み方は何ですか？",
+    "question_my": "「病院」(ဆေးရုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "びょういん",
+        "romaji": "Byouin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「病院」= びょういん (ဆေးရုံ)။"
+      },
+      {
+        "id": 2,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんこう」= 「銀行」(ဘဏ်)။ 「病院」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "こうえん",
+        "romaji": "Kouen",
+        "is_correct": false,
+        "explain_my": "❌ 「こうえん」= 「公園」(ပန်းခြံ)။ 「病院」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "えいがかん",
+        "romaji": "Eigakan",
+        "is_correct": false,
+        "explain_my": "❌ 「えいがかん」= 「映画館」(ရုပ်ရှင်ရုံ)။ 「病院」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 病院 = びょういん · 銀行 = ぎんこう · 公園 = こうえん · 映画館 = えいがかん"
+  },
+  {
+    "id": 1796985184904,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「銀行」の読み方は何ですか？",
+    "question_my": "「銀行」(ဘဏ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうえん",
+        "romaji": "Kouen",
+        "is_correct": false,
+        "explain_my": "❌ 「こうえん」= 「公園」(ပန်းခြံ)။ 「銀行」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「銀行」= ぎんこう (ဘဏ်)။"
+      },
+      {
+        "id": 3,
+        "text": "えいがかん",
+        "romaji": "Eigakan",
+        "is_correct": false,
+        "explain_my": "❌ 「えいがかん」= 「映画館」(ရုပ်ရှင်ရုံ)။ 「銀行」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "レストラン",
+        "romaji": "Resutoran",
+        "is_correct": false,
+        "explain_my": "❌ 「レストラン」= レストラン (စားသောက်ဆိုင်)။ 「銀行」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 公園 = こうえん · 銀行 = ぎんこう · 映画館 = えいがかん · レストラン = レストラン"
+  },
+  {
+    "id": 1796985184905,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「公園」の読み方は何ですか？",
+    "question_my": "「公園」(ပန်းခြံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えいがかん",
+        "romaji": "Eigakan",
+        "is_correct": false,
+        "explain_my": "❌ 「えいがかん」= 「映画館」(ရုပ်ရှင်ရုံ)။ 「公園」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "レストラン",
+        "romaji": "Resutoran",
+        "is_correct": false,
+        "explain_my": "❌ 「レストラン」= レストラン (စားသောက်ဆိုင်)။ 「公園」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "こうえん",
+        "romaji": "Kouen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「公園」= こうえん (ပန်းခြံ)။"
+      },
+      {
+        "id": 4,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしゃ」= 「会社」(ကုမ္ပဏီ)။ 「公園」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 映画館 = えいがかん · レストラン = レストラン · 公園 = こうえん · 会社 = かいしゃ"
+  },
+  {
+    "id": 1796985184906,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「映画館」の読み方は何ですか？",
+    "question_my": "「映画館」(ရုပ်ရှင်ရုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "レストラン",
+        "romaji": "Resutoran",
+        "is_correct": false,
+        "explain_my": "❌ 「レストラン」= レストラン (စားသောက်ဆိုင်)။ 「映画館」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしゃ」= 「会社」(ကုမ္ပဏီ)။ 「映画館」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": false,
+        "explain_my": "❌ 「みせ」= 「店」(ဆိုင်)။ 「映画館」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "えいがかん",
+        "romaji": "Eigakan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「映画館」= えいがかん (ရုပ်ရှင်ရုံ)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: レストラン = レストラン · 会社 = かいしゃ · 店 = みせ · 映画館 = えいがかん"
+  },
+  {
+    "id": 1796985184907,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「レストラン」の読み方は何ですか？",
+    "question_my": "「レストラン」(စားသောက်ဆိုင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "レストラン",
+        "romaji": "Resutoran",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「レストラン」= レストラン (စားသောက်ဆိုင်)။"
+      },
+      {
+        "id": 2,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしゃ」= 「会社」(ကုမ္ပဏီ)။ 「レストラン」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": false,
+        "explain_my": "❌ 「みせ」= 「店」(ဆိုင်)။ 「レストラン」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆうびんきょく",
+        "romaji": "Yuubinkyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうびんきょく」= 「郵便局」(စာတိုက်)။ 「レストラン」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: レストラン = レストラン · 会社 = かいしゃ · 店 = みせ · 郵便局 = ゆうびんきょく"
+  },
+  {
+    "id": 1796985184908,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「会社」の読み方は何ですか？",
+    "question_my": "「会社」(ကုမ္ပဏီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": false,
+        "explain_my": "❌ 「みせ」= 「店」(ဆိုင်)။ 「会社」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「会社」= かいしゃ (ကုမ္ပဏီ)။"
+      },
+      {
+        "id": 3,
+        "text": "ゆうびんきょく",
+        "romaji": "Yuubinkyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうびんきょく」= 「郵便局」(စာတိုက်)။ 「会社」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "デパート",
+        "romaji": "Depaato",
+        "is_correct": false,
+        "explain_my": "❌ 「デパート」= デパート (ကုန်တိုက်)။ 「会社」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 店 = みせ · 会社 = かいしゃ · 郵便局 = ゆうびんきょく · デパート = デパート"
+  },
+  {
+    "id": 1796985184909,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「店」の読み方は何ですか？",
+    "question_my": "「店」(ဆိုင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆうびんきょく",
+        "romaji": "Yuubinkyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうびんきょく」= 「郵便局」(စာတိုက်)။ 「店」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "デパート",
+        "romaji": "Depaato",
+        "is_correct": false,
+        "explain_my": "❌ 「デパート」= デパート (ကုန်တိုက်)။ 「店」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "みせ",
+        "romaji": "Mise",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「店」= みせ (ဆိုင်)။"
+      },
+      {
+        "id": 4,
+        "text": "スーパー",
+        "romaji": "Suupaa",
+        "is_correct": false,
+        "explain_my": "❌ 「スーパー」= スーパー (စူပါမားကတ်)။ 「店」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 郵便局 = ゆうびんきょく · デパート = デパート · 店 = みせ · スーパー = スーパー"
+  },
+  {
+    "id": 1796985184910,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「郵便局」の読み方は何ですか？",
+    "question_my": "「郵便局」(စာတိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "デパート",
+        "romaji": "Depaato",
+        "is_correct": false,
+        "explain_my": "❌ 「デパート」= デパート (ကုန်တိုက်)။ 「郵便局」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "スーパー",
+        "romaji": "Suupaa",
+        "is_correct": false,
+        "explain_my": "❌ 「スーパー」= スーパー (စူပါမားကတ်)။ 「郵便局」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ホテル",
+        "romaji": "Hoteru",
+        "is_correct": false,
+        "explain_my": "❌ 「ホテル」= ホテル (ဟိုတယ်)။ 「郵便局」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ゆうびんきょく",
+        "romaji": "Yuubinkyoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「郵便局」= ゆうびんきょく (စာတိုက်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: デパート = デパート · スーパー = スーパー · ホテル = ホテル · 郵便局 = ゆうびんきょく"
+  },
+  {
+    "id": 1796985184911,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「デパート」の読み方は何ですか？",
+    "question_my": "「デパート」(ကုန်တိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "デパート",
+        "romaji": "Depaato",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「デパート」= デパート (ကုန်တိုက်)။"
+      },
+      {
+        "id": 2,
+        "text": "スーパー",
+        "romaji": "Suupaa",
+        "is_correct": false,
+        "explain_my": "❌ 「スーパー」= スーパー (စူပါမားကတ်)။ 「デパート」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ホテル",
+        "romaji": "Hoteru",
+        "is_correct": false,
+        "explain_my": "❌ 「ホテル」= ホテル (ဟိုတယ်)။ 「デパート」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "びょういん",
+        "romaji": "Byouin",
+        "is_correct": false,
+        "explain_my": "❌ 「びょういん」= 「病院」(ဆေးရုံ)။ 「デパート」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: デパート = デパート · スーパー = スーパー · ホテル = ホテル · 病院 = びょういん"
+  },
+  {
+    "id": 1796985184912,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「スーパー」の読み方は何ですか？",
+    "question_my": "「スーパー」(စူပါမားကတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ホテル",
+        "romaji": "Hoteru",
+        "is_correct": false,
+        "explain_my": "❌ 「ホテル」= ホテル (ဟိုတယ်)။ 「スーパー」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "スーパー",
+        "romaji": "Suupaa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「スーパー」= スーパー (စူပါမားကတ်)။"
+      },
+      {
+        "id": 3,
+        "text": "びょういん",
+        "romaji": "Byouin",
+        "is_correct": false,
+        "explain_my": "❌ 「びょういん」= 「病院」(ဆေးရုံ)။ 「スーパー」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 4,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんこう」= 「銀行」(ဘဏ်)။ 「スーパー」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ホテル = ホテル · スーパー = スーパー · 病院 = びょういん · 銀行 = ぎんこう"
+  },
+  {
+    "id": 1796985184913,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「ホテル」の読み方は何ですか？",
+    "question_my": "「ホテル」(ဟိုတယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "びょういん",
+        "romaji": "Byouin",
+        "is_correct": false,
+        "explain_my": "❌ 「びょういん」= 「病院」(ဆေးရုံ)။ 「ホテル」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 2,
+        "text": "ぎんこう",
+        "romaji": "Ginkou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんこう」= 「銀行」(ဘဏ်)။ 「ホテル」နဲ့ မဆိုင်။"
+      },
+      {
+        "id": 3,
+        "text": "ホテル",
+        "romaji": "Hoteru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「ホテル」= ホテル (ဟိုတယ်)။"
+      },
+      {
+        "id": 4,
+        "text": "こうえん",
+        "romaji": "Kouen",
+        "is_correct": false,
+        "explain_my": "❌ 「こうえん」= 「公園」(ပန်းခြံ)။ 「ホテル」နဲ့ မဆိုင်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 病院 = びょういん · 銀行 = ぎんこう · ホテル = ホテル · 公園 = こうえん"
+  }
+]
