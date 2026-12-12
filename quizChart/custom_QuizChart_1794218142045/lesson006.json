@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045338545,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「味」の読み方は何ですか？",
+    "question_my": "「味」(အရသာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かおり",
+        "romaji": "Kaori",
+        "is_correct": false,
+        "explain_my": "❌ 「かおり」= 「香り」(ရနံ့)။ 「味」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あまさ",
+        "romaji": "Amasa",
+        "is_correct": false,
+        "explain_my": "❌ 「あまさ」= 「甘さ」(အချိုအရသာ)။ 「味」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "あじ",
+        "romaji": "Aji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「味」= あじ (အရသာ)။ 「味」= あじ。"
+      },
+      {
+        "id": 4,
+        "text": "からさ",
+        "romaji": "Karasa",
+        "is_correct": false,
+        "explain_my": "❌ 「からさ」= 「辛さ」(အစပ်အရသာ)။ 「味」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 味 = あじ · 香り = かおり · 甘さ = あまさ · 辛さ = からさ"
+  },
+  {
+    "id": 1797045338546,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「砂糖」の読み方は何ですか？",
+    "question_my": "「砂糖」(သကြား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しおあじ",
+        "romaji": "Shioaji",
+        "is_correct": false,
+        "explain_my": "❌ 「しおあじ」= 「塩味」(ငန်သောအရသာ)။ 「砂糖」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かんみ",
+        "romaji": "Kanmi",
+        "is_correct": false,
+        "explain_my": "❌ 「かんみ」= 「甘味」(ချိုသောအရသာ)။ 「砂糖」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はちみつ",
+        "romaji": "Hachimitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「はちみつ」= 「蜂蜜」(ပျားရည်)။ 「砂糖」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "さとう",
+        "romaji": "Satou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「砂糖」= さとう (သကြား)။ 「砂」= さ · 「糖」= とう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 砂糖 = さとう · 塩味 = しおあじ · 甘味 = かんみ · 蜂蜜 = はちみつ"
+  },
+  {
+    "id": 1797045338547,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「醤油」の読み方は何ですか？",
+    "question_my": "「醤油」(ပဲငံပြာရည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうゆ",
+        "romaji": "Shouyu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「醤油」= しょうゆ (ပဲငံပြာရည်)။ 「醤」= しょう · 「油」= ゆ。"
+      },
+      {
+        "id": 2,
+        "text": "みりん",
+        "romaji": "Mirin",
+        "is_correct": false,
+        "explain_my": "❌ 「みりん」= 「みりん」(မီရင်)။ 「醤油」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "さけ",
+        "romaji": "Sake",
+        "is_correct": false,
+        "explain_my": "❌ 「さけ」= 「酒」(ဂျပန်အရက်)။ 「醤油」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "あぶら",
+        "romaji": "Abura",
+        "is_correct": false,
+        "explain_my": "❌ 「あぶら」= 「油」(ဆီ)။ 「醤油」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 醤油 = しょうゆ · みりん = みりん · 酒 = さけ · 油 = あぶら"
+  },
+  {
+    "id": 1797045338548,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「献立」の読み方は何ですか？",
+    "question_my": "「献立」(ဟင်းလျာစာရင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しなかず",
+        "romaji": "Shinakazu",
+        "is_correct": false,
+        "explain_my": "❌ 「しなかず」= 「品数」(ဟင်းလျာအရေအတွက်)။ 「献立」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こんだて",
+        "romaji": "Kondate",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「献立」= こんだて (ဟင်းလျာစာရင်း)။ 「献」= こん · 「立」= だて。"
+      },
+      {
+        "id": 3,
+        "text": "おしながき",
+        "romaji": "Oshinagaki",
+        "is_correct": false,
+        "explain_my": "❌ 「おしながき」= 「お品書き」(ဟင်းလျာစာရင်း)။ 「献立」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ごぜん",
+        "romaji": "Gozen",
+        "is_correct": false,
+        "explain_my": "❌ 「ごぜん」= 「御膳」(ထမင်းပွဲ)။ 「献立」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 献立 = こんだて · 品数 = しなかず · お品書き = おしながき · 御膳 = ごぜん"
+  },
+  {
+    "id": 1797045338549,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「栄養」の読み方は何ですか？",
+    "question_my": "「栄養」(အာဟာရ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えいようそ",
+        "romaji": "Eiyouso",
+        "is_correct": false,
+        "explain_my": "❌ 「えいようそ」= 「栄養素」(အာဟာရဓာတ်)။ 「栄養」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "えいようか",
+        "romaji": "Eiyouka",
+        "is_correct": false,
+        "explain_my": "❌ 「えいようか」= 「栄養価」(အာဟာရတန်ဖိုး)။ 「栄養」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "えいよう",
+        "romaji": "Eiyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「栄養」= えいよう (အာဟာရ)။ 「栄」= えい · 「養」= よう。"
+      },
+      {
+        "id": 4,
+        "text": "えいようがく",
+        "romaji": "Eiyougaku",
+        "is_correct": false,
+        "explain_my": "❌ 「えいようがく」= 「栄養学」(အာဟာရပညာ)။ 「栄養」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 栄養 = えいよう · 栄養素 = えいようそ · 栄養価 = えいようか · 栄養学 = えいようがく"
+  },
+  {
+    "id": 1797045338550,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「定食」の読み方は何ですか？",
+    "question_my": "「定食」(အတွဲလိုက်အစားအစာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たんぴん",
+        "romaji": "Tanpin",
+        "is_correct": false,
+        "explain_my": "❌ 「たんぴん」= 「単品」(တစ်မျိုးတည်းမှာခြင်း)။ 「定食」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おまかせ",
+        "romaji": "Omakase",
+        "is_correct": false,
+        "explain_my": "❌ 「おまかせ」= 「おまかせ」(စားဖိုမှူးရွေးချယ်မှု)။ 「定食」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ひがわり",
+        "romaji": "Higawari",
+        "is_correct": false,
+        "explain_my": "❌ 「ひがわり」= 「日替わり」(နေ့စဉ်ပြောင်းလဲသောဟင်းလျာ)။ 「定食」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ていしょく",
+        "romaji": "Teishoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「定食」= ていしょく (အတွဲလိုက်အစားအစာ)။ 「定」= てい · 「食」= しょく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 定食 = ていしょく · 単品 = たんぴん · おまかせ = おまかせ · 日替わり = ひがわり"
+  },
+  {
+    "id": 1797045338551,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「外食」の読み方は何ですか？",
+    "question_my": "「外食」(အပြင်မှာစားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がいしょく",
+        "romaji": "Gaishoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「外食」= がいしょく (အပြင်မှာစားခြင်း)။ 「外」= がい · 「食」= しょく。"
+      },
+      {
+        "id": 2,
+        "text": "ないしょく",
+        "romaji": "Naishoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ないしょく」= 「内食」(အိမ်မှာစားခြင်း)။ 「外食」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "なかしょく",
+        "romaji": "Nakashoku",
+        "is_correct": false,
+        "explain_my": "❌ 「なかしょく」= 「中食」(အပြင်ကဝယ်လာစားခြင်း)။ 「外食」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たくはい",
+        "romaji": "Takuhai",
+        "is_correct": false,
+        "explain_my": "❌ 「たくはい」= 「宅配」(အိမ်အရောက်ပို့ခြင်း)။ 「外食」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 外食 = がいしょく · 内食 = ないしょく · 中食 = なかしょく · 宅配 = たくはい"
+  },
+  {
+    "id": 1797045338552,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「自炊」の読み方は何ですか？",
+    "question_my": "「自炊」(ကိုယ်တိုင်ချက်စားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "すいじ",
+        "romaji": "Suiji",
+        "is_correct": false,
+        "explain_my": "❌ 「すいじ」= 「炊事」(ချက်ပြုတ်ခြင်း)။ 「自炊」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じすい",
+        "romaji": "Jisui",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「自炊」= じすい (ကိုယ်တိုင်ချက်စားခြင်း)။ 「自」= じ · 「炊」= すい。"
+      },
+      {
+        "id": 3,
+        "text": "ちょうり",
+        "romaji": "Chouri",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうり」= 「調理」(ချက်ပြုတ်ခြင်း)။ 「自炊」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "したごしらえ",
+        "romaji": "Shitagoshirae",
+        "is_correct": false,
+        "explain_my": "❌ 「したごしらえ」= 「下ごしらえ」(ကြိုတင်ပြင်ဆင်ခြင်း)။ 「自炊」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 自炊 = じすい · 炊事 = すいじ · 調理 = ちょうり · 下ごしらえ = したごしらえ"
+  },
+  {
+    "id": 1797045338553,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「夜食」の読み方は何ですか？",
+    "question_my": "「夜食」(ညဉ့်နက်အစာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんやしょく",
+        "romaji": "Shinyashoku",
+        "is_correct": false,
+        "explain_my": "❌ 「しんやしょく」= 「深夜食」(ညဉ့်နက်အစာ)။ 「夜食」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おやつ",
+        "romaji": "Oyatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「おやつ」= 「おやつ」(အစာပြေ)။ 「夜食」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "やしょく",
+        "romaji": "Yashoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「夜食」= やしょく (ညဉ့်နက်အစာ)။ 「夜」= や · 「食」= しょく。"
+      },
+      {
+        "id": 4,
+        "text": "かんしょく",
+        "romaji": "Kanshoku",
+        "is_correct": false,
+        "explain_my": "❌ 「かんしょく」= 「間食」(အစာကြားစားခြင်း)။ 「夜食」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 夜食 = やしょく · 深夜食 = しんやしょく · おやつ = おやつ · 間食 = かんしょく"
+  },
+  {
+    "id": 1797045338554,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「宴会」の読み方は何ですか？",
+    "question_my": "「宴会」(စားပွဲသောက်ပွဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひろうえん",
+        "romaji": "Hirouen",
+        "is_correct": false,
+        "explain_my": "❌ 「ひろうえん」= 「披露宴」(မင်္ဂလာဧည့်ခံပွဲ)။ 「宴会」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かんげいかい",
+        "romaji": "Kangeikai",
+        "is_correct": false,
+        "explain_my": "❌ 「かんげいかい」= 「歓迎会」(ကြိုဆိုပွဲ)။ 「宴会」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "そうべつかい",
+        "romaji": "Soubetsukai",
+        "is_correct": false,
+        "explain_my": "❌ 「そうべつかい」= 「送別会」(နှုတ်ဆက်ပွဲ)။ 「宴会」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "えんかい",
+        "romaji": "Enkai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「宴会」= えんかい (စားပွဲသောက်ပွဲ)။ 「宴」= えん · 「会」= かい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 宴会 = えんかい · 披露宴 = ひろうえん · 歓迎会 = かんげいかい · 送別会 = そうべつかい"
+  },
+  {
+    "id": 1797045338555,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「会食」の読み方は何ですか？",
+    "question_my": "「会食」(အတူတကွစားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいしょく",
+        "romaji": "Kaishoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「会食」= かいしょく (အတူတကွစားခြင်း)။ 「会」= かい · 「食」= しょく。"
+      },
+      {
+        "id": 2,
+        "text": "かいごう",
+        "romaji": "Kaigou",
+        "is_correct": false,
+        "explain_my": "❌ 「かいごう」= 「会合」(အစည်းအဝေး)။ 「会食」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "こんしんかい",
+        "romaji": "Konshinkai",
+        "is_correct": false,
+        "explain_my": "❌ 「こんしんかい」= 「懇親会」(ရင်းနှီးပွဲ)။ 「会食」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しょくじかい",
+        "romaji": "Shokujikai",
+        "is_correct": false,
+        "explain_my": "❌ 「しょくじかい」= 「食事会」(ထမင်းစားပွဲ)။ 「会食」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 会食 = かいしょく · 会合 = かいごう · 懇親会 = こんしんかい · 食事会 = しょくじかい"
+  }
+]
