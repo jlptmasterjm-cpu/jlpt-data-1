@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797044562174,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「体」の読み方は何ですか？",
+    "question_my": "「体」(ခန္ဓာကိုယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "からだ",
+        "romaji": "Karada",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「体」= からだ (ခန္ဓာကိုယ်)။ 「体」= からだ。"
+      },
+      {
+        "id": 2,
+        "text": "しんたい",
+        "romaji": "Shintai",
+        "is_correct": false,
+        "explain_my": "❌ 「しんたい」= 「身体」(ခန္ဓာကိုယ်)။ 「体」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "たいじゅう",
+        "romaji": "Taijuu",
+        "is_correct": false,
+        "explain_my": "❌ 「たいじゅう」= 「体重」(ကိုယ်အလေးချိန်)။ 「体」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しんちょう",
+        "romaji": "Shinchou",
+        "is_correct": false,
+        "explain_my": "❌ 「しんちょう」= 「身長」(အရပ်)။ 「体」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 体 = からだ · 身体 = しんたい · 体重 = たいじゅう · 身長 = しんちょう"
+  },
+  {
+    "id": 1797044562175,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「病気」の読み方は何ですか？",
+    "question_my": "「病気」(ရောဂါ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しっぺい",
+        "romaji": "Shippei",
+        "is_correct": false,
+        "explain_my": "❌ 「しっぺい」= 「疾病」(ရောဂါ)။ 「病気」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "びょうき",
+        "romaji": "Byouki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「病気」= びょうき (ရောဂါ)။ 「病」= びょう · 「気」= き。"
+      },
+      {
+        "id": 3,
+        "text": "かんせんしょう",
+        "romaji": "Kansenshou",
+        "is_correct": false,
+        "explain_my": "❌ 「かんせんしょう」= 「感染症」(ကူးစက်ရောဂါ)။ 「病気」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうじょう",
+        "romaji": "Shoujou",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうじょう」= 「症状」(ရောဂါလက္ခဏာ)။ 「病気」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 病気 = びょうき · 疾病 = しっぺい · 感染症 = かんせんしょう · 症状 = しょうじょう"
+  },
+  {
+    "id": 1797044562176,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「医者」の読み方は何ですか？",
+    "question_my": "「医者」(ဆရာဝန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんごし",
+        "romaji": "Kangoshi",
+        "is_correct": false,
+        "explain_my": "❌ 「かんごし」= 「看護師」(သူနာပြု)။ 「医者」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かんじゃ",
+        "romaji": "Kanja",
+        "is_correct": false,
+        "explain_my": "❌ 「かんじゃ」= 「患者」(လူနာ)။ 「医者」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いしゃ",
+        "romaji": "Isha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「医者」= いしゃ (ဆရာဝန်)။ 「医」= い · 「者」= しゃ。"
+      },
+      {
+        "id": 4,
+        "text": "はいしゃ",
+        "romaji": "Haisha",
+        "is_correct": false,
+        "explain_my": "❌ 「はいしゃ」= 「歯医者」(သွားဆရာဝန်)။ 「医者」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 医者 = いしゃ · 看護師 = かんごし · 患者 = かんじゃ · 歯医者 = はいしゃ"
+  },
+  {
+    "id": 1797044562177,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「病院」の読み方は何ですか？",
+    "question_my": "「病院」(ဆေးရုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんりょうじょ",
+        "romaji": "Shinryoujo",
+        "is_correct": false,
+        "explain_my": "❌ 「しんりょうじょ」= 「診療所」(ဆေးခန်း)။ 「病院」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "やっきょく",
+        "romaji": "Yakkyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「やっきょく」= 「薬局」(ဆေးဆိုင်)။ 「病院」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いいん",
+        "romaji": "Iin",
+        "is_correct": false,
+        "explain_my": "❌ 「いいん」= 「医院」(ဆေးခန်း)။ 「病院」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "びょういん",
+        "romaji": "Byouin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「病院」= びょういん (ဆေးရုံ)။ 「病」= びょう · 「院」= いん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 病院 = びょういん · 診療所 = しんりょうじょ · 薬局 = やっきょく · 医院 = いいん"
+  },
+  {
+    "id": 1797044562178,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「薬」の読み方は何ですか？",
+    "question_my": "「薬」(ဆေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くすり",
+        "romaji": "Kusuri",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「薬」= くすり (ဆေး)။ 「薬」= くすり。"
+      },
+      {
+        "id": 2,
+        "text": "じょうざい",
+        "romaji": "Jouzai",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうざい」= 「錠剤」(ဆေးပြား)။ 「薬」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ちゅうしゃ",
+        "romaji": "Chuusha",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゅうしゃ」= 「注射」(ဆေးထိုးခြင်း)။ 「薬」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "てんてき",
+        "romaji": "Tenteki",
+        "is_correct": false,
+        "explain_my": "❌ 「てんてき」= 「点滴」(ဆေးသွင်းခြင်း)။ 「薬」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 薬 = くすり · 錠剤 = じょうざい · 注射 = ちゅうしゃ · 点滴 = てんてき"
+  },
+  {
+    "id": 1797044562179,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「痛み」の読み方は何ですか？",
+    "question_my": "「痛み」(နာကျင်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かゆみ",
+        "romaji": "Kayumi",
+        "is_correct": false,
+        "explain_my": "❌ 「かゆみ」= 「痒み」(ယားယံမှု)။ 「痛み」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いたみ",
+        "romaji": "Itami",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「痛み」= いたみ (နာကျင်မှု)။ 「痛」= いた · 「み」= み。"
+      },
+      {
+        "id": 3,
+        "text": "くつう",
+        "romaji": "Kutsuu",
+        "is_correct": false,
+        "explain_my": "❌ 「くつう」= 「苦痛」(နာကျင်ခံစားရမှု)။ 「痛み」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ふかい",
+        "romaji": "Fukai",
+        "is_correct": false,
+        "explain_my": "❌ 「ふかい」= 「不快」(စိတ်မသက်မသာဖြစ်မှု)။ 「痛み」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 痛み = いたみ · 痒み = かゆみ · 苦痛 = くつう · 不快 = ふかい"
+  },
+  {
+    "id": 1797044562180,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「熱」の読み方は何ですか？",
+    "question_my": "「熱」(အဖျား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はつねつ",
+        "romaji": "Hatsunetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「はつねつ」= 「発熱」(အဖျားတက်ခြင်း)။ 「熱」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たいおん",
+        "romaji": "Taion",
+        "is_correct": false,
+        "explain_my": "❌ 「たいおん」= 「体温」(ကိုယ်အပူချိန်)။ 「熱」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ねつ",
+        "romaji": "Netsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「熱」= ねつ (အဖျား)။ 「熱」= ねつ。"
+      },
+      {
+        "id": 4,
+        "text": "びねつ",
+        "romaji": "Binetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「びねつ」= 「微熱」(အဖျားအနည်းငယ်တက်ခြင်း)။ 「熱」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 熱 = ねつ · 発熱 = はつねつ · 体温 = たいおん · 微熱 = びねつ"
+  },
+  {
+    "id": 1797044562181,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「咳」の読み方は何ですか？",
+    "question_my": "「咳」(ချောင်းဆိုးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くしゃみ",
+        "romaji": "Kushami",
+        "is_correct": false,
+        "explain_my": "❌ 「くしゃみ」= 「くしゃみ」(နှာချေခြင်း)။ 「咳」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "はなみず",
+        "romaji": "Hanamizu",
+        "is_correct": false,
+        "explain_my": "❌ 「はなみず」= 「鼻水」(နှာရည်ယိုခြင်း)။ 「咳」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "のど",
+        "romaji": "Nodo",
+        "is_correct": false,
+        "explain_my": "❌ 「のど」= 「喉」(လည်ချောင်း)။ 「咳」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "せき",
+        "romaji": "Seki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「咳」= せき (ချောင်းဆိုးခြင်း)။ 「咳」= せき。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 咳 = せき · くしゃみ = くしゃみ · 鼻水 = はなみず · 喉 = のど"
+  },
+  {
+    "id": 1797044562182,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「怪我」の読み方は何ですか？",
+    "question_my": "「怪我」(ဒဏ်ရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けが",
+        "romaji": "Kega",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「怪我」= けが (ဒဏ်ရာ)။ 「怪」= け · 「我」= が。"
+      },
+      {
+        "id": 2,
+        "text": "こっせつ",
+        "romaji": "Kossetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「こっせつ」= 「骨折」(အရိုးကျိုးခြင်း)။ 「怪我」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "だぼく",
+        "romaji": "Daboku",
+        "is_correct": false,
+        "explain_my": "❌ 「だぼく」= 「打撲」(ထိခိုက်ဒဏ်ရာ)။ 「怪我」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "やけど",
+        "romaji": "Yakedo",
+        "is_correct": false,
+        "explain_my": "❌ 「やけど」= 「火傷」(မီးလောင်ဒဏ်ရာ)။ 「怪我」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 怪我 = けが · 骨折 = こっせつ · 打撲 = だぼく · 火傷 = やけど"
+  },
+  {
+    "id": 1797044562183,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「治療」の読み方は何ですか？",
+    "question_my": "「治療」(ကုသမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅじゅつ",
+        "romaji": "Shujutsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅじゅつ」= 「手術」(ခွဲစိတ်ကုသမှု)။ 「治療」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちりょう",
+        "romaji": "Chiryou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「治療」= ちりょう (ကုသမှု)။ 「治」= ち · 「療」= りょう。"
+      },
+      {
+        "id": 3,
+        "text": "にゅういん",
+        "romaji": "Nyuuin",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅういん」= 「入院」(ဆေးရုံတက်ခြင်း)။ 「治療」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たいいん",
+        "romaji": "Taiin",
+        "is_correct": false,
+        "explain_my": "❌ 「たいいん」= 「退院」(ဆေးရုံဆင်းခြင်း)။ 「治療」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 治療 = ちりょう · 手術 = しゅじゅつ · 入院 = にゅういん · 退院 = たいいん"
+  },
+  {
+    "id": 1797044562184,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「検査」の読み方は何ですか？",
+    "question_my": "「検査」(စစ်ဆေးမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんだん",
+        "romaji": "Shindan",
+        "is_correct": false,
+        "explain_my": "❌ 「しんだん」= 「診断」(ရောဂါရှာဖွေခြင်း)။ 「検査」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "けんしん",
+        "romaji": "Kenshin",
+        "is_correct": false,
+        "explain_my": "❌ 「けんしん」= 「検診」(ကျန်းမာရေးစစ်ဆေးခြင်း)။ 「検査」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "けんさ",
+        "romaji": "Kensa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「検査」= けんさ (စစ်ဆေးမှု)။ 「検」= けん · 「査」= さ。"
+      },
+      {
+        "id": 4,
+        "text": "けつえき",
+        "romaji": "Ketsueki",
+        "is_correct": false,
+        "explain_my": "❌ 「けつえき」= 「血液」(သွေး)။ 「検査」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 検査 = けんさ · 診断 = しんだん · 検診 = けんしん · 血液 = けつえき"
+  }
+]
