@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045421228,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「恋人」の読み方は何ですか？",
+    "question_my": "「恋人」(ချစ်သူ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こいがたき",
+        "romaji": "Koigataki",
+        "is_correct": false,
+        "explain_my": "❌ 「こいがたき」= 「恋敵」(အချစ်ပြိုင်ဘက်)။ 「恋人」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こいびと",
+        "romaji": "Koibito",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「恋人」= こいびと (ချစ်သူ)။ 「恋」= こい · 「人」= びと。"
+      },
+      {
+        "id": 3,
+        "text": "こいぶみ",
+        "romaji": "Koibumi",
+        "is_correct": false,
+        "explain_my": "❌ 「こいぶみ」= 「恋文」(ချစ်စာ)။ 「恋人」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はつこい",
+        "romaji": "Hatsukoi",
+        "is_correct": false,
+        "explain_my": "❌ 「はつこい」= 「初恋」(ပထမဆုံးအချစ်)။ 「恋人」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 恋人 = こいびと · 恋敵 = こいがたき · 恋文 = こいぶみ · 初恋 = はつこい"
+  },
+  {
+    "id": 1797045421229,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「婚約」の読み方は何ですか？",
+    "question_my": "「婚約」(စေ့စပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんやくゆびわ",
+        "romaji": "Konyakuyubiwa",
+        "is_correct": false,
+        "explain_my": "❌ 「こんやくゆびわ」= 「婚約指輪」(စေ့စပ်လက်စွပ်)။ 「婚約」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ゆいのう",
+        "romaji": "Yuinou",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆいのう」= 「結納」(စေ့စပ်လက်ဆောင်ပစ္စည်း)။ 「婚約」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "こんやく",
+        "romaji": "Konyaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「婚約」= こんやく (စေ့စပ်ခြင်း)။ 「婚」= こん · 「約」= やく。"
+      },
+      {
+        "id": 4,
+        "text": "こんれい",
+        "romaji": "Konrei",
+        "is_correct": false,
+        "explain_my": "❌ 「こんれい」= 「婚礼」(မင်္ဂလာပွဲ)။ 「婚約」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 婚約 = こんやく · 婚約指輪 = こんやくゆびわ · 結納 = ゆいのう · 婚礼 = こんれい"
+  },
+  {
+    "id": 1797045421230,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「離婚」の読み方は何ですか？",
+    "question_my": "「離婚」(ကွာရှင်းခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りこんとどけ",
+        "romaji": "Rikontodoke",
+        "is_correct": false,
+        "explain_my": "❌ 「りこんとどけ」= 「離婚届」(ကွာရှင်းစာရွက်)။ 「離婚」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "べっきょ",
+        "romaji": "Bekkyo",
+        "is_correct": false,
+        "explain_my": "❌ 「べっきょ」= 「別居」(ခွဲခြားနေထိုင်ခြင်း)။ 「離婚」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いしゃりょう",
+        "romaji": "Isharyou",
+        "is_correct": false,
+        "explain_my": "❌ 「いしゃりょう」= 「慰謝料」(လျော်ကြေး)။ 「離婚」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "りこん",
+        "romaji": "Rikon",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「離婚」= りこん (ကွာရှင်းခြင်း)။ 「離」= り · 「婚」= こん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 離婚 = りこん · 離婚届 = りこんとどけ · 別居 = べっきょ · 慰謝料 = いしゃりょう"
+  },
+  {
+    "id": 1797045421231,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「恋愛」の読み方は何ですか？",
+    "question_my": "「恋愛」(အချစ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "れんあい",
+        "romaji": "Renai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「恋愛」= れんあい (အချစ်)။ 「恋」= れん · 「愛」= あい。"
+      },
+      {
+        "id": 2,
+        "text": "かたおもい",
+        "romaji": "Kataomoi",
+        "is_correct": false,
+        "explain_my": "❌ 「かたおもい」= 「片思い」(တစ်ဖက်သတ်အချစ်)။ 「恋愛」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "りょうおもい",
+        "romaji": "Ryouomoi",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうおもい」= 「両思い」(နှစ်ဦးသဘောတူအချစ်)။ 「恋愛」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しつれん",
+        "romaji": "Shitsuren",
+        "is_correct": false,
+        "explain_my": "❌ 「しつれん」= 「失恋」(အချစ်ရေးကျရှုံးခြင်း)။ 「恋愛」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 恋愛 = れんあい · 片思い = かたおもい · 両思い = りょうおもい · 失恋 = しつれん"
+  },
+  {
+    "id": 1797045421232,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「夫婦」の読み方は何ですか？",
+    "question_my": "「夫婦」(လင်မယား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふうふげんか",
+        "romaji": "Fuufugenka",
+        "is_correct": false,
+        "explain_my": "❌ 「ふうふげんか」= 「夫婦喧嘩」(လင်မယားရန်ဖြစ်ခြင်း)။ 「夫婦」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ふうふ",
+        "romaji": "Fuufu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「夫婦」= ふうふ (လင်မယား)။ 「夫」= ふう · 「婦」= ふ。"
+      },
+      {
+        "id": 3,
+        "text": "ふうふなか",
+        "romaji": "Fuufunaka",
+        "is_correct": false,
+        "explain_my": "❌ 「ふうふなか」= 「夫婦仲」(လင်မယားဆက်ဆံရေး)။ 「夫婦」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しんこん",
+        "romaji": "Shinkon",
+        "is_correct": false,
+        "explain_my": "❌ 「しんこん」= 「新婚」(လက်ထပ်ခါစ)။ 「夫婦」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 夫婦 = ふうふ · 夫婦喧嘩 = ふうふげんか · 夫婦仲 = ふうふなか · 新婚 = しんこん"
+  },
+  {
+    "id": 1797045421234,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「婚約者」の読み方は何ですか？",
+    "question_my": "「婚約者」(စေ့စပ်ထားသူ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんやくちゅう",
+        "romaji": "Konyakuchuu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんやくちゅう」= 「婚約中」(စေ့စပ်ထားစဉ်)။ 「婚約者」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こんやくはき",
+        "romaji": "Konyakuhaki",
+        "is_correct": false,
+        "explain_my": "❌ 「こんやくはき」= 「婚約破棄」(စေ့စပ်ဖျက်သိမ်းခြင်း)။ 「婚約者」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "こんやくしゃ",
+        "romaji": "Konyakusha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「婚約者」= こんやくしゃ (စေ့စပ်ထားသူ)။ 「婚」= こん · 「約」= やく · 「者」= しゃ。"
+      },
+      {
+        "id": 4,
+        "text": "こんやくはっぴょう",
+        "romaji": "Konyakuhappyou",
+        "is_correct": false,
+        "explain_my": "❌ 「こんやくはっぴょう」= 「婚約発表」(စေ့စပ်ကြေညာခြင်း)။ 「婚約者」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 婚約者 = こんやくしゃ · 婚約中 = こんやくちゅう · 婚約破棄 = こんやくはき · 婚約発表 = こんやくはっぴょう"
+  },
+  {
+    "id": 1797045421235,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「親族」の読み方は何ですか？",
+    "question_my": "「親族」(ဆွေမျိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんとう",
+        "romaji": "Shintou",
+        "is_correct": false,
+        "explain_my": "❌ 「しんとう」= 「親等」(ဆွေမျိုးတော်စပ်မှုအဆင့်)။ 「親族」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "けつえん",
+        "romaji": "Ketsuen",
+        "is_correct": false,
+        "explain_my": "❌ 「けつえん」= 「血縁」(သွေးသားတော်စပ်မှု)။ 「親族」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いんせき",
+        "romaji": "Inseki",
+        "is_correct": false,
+        "explain_my": "❌ 「いんせき」= 「姻戚」(ဆွေမျိုးတော်စပ်မှု)။ 「親族」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しんぞく",
+        "romaji": "Shinzoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「親族」= しんぞく (ဆွေမျိုး)။ 「親」= しん · 「族」= ぞく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 親族 = しんぞく · 親等 = しんとう · 血縁 = けつえん · 姻戚 = いんせき"
+  },
+  {
+    "id": 1797045421236,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「親戚」の読み方は何ですか？",
+    "question_my": "「親戚」(ဆွေမျိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんせき",
+        "romaji": "Shinseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「親戚」= しんせき (ဆွေမျိုး)။ 「親」= しん · 「戚」= せき。"
+      },
+      {
+        "id": 2,
+        "text": "しんせきづきあい",
+        "romaji": "Shinsekizukiai",
+        "is_correct": false,
+        "explain_my": "❌ 「しんせきづきあい」= 「親戚付き合い」(ဆွေမျိုးများနဲ့ဆက်ဆံခြင်း)။ 「親戚」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "とおえん",
+        "romaji": "Tooen",
+        "is_correct": false,
+        "explain_my": "❌ 「とおえん」= 「遠縁」(ဝေးသောဆွေမျိုး)။ 「親戚」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きんしん",
+        "romaji": "Kinshin",
+        "is_correct": false,
+        "explain_my": "❌ 「きんしん」= 「近親」(နီးသောဆွေမျိုး)။ 「親戚」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 親戚 = しんせき · 親戚付き合い = しんせきづきあい · 遠縁 = とおえん · 近親 = きんしん"
+  },
+  {
+    "id": 1797045421237,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「一族」の読み方は何ですか？",
+    "question_my": "「一族」(မျိုးနွယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いちもん",
+        "romaji": "Ichimon",
+        "is_correct": false,
+        "explain_my": "❌ 「いちもん」= 「一門」(မျိုးနွယ်စု)။ 「一族」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いちぞく",
+        "romaji": "Ichizoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「一族」= いちぞく (မျိုးနွယ်)။ 「一」= いち · 「族」= ぞく。"
+      },
+      {
+        "id": 3,
+        "text": "かけい",
+        "romaji": "Kakei",
+        "is_correct": false,
+        "explain_my": "❌ 「かけい」= 「家系」(မျိုးရိုးစဉ်ဆက်)။ 「一族」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しそん",
+        "romaji": "Shison",
+        "is_correct": false,
+        "explain_my": "❌ 「しそん」= 「子孫」(သားစဉ်မြေးဆက်)။ 「一族」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 一族 = いちぞく · 一門 = いちもん · 家系 = かけい · 子孫 = しそん"
+  },
+  {
+    "id": 1797045421238,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「赤ちゃん」の読み方は何ですか？",
+    "question_my": "「赤ちゃん」(မွေးကင်းစကလေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんせいじ",
+        "romaji": "Shinseiji",
+        "is_correct": false,
+        "explain_my": "❌ 「しんせいじ」= 「新生児」(မွေးကင်းစကလေး)။ 「赤ちゃん」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "にゅうじ",
+        "romaji": "Nyuuji",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうじ」= 「乳児」(နို့စို့ကလေး)။ 「赤ちゃん」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "あかちゃん",
+        "romaji": "Akachan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「赤ちゃん」= あかちゃん (မွေးကင်းစကလေး)။ 「赤」= あか · 「ちゃん」= ちゃん。"
+      },
+      {
+        "id": 4,
+        "text": "にゅうようじ",
+        "romaji": "Nyuuyouji",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうようじ」= 「乳幼児」(နို့စို့ကလေးငယ်)။ 「赤ちゃん」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 赤ちゃん = あかちゃん · 新生児 = しんせいじ · 乳児 = にゅうじ · 乳幼児 = にゅうようじ"
+  },
+  {
+    "id": 1797045421239,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「幼児」の読み方は何ですか？",
+    "question_my": "「幼児」(ကလေးငယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ようちえん",
+        "romaji": "Youchien",
+        "is_correct": false,
+        "explain_my": "❌ 「ようちえん」= 「幼稚園」(မူကြိုကျောင်း)။ 「幼児」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ほいくえん",
+        "romaji": "Hoikuen",
+        "is_correct": false,
+        "explain_my": "❌ 「ほいくえん」= 「保育園」(ကလေးထိန်းကျောင်း)။ 「幼児」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "たくじしょ",
+        "romaji": "Takujisho",
+        "is_correct": false,
+        "explain_my": "❌ 「たくじしょ」= 「託児所」(ကလေးထိန်းဌာန)။ 「幼児」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ようじ",
+        "romaji": "Youji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「幼児」= ようじ (ကလေးငယ်)။ 「幼」= よう · 「児」= じ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 幼児 = ようじ · 幼稚園 = ようちえん · 保育園 = ほいくえん · 託児所 = たくじしょ"
+  }
+]
