@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045665507,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「観光」の読み方は何ですか？",
+    "question_my": "「観光」(ခရီးသွားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんこうきゃく",
+        "romaji": "Kankoukyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「かんこうきゃく」= 「観光客」(ခရီးသွား)။ 「観光」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かんこうあんない",
+        "romaji": "Kankouannai",
+        "is_correct": false,
+        "explain_my": "❌ 「かんこうあんない」= 「観光案内」(ခရီးသွားလမ်းညွှန်)။ 「観光」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かんこうぎょう",
+        "romaji": "Kankougyou",
+        "is_correct": false,
+        "explain_my": "❌ 「かんこうぎょう」= 「観光業」(ခရီးသွားလုပ်ငန်း)။ 「観光」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かんこう",
+        "romaji": "Kankou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「観光」= かんこう (ခရီးသွားခြင်း)။ 「観」= かん · 「光」= こう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 観光 = かんこう · 観光客 = かんこうきゃく · 観光案内 = かんこうあんない · 観光業 = かんこうぎょう"
+  },
+  {
+    "id": 1797045665508,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「見物」の読み方は何ですか？",
+    "question_my": "「見物」(လည်ပတ်ကြည့်ရှုခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんぶつ",
+        "romaji": "Kenbutsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「見物」= けんぶつ (လည်ပတ်ကြည့်ရှုခြင်း)။ 「見」= けん · 「物」= ぶつ。"
+      },
+      {
+        "id": 2,
+        "text": "けんぶつきゃく",
+        "romaji": "Kenbutsukyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「けんぶつきゃく」= 「見物客」(လည်ပတ်ကြည့်ရှုသူ)။ 「見物」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "けんぶつにん",
+        "romaji": "Kenbutsunin",
+        "is_correct": false,
+        "explain_my": "❌ 「けんぶつにん」= 「見物人」(ကြည့်ရှုသူ)။ 「見物」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たちみ",
+        "romaji": "Tachimi",
+        "is_correct": false,
+        "explain_my": "❌ 「たちみ」= 「立ち見」(မတ်တပ်ရပ်ကြည့်ခြင်း)။ 「見物」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 見物 = けんぶつ · 見物客 = けんぶつきゃく · 見物人 = けんぶつにん · 立ち見 = たちみ"
+  },
+  {
+    "id": 1797045665509,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「宿泊」の読み方は何ですか？",
+    "question_my": "「宿泊」(တည်းခိုခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅくはくきゃく",
+        "romaji": "Shukuhakukyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくはくきゃく」= 「宿泊客」(တည်းခိုသူ)။ 「宿泊」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅくはく",
+        "romaji": "Shukuhaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「宿泊」= しゅくはく (တည်းခိုခြင်း)။ 「宿」= しゅく · 「泊」= はく。"
+      },
+      {
+        "id": 3,
+        "text": "しゅくはくひ",
+        "romaji": "Shukuhakuhi",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくはくひ」= 「宿泊費」(တည်းခိုခ)။ 「宿泊」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅくはくさき",
+        "romaji": "Shukuhakusaki",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくはくさき」= 「宿泊先」(တည်းခိုရာနေရာ)။ 「宿泊」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 宿泊 = しゅくはく · 宿泊客 = しゅくはくきゃく · 宿泊費 = しゅくはくひ · 宿泊先 = しゅくはくさき"
+  },
+  {
+    "id": 1797045665510,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「旅館」の読み方は何ですか？",
+    "question_my": "「旅館」(ဂျပန်တည်းခိုခန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りょかんぎょう",
+        "romaji": "Ryokangyou",
+        "is_correct": false,
+        "explain_my": "❌ 「りょかんぎょう」= 「旅館業」(တည်းခိုခန်းလုပ်ငန်း)။ 「旅館」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "りょかんがい",
+        "romaji": "Ryokangai",
+        "is_correct": false,
+        "explain_my": "❌ 「りょかんがい」= 「旅館街」(တည်းခိုခန်းရပ်ကွက်)။ 「旅館」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "りょかん",
+        "romaji": "Ryokan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「旅館」= りょかん (ဂျပန်တည်းခိုခန်း)။ 「旅」= りょ · 「館」= かん。"
+      },
+      {
+        "id": 4,
+        "text": "りょかんきゃく",
+        "romaji": "Ryokankyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「りょかんきゃく」= 「旅館客」(တည်းခိုခန်းဧည့်သည်)။ 「旅館」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 旅館 = りょかん · 旅館業 = りょかんぎょう · 旅館街 = りょかんがい · 旅館客 = りょかんきゃく"
+  },
+  {
+    "id": 1797045665511,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「民宿」の読み方は何ですか？",
+    "question_my": "「民宿」(မိသားစုတည်းခိုခန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みんしゅくぎょう",
+        "romaji": "Minshukugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「みんしゅくぎょう」= 「民宿業」(မိသားစုတည်းခိုခန်းလုပ်ငန်း)။ 「民宿」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "みんしゅくきゃく",
+        "romaji": "Minshukukyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「みんしゅくきゃく」= 「民宿客」(တည်းခိုသူ)။ 「民宿」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "みんしゅくだい",
+        "romaji": "Minshukudai",
+        "is_correct": false,
+        "explain_my": "❌ 「みんしゅくだい」= 「民宿代」(တည်းခိုခ)။ 「民宿」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "みんしゅく",
+        "romaji": "Minshuku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「民宿」= みんしゅく (မိသားစုတည်းခိုခန်း)။ 「民」= みん · 「宿」= しゅく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 民宿 = みんしゅく · 民宿業 = みんしゅくぎょう · 民宿客 = みんしゅくきゃく · 民宿代 = みんしゅくだい"
+  },
+  {
+    "id": 1797045665512,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「観光地」の読み方は何ですか？",
+    "question_my": "「観光地」(ခရီးသွားနေရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんこうち",
+        "romaji": "Kankouchi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「観光地」= かんこうち (ခရီးသွားနေရာ)။ 「観」= かん · 「光」= こう · 「地」= ち。"
+      },
+      {
+        "id": 2,
+        "text": "かんこうめいしょ",
+        "romaji": "Kankoumeisho",
+        "is_correct": false,
+        "explain_my": "❌ 「かんこうめいしょ」= 「観光名所」(ခရီးသွားဆွဲဆောင်မှုနေရာ)။ 「観光地」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かんこうちか",
+        "romaji": "Kankouchika",
+        "is_correct": false,
+        "explain_my": "❌ 「かんこうちか」= 「観光地化」(ခရီးသွားနေရာဖြစ်လာခြင်း)။ 「観光地」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かんこうしげん",
+        "romaji": "Kankoushigen",
+        "is_correct": false,
+        "explain_my": "❌ 「かんこうしげん」= 「観光資源」(ခရီးသွားအရင်းအမြစ်)။ 「観光地」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 観光地 = かんこうち · 観光名所 = かんこうめいしょ · 観光地化 = かんこうちか · 観光資源 = かんこうしげん"
+  },
+  {
+    "id": 1797045665513,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「名所」の読み方は何ですか？",
+    "question_my": "「名所」(နာမည်ကြီးနေရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "めいしょきゅうせき",
+        "romaji": "Meishokyuuseki",
+        "is_correct": false,
+        "explain_my": "❌ 「めいしょきゅうせき」= 「名所旧跡」(နာမည်ကြီးရှေးဟောင်းနေရာများ)။ 「名所」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "めいしょ",
+        "romaji": "Meisho",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「名所」= めいしょ (နာမည်ကြီးနေရာ)။ 「名」= めい · 「所」= しょ。"
+      },
+      {
+        "id": 3,
+        "text": "めいしょあんない",
+        "romaji": "Meishoannai",
+        "is_correct": false,
+        "explain_my": "❌ 「めいしょあんない」= 「名所案内」(လည်ပတ်လမ်းညွှန်)။ 「名所」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "めいしょめぐり",
+        "romaji": "Meishomeguri",
+        "is_correct": false,
+        "explain_my": "❌ 「めいしょめぐり」= 「名所巡り」(လည်ပတ်ကြည့်ရှုခြင်း)။ 「名所」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 名所 = めいしょ · 名所旧跡 = めいしょきゅうせき · 名所案内 = めいしょあんない · 名所巡り = めいしょめぐり"
+  },
+  {
+    "id": 1797045665514,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「旧跡」の読み方は何ですか？",
+    "question_my": "「旧跡」(ရှေးဟောင်းနေရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きゅうせきち",
+        "romaji": "Kyuusekichi",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅうせきち」= 「旧跡地」(ရှေးဟောင်းနေရာမြေ)။ 「旧跡」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "きゅうせきめぐり",
+        "romaji": "Kyuusekimeguri",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅうせきめぐり」= 「旧跡巡り」(ရှေးဟောင်းနေရာလည်ပတ်ခြင်း)။ 「旧跡」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きゅうせき",
+        "romaji": "Kyuuseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「旧跡」= きゅうせき (ရှေးဟောင်းနေရာ)။ 「旧」= きゅう · 「跡」= せき。"
+      },
+      {
+        "id": 4,
+        "text": "きゅうせきほぞん",
+        "romaji": "Kyuusekihozon",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅうせきほぞん」= 「旧跡保存」(ရှေးဟောင်းနေရာထိန်းသိမ်းခြင်း)။ 「旧跡」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 旧跡 = きゅうせき · 旧跡地 = きゅうせきち · 旧跡巡り = きゅうせきめぐり · 旧跡保存 = きゅうせきほぞん"
+  },
+  {
+    "id": 1797045665515,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「史跡」の読み方は何ですか？",
+    "question_my": "「史跡」(သမိုင်းဝင်နေရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しせきこうえん",
+        "romaji": "Shisekikouen",
+        "is_correct": false,
+        "explain_my": "❌ 「しせきこうえん」= 「史跡公園」(သမိုင်းဝင်နေရာပန်းခြံ)။ 「史跡」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しせきしてい",
+        "romaji": "Shisekishitei",
+        "is_correct": false,
+        "explain_my": "❌ 「しせきしてい」= 「史跡指定」(သမိုင်းဝင်နေရာသတ်မှတ်ခြင်း)။ 「史跡」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しせきちょうさ",
+        "romaji": "Shisekichousa",
+        "is_correct": false,
+        "explain_my": "❌ 「しせきちょうさ」= 「史跡調査」(သမိုင်းဝင်နေရာစစ်ဆေးခြင်း)။ 「史跡」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しせき",
+        "romaji": "Shiseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「史跡」= しせき (သမိုင်းဝင်နေရာ)။ 「史」= し · 「跡」= せき。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 史跡 = しせき · 史跡公園 = しせきこうえん · 史跡指定 = しせきしてい · 史跡調査 = しせきちょうさ"
+  },
+  {
+    "id": 1797045665516,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「遺跡」の読み方は何ですか？",
+    "question_my": "「遺跡」(ရှေးဟောင်းအပျက်အစီး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いせき",
+        "romaji": "Iseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「遺跡」= いせき (ရှေးဟောင်းအပျက်အစီး)။ 「遺」= い · 「跡」= せき。"
+      },
+      {
+        "id": 2,
+        "text": "いせきはっくつ",
+        "romaji": "Isekihakkutsu",
+        "is_correct": false,
+        "explain_my": "❌ 「いせきはっくつ」= 「遺跡発掘」(ရှေးဟောင်းတူးဖော်ခြင်း)။ 「遺跡」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いせきちょうさ",
+        "romaji": "Isekichousa",
+        "is_correct": false,
+        "explain_my": "❌ 「いせきちょうさ」= 「遺跡調査」(ရှေးဟောင်းစစ်ဆေးခြင်း)။ 「遺跡」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "いせきほぞん",
+        "romaji": "Isekihozon",
+        "is_correct": false,
+        "explain_my": "❌ 「いせきほぞん」= 「遺跡保存」(ရှေးဟောင်းထိန်းသိမ်းခြင်း)။ 「遺跡」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 遺跡 = いせき · 遺跡発掘 = いせきはっくつ · 遺跡調査 = いせきちょうさ · 遺跡保存 = いせきほぞん"
+  },
+  {
+    "id": 1797045665517,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「展望台」の読み方は何ですか？",
+    "question_my": "「展望台」(ကြည့်ရှုစင်မြင့်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てんぼう",
+        "romaji": "Tenbou",
+        "is_correct": false,
+        "explain_my": "❌ 「てんぼう」= 「展望」(ရှုခင်း)။ 「展望台」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "てんぼうだい",
+        "romaji": "Tenboudai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「展望台」= てんぼうだい (ကြည့်ရှုစင်မြင့်)။ 「展」= てん · 「望」= ぼう · 「台」= だい。"
+      },
+      {
+        "id": 3,
+        "text": "てんぼうしつ",
+        "romaji": "Tenboushitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「てんぼうしつ」= 「展望室」(ကြည့်ရှုခန်း)။ 「展望台」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "てんぼうしょ",
+        "romaji": "Tenbousho",
+        "is_correct": false,
+        "explain_my": "❌ 「てんぼうしょ」= 「展望所」(ကြည့်ရှုနေရာ)။ 「展望台」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 展望台 = てんぼうだい · 展望 = てんぼう · 展望室 = てんぼうしつ · 展望所 = てんぼうしょ"
+  }
+]
