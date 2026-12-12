@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797044811587,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「時間」の読み方は何ですか？",
+    "question_my": "「時間」(အချိန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じこく",
+        "romaji": "Jikoku",
+        "is_correct": false,
+        "explain_my": "❌ 「じこく」= 「時刻」(အချိန်နာရီ)။ 「時間」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "きかん",
+        "romaji": "Kikan",
+        "is_correct": false,
+        "explain_my": "❌ 「きかん」= 「期間」(ကာလ)။ 「時間」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じかん",
+        "romaji": "Jikan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「時間」= じかん (အချိန်)။ 「時」= じ · 「間」= かん。"
+      },
+      {
+        "id": 4,
+        "text": "きげん",
+        "romaji": "Kigen",
+        "is_correct": false,
+        "explain_my": "❌ 「きげん」= 「期限」(နောက်ဆုံးရက်)။ 「時間」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 時間 = じかん · 時刻 = じこく · 期間 = きかん · 期限 = きげん"
+  },
+  {
+    "id": 1797044811588,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今朝」の読み方は何ですか？",
+    "question_my": "「今朝」(ဒီမနက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんや",
+        "romaji": "Konya",
+        "is_correct": false,
+        "explain_my": "❌ 「こんや」= 「今夜」(ဒီည)။ 「今朝」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "あさ",
+        "romaji": "Asa",
+        "is_correct": false,
+        "explain_my": "❌ 「あさ」= 「朝」(မနက်)။ 「今朝」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よる",
+        "romaji": "Yoru",
+        "is_correct": false,
+        "explain_my": "❌ 「よる」= 「夜」(ည)။ 「今朝」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "けさ",
+        "romaji": "Kesa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今朝」= けさ (ဒီမနက်)။ 「今」= け · 「朝」= さ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今朝 = けさ · 今夜 = こんや · 朝 = あさ · 夜 = よる"
+  },
+  {
+    "id": 1797044811589,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「今晩」の読み方は何ですか？",
+    "question_my": "「今晩」(ဒီည) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんばん",
+        "romaji": "Konban",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「今晩」= こんばん (ဒီည)။ 「今」= こん · 「晩」= ばん。"
+      },
+      {
+        "id": 2,
+        "text": "こんゆう",
+        "romaji": "Konyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「こんゆう」= 「今夕」(ဒီညနေ)။ 「今晩」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よなか",
+        "romaji": "Yonaka",
+        "is_correct": false,
+        "explain_my": "❌ 「よなか」= 「夜中」(သန်းခေါင်ယံ)။ 「今晩」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ゆうがた",
+        "romaji": "Yuugata",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうがた」= 「夕方」(ညနေခင်း)။ 「今晩」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 今晩 = こんばん · 今夕 = こんゆう · 夜中 = よなか · 夕方 = ゆうがた"
+  },
+  {
+    "id": 1797044811590,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「午前」の読み方は何ですか？",
+    "question_my": "「午前」(မနက်ပိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうご",
+        "romaji": "Shougo",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうご」= 「正午」(နေ့လည်)။ 「午前」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ごぜん",
+        "romaji": "Gozen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「午前」= ごぜん (မနက်ပိုင်း)။ 「午」= ご · 「前」= ぜん。"
+      },
+      {
+        "id": 3,
+        "text": "そうちょう",
+        "romaji": "Souchou",
+        "is_correct": false,
+        "explain_my": "❌ 「そうちょう」= 「早朝」(မနက်စောစော)။ 「午前」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しんや",
+        "romaji": "Shinya",
+        "is_correct": false,
+        "explain_my": "❌ 「しんや」= 「深夜」(ညဉ့်နက်ပိုင်း)။ 「午前」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 午前 = ごぜん · 正午 = しょうご · 早朝 = そうちょう · 深夜 = しんや"
+  },
+  {
+    "id": 1797044811591,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「午後」の読み方は何ですか？",
+    "question_my": "「午後」(နေ့လည်ပိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆうべ",
+        "romaji": "Yuube",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうべ」= 「夕べ」(ညနေခင်း)။ 「午後」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ひる",
+        "romaji": "Hiru",
+        "is_correct": false,
+        "explain_my": "❌ 「ひる」= 「昼」(နေ့လည်ပိုင်း)။ 「午後」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ごご",
+        "romaji": "Gogo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「午後」= ごご (နေ့လည်ပိုင်း)။ 「午」= ご · 「後」= ご。"
+      },
+      {
+        "id": 4,
+        "text": "たそがれ",
+        "romaji": "Tasogare",
+        "is_correct": false,
+        "explain_my": "❌ 「たそがれ」= 「黄昏」(ဆည်းဆာချိန်)။ 「午後」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 午後 = ごご · 夕べ = ゆうべ · 昼 = ひる · 黄昏 = たそがれ"
+  },
+  {
+    "id": 1797044811592,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「毎日」の読み方は何ですか？",
+    "question_my": "「毎日」(နေ့တိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひび",
+        "romaji": "Hibi",
+        "is_correct": false,
+        "explain_my": "❌ 「ひび」= 「日々」(နေ့စဉ်)။ 「毎日」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "まいあさ",
+        "romaji": "Maiasa",
+        "is_correct": false,
+        "explain_my": "❌ 「まいあさ」= 「毎朝」(မနက်တိုင်း)။ 「毎日」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "まいばん",
+        "romaji": "Maiban",
+        "is_correct": false,
+        "explain_my": "❌ 「まいばん」= 「毎晩」(ညတိုင်း)။ 「毎日」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "まいにち",
+        "romaji": "Mainichi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「毎日」= まいにち (နေ့တိုင်း)။ 「毎」= まい · 「日」= にち。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 毎日 = まいにち · 日々 = ひび · 毎朝 = まいあさ · 毎晩 = まいばん"
+  },
+  {
+    "id": 1797044811593,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「毎週」の読み方は何ですか？",
+    "question_my": "「毎週」(အပတ်တိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "まいしゅう",
+        "romaji": "Maishuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「毎週」= まいしゅう (အပတ်တိုင်း)။ 「毎」= まい · 「週」= しゅう。"
+      },
+      {
+        "id": 2,
+        "text": "まいかい",
+        "romaji": "Maikai",
+        "is_correct": false,
+        "explain_my": "❌ 「まいかい」= 「毎回」(အကြိမ်တိုင်း)။ 「毎週」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "まいど",
+        "romaji": "Maido",
+        "is_correct": false,
+        "explain_my": "❌ 「まいど」= 「毎度」(အကြိမ်တိုင်း)။ 「毎週」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅうまつ",
+        "romaji": "Shuumatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうまつ」= 「週末」(စနေတနင်္ဂနွေ)။ 「毎週」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 毎週 = まいしゅう · 毎回 = まいかい · 毎度 = まいど · 週末 = しゅうまつ"
+  },
+  {
+    "id": 1797044811594,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「毎月」の読み方は何ですか？",
+    "question_my": "「毎月」(လတိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "げつまつ",
+        "romaji": "Getsumatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「げつまつ」= 「月末」(လဆုံး)။ 「毎月」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "まいつき",
+        "romaji": "Maitsuki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「毎月」= まいつき (လတိုင်း)။ 「毎」= まい · 「月」= つき。"
+      },
+      {
+        "id": 3,
+        "text": "げっしょ",
+        "romaji": "Gessho",
+        "is_correct": false,
+        "explain_my": "❌ 「げっしょ」= 「月初」(လဆန်း)။ 「毎月」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "つきづき",
+        "romaji": "Tsukizuki",
+        "is_correct": false,
+        "explain_my": "❌ 「つきづき」= 「月々」(လစဉ်)။ 「毎月」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 毎月 = まいつき · 月末 = げつまつ · 月初 = げっしょ · 月々 = つきづき"
+  },
+  {
+    "id": 1797044811595,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「毎年」の読み方は何ですか？",
+    "question_my": "「毎年」(နှစ်တိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ねんまつ",
+        "romaji": "Nenmatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ねんまつ」= 「年末」(နှစ်ဆုံး)။ 「毎年」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ねんし",
+        "romaji": "Nenshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ねんし」= 「年始」(နှစ်ဆန်း)။ 「毎年」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "まいとし",
+        "romaji": "Maitoshi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「毎年」= まいとし (နှစ်တိုင်း)။ 「毎」= まい · 「年」= とし。"
+      },
+      {
+        "id": 4,
+        "text": "ねんかん",
+        "romaji": "Nenkan",
+        "is_correct": false,
+        "explain_my": "❌ 「ねんかん」= 「年間」(တစ်နှစ်တာ)။ 「毎年」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 毎年 = まいとし · 年末 = ねんまつ · 年始 = ねんし · 年間 = ねんかん"
+  },
+  {
+    "id": 1797044811596,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「昨日」の読み方は何ですか？",
+    "question_my": "「昨日」(မနေ့က) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょう",
+        "romaji": "Kyou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょう」= 「今日」(ဒီနေ့)။ 「昨日」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おととい",
+        "romaji": "Ototoi",
+        "is_correct": false,
+        "explain_my": "❌ 「おととい」= 「一昨日」(တနေ့နေ့က)။ 「昨日」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "あさって",
+        "romaji": "Asatte",
+        "is_correct": false,
+        "explain_my": "❌ 「あさって」= 「明後日」(သဘက်ခါ)။ 「昨日」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きのう",
+        "romaji": "Kinou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「昨日」= きのう (မနေ့က)။ 「昨日」= きのう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 昨日 = きのう · 今日 = きょう · 一昨日 = おととい · 明後日 = あさって"
+  },
+  {
+    "id": 1797044811597,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「明日」の読み方は何ですか？",
+    "question_my": "「明日」(မနက်ဖြန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あした",
+        "romaji": "Ashita",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「明日」= あした (မနက်ဖြန်)။ 「明日」= あした。"
+      },
+      {
+        "id": 2,
+        "text": "しあさって",
+        "romaji": "Shiasatte",
+        "is_correct": false,
+        "explain_my": "❌ 「しあさって」= 「明々後日」(သဘက်ခါနောက် တစ်ရက်)။ 「明日」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "らいしゅう",
+        "romaji": "Raishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいしゅう」= 「来週」(နောက်အပတ်)။ 「明日」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "さくや",
+        "romaji": "Sakuya",
+        "is_correct": false,
+        "explain_my": "❌ 「さくや」= 「昨夜」(မနေ့ည)။ 「明日」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 明日 = あした · 明々後日 = しあさって · 来週 = らいしゅう · 昨夜 = さくや"
+  }
+]
