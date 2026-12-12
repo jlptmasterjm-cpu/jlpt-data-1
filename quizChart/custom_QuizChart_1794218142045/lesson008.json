@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045384008,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「切符」の読み方は何ですか？",
+    "question_my": "「切符」(လက်မှတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きっぷ",
+        "romaji": "Kippu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「切符」= きっぷ (လက်မှတ်)။ 「切」= きっ · 「符」= ぷ。"
+      },
+      {
+        "id": 2,
+        "text": "ていきけん",
+        "romaji": "Teikiken",
+        "is_correct": false,
+        "explain_my": "❌ 「ていきけん」= 「定期券」(လစဉ်လက်မှတ်)။ 「切符」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かいすうけん",
+        "romaji": "Kaisuuken",
+        "is_correct": false,
+        "explain_my": "❌ 「かいすうけん」= 「回数券」(အကြိမ်ရေလက်မှတ်)။ 「切符」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "じょうしゃけん",
+        "romaji": "Joushaken",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうしゃけん」= 「乗車券」(စီးနင်းလက်မှတ်)။ 「切符」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 切符 = きっぷ · 定期券 = ていきけん · 回数券 = かいすうけん · 乗車券 = じょうしゃけん"
+  },
+  {
+    "id": 1797045384009,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「信号」の読み方は何ですか？",
+    "question_my": "「信号」(မီးပွိုင့်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひょうしき",
+        "romaji": "Hyoushiki",
+        "is_correct": false,
+        "explain_my": "❌ 「ひょうしき」= 「標識」(လမ်းညွှန်ဆိုင်းဘုတ်)။ 「信号」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しんごう",
+        "romaji": "Shingou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「信号」= しんごう (မီးပွိုင့်)။ 「信」= しん · 「号」= ごう。"
+      },
+      {
+        "id": 3,
+        "text": "ひょうじ",
+        "romaji": "Hyouji",
+        "is_correct": false,
+        "explain_my": "❌ 「ひょうじ」= 「標示」(အမှတ်အသား)။ 「信号」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おうだんほどう",
+        "romaji": "Oudanhodou",
+        "is_correct": false,
+        "explain_my": "❌ 「おうだんほどう」= 「横断歩道」(လူကူးမျဉ်းကျား)။ 「信号」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 信号 = しんごう · 標識 = ひょうしき · 標示 = ひょうじ · 横断歩道 = おうだんほどう"
+  },
+  {
+    "id": 1797045384010,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「道路」の読み方は何ですか？",
+    "question_my": "「道路」(လမ်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうそくどうろ",
+        "romaji": "Kousokudouro",
+        "is_correct": false,
+        "explain_my": "❌ 「こうそくどうろ」= 「高速道路」(အမြန်လမ်း)။ 「道路」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ほどう",
+        "romaji": "Hodou",
+        "is_correct": false,
+        "explain_my": "❌ 「ほどう」= 「歩道」(လူသွားလမ်း)။ 「道路」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "どうろ",
+        "romaji": "Douro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「道路」= どうろ (လမ်း)။ 「道」= どう · 「路」= ろ。"
+      },
+      {
+        "id": 4,
+        "text": "しゃどう",
+        "romaji": "Shadou",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃどう」= 「車道」(ကားလမ်း)။ 「道路」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 道路 = どうろ · 高速道路 = こうそくどうろ · 歩道 = ほどう · 車道 = しゃどう"
+  },
+  {
+    "id": 1797045384011,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「飛行機」の読み方は何ですか？",
+    "question_my": "「飛行機」(လေယာဉ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りょかくき",
+        "romaji": "Ryokakuki",
+        "is_correct": false,
+        "explain_my": "❌ 「りょかくき」= 「旅客機」(ခရီးသည်တင်လေယာဉ်)။ 「飛行機」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かもつき",
+        "romaji": "Kamotsuki",
+        "is_correct": false,
+        "explain_my": "❌ 「かもつき」= 「貨物機」(ကုန်တင်လေယာဉ်)။ 「飛行機」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ききゅう",
+        "romaji": "Kikyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ききゅう」= 「気球」(လေပူဖောင်း)။ 「飛行機」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ひこうき",
+        "romaji": "Hikouki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「飛行機」= ひこうき (လေယာဉ်)။ 「飛」= ひ · 「行」= こう · 「機」= き。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 飛行機 = ひこうき · 旅客機 = りょかくき · 貨物機 = かもつき · 気球 = ききゅう"
+  },
+  {
+    "id": 1797045384012,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「船」の読み方は何ですか？",
+    "question_my": "「船」(သင်္ဘော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふね",
+        "romaji": "Fune",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「船」= ふね (သင်္ဘော)။ 「船」= ふね。"
+      },
+      {
+        "id": 2,
+        "text": "きせん",
+        "romaji": "Kisen",
+        "is_correct": false,
+        "explain_my": "❌ 「きせん」= 「汽船」(ရေနွေးငွေ့သင်္ဘော)။ 「船」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はんせん",
+        "romaji": "Hansen",
+        "is_correct": false,
+        "explain_my": "❌ 「はんせん」= 「帆船」(ရွက်သင်္ဘော)။ 「船」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かんせん",
+        "romaji": "Kansen",
+        "is_correct": false,
+        "explain_my": "❌ 「かんせん」= 「艦船」(စစ်သင်္ဘော)။ 「船」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 船 = ふね · 汽船 = きせん · 帆船 = はんせん · 艦船 = かんせん"
+  },
+  {
+    "id": 1797045384013,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「新幹線」の読み方は何ですか？",
+    "question_my": "「新幹線」(ရှင်ကန်ဆန်ရထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ざいらいせん",
+        "romaji": "Zairaisen",
+        "is_correct": false,
+        "explain_my": "❌ 「ざいらいせん」= 「在来線」(သာမန်ရထားလိုင်း)။ 「新幹線」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しんかんせん",
+        "romaji": "Shinkansen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「新幹線」= しんかんせん (ရှင်ကန်ဆန်ရထား)။ 「新」= しん · 「幹」= かん · 「線」= せん。"
+      },
+      {
+        "id": 3,
+        "text": "しんだいれっしゃ",
+        "romaji": "Shindairessha",
+        "is_correct": false,
+        "explain_my": "❌ 「しんだいれっしゃ」= 「寝台列車」(အိပ်စင်ရထား)။ 「新幹線」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かもつれっしゃ",
+        "romaji": "Kamotsuressha",
+        "is_correct": false,
+        "explain_my": "❌ 「かもつれっしゃ」= 「貨物列車」(ကုန်တင်ရထား)။ 「新幹線」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 新幹線 = しんかんせん · 在来線 = ざいらいせん · 寝台列車 = しんだいれっしゃ · 貨物列車 = かもつれっしゃ"
+  },
+  {
+    "id": 1797045384014,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「特急」の読み方は何ですか？",
+    "question_my": "「特急」(အမြန်ရထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きゅうこう",
+        "romaji": "Kyuukou",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅうこう」= 「急行」(အမြန်ရထား)။ 「特急」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅんきゅう",
+        "romaji": "Junkyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅんきゅう」= 「準急」(အမြန်ရထားအလယ်အလတ်)။ 「特急」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "とっきゅう",
+        "romaji": "Tokkyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「特急」= とっきゅう (အမြန်ရထား)။ 「特」= とっ · 「急」= きゅう。"
+      },
+      {
+        "id": 4,
+        "text": "ふつうれっしゃ",
+        "romaji": "Futsuuressha",
+        "is_correct": false,
+        "explain_my": "❌ 「ふつうれっしゃ」= 「普通列車」(သာမန်ရထား)။ 「特急」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 特急 = とっきゅう · 急行 = きゅうこう · 準急 = じゅんきゅう · 普通列車 = ふつうれっしゃ"
+  },
+  {
+    "id": 1797045384015,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「各駅」の読み方は何ですか？",
+    "question_my": "「各駅」(ဘူတာတိုင်းရပ်ရထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かくえきていしゃ",
+        "romaji": "Kakuekiteisha",
+        "is_correct": false,
+        "explain_my": "❌ 「かくえきていしゃ」= 「各駅停車」(ဘူတာတိုင်းရပ်ရထား)။ 「各駅」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しはつ",
+        "romaji": "Shihatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しはつ」= 「始発」(ပထမရထား)။ 「各駅」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅうでん",
+        "romaji": "Shuuden",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうでん」= 「終電」(နောက်ဆုံးရထား)။ 「各駅」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かくえき",
+        "romaji": "Kakueki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「各駅」= かくえき (ဘူတာတိုင်းရပ်ရထား)။ 「各」= かく · 「駅」= えき。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 各駅 = かくえき · 各駅停車 = かくえきていしゃ · 始発 = しはつ · 終電 = しゅうでん"
+  },
+  {
+    "id": 1797045384016,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「線路」の読み方は何ですか？",
+    "question_my": "「線路」(ရထားလမ်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せんろ",
+        "romaji": "Senro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「線路」= せんろ (ရထားလမ်း)။ 「線」= せん · 「路」= ろ。"
+      },
+      {
+        "id": 2,
+        "text": "まくらぎ",
+        "romaji": "Makuragi",
+        "is_correct": false,
+        "explain_my": "❌ 「まくらぎ」= 「枕木」(ရထားလမ်းအောက်ခံသစ်သား)။ 「線路」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ふみきり",
+        "romaji": "Fumikiri",
+        "is_correct": false,
+        "explain_my": "❌ 「ふみきり」= 「踏切」(ရထားလမ်းဖြတ်ကူးနေရာ)။ 「線路」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "えきしゃ",
+        "romaji": "Ekisha",
+        "is_correct": false,
+        "explain_my": "❌ 「えきしゃ」= 「駅舎」(ဘူတာရုံ)။ 「線路」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 線路 = せんろ · 枕木 = まくらぎ · 踏切 = ふみきり · 駅舎 = えきしゃ"
+  },
+  {
+    "id": 1797045384017,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「改札」の読み方は何ですか？",
+    "question_my": "「改札」(လက်မှတ်စစ်ဂိတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんさつ",
+        "romaji": "Kensatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「けんさつ」= 「検札」(လက်မှတ်စစ်ဆေးခြင်း)။ 「改札」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かいさつ",
+        "romaji": "Kaisatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「改札」= かいさつ (လက်မှတ်စစ်ဂိတ်)။ 「改」= かい · 「札」= さつ。"
+      },
+      {
+        "id": 3,
+        "text": "じどうかいさつ",
+        "romaji": "Jidoukaisatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「じどうかいさつ」= 「自動改札」(အလိုအလျောက်ဂိတ်)။ 「改札」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "にゅうじょうけん",
+        "romaji": "Nyuujouken",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうじょうけん」= 「入場券」(ဝင်ခွင့်လက်မှတ်)။ 「改札」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 改札 = かいさつ · 検札 = けんさつ · 自動改札 = じどうかいさつ · 入場券 = にゅうじょうけん"
+  },
+  {
+    "id": 1797045384018,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「滑走路」の読み方は何ですか？",
+    "question_my": "「滑走路」(လေယာဉ်ပြေးလမ်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆうどうろ",
+        "romaji": "Yuudouro",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうどうろ」= 「誘導路」(လေယာဉ်မောင်းလမ်း)။ 「滑走路」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちゅうきじょう",
+        "romaji": "Chuukijou",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゅうきじょう」= 「駐機場」(လေယာဉ်ရပ်နားကွင်း)။ 「滑走路」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かっそうろ",
+        "romaji": "Kassouro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「滑走路」= かっそうろ (လေယာဉ်ပြေးလမ်း)။ 「滑」= かっ · 「走」= そう · 「路」= ろ。"
+      },
+      {
+        "id": 4,
+        "text": "かくのうこ",
+        "romaji": "Kakunouko",
+        "is_correct": false,
+        "explain_my": "❌ 「かくのうこ」= 「格納庫」(လေယာဉ်သိုလှောင်ရုံ)။ 「滑走路」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 滑走路 = かっそうろ · 誘導路 = ゆうどうろ · 駐機場 = ちゅうきじょう · 格納庫 = かくのうこ"
+  }
+]
