@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045620672,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「買い物」の読み方は何ですか？",
+    "question_my": "「買い物」(ဈေးဝယ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいだし",
+        "romaji": "Kaidashi",
+        "is_correct": false,
+        "explain_my": "❌ 「かいだし」= 「買い出し」(ဈေးဝယ်ခြင်း)။ 「買い物」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かいもの",
+        "romaji": "Kaimono",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「買い物」= かいもの (ဈေးဝယ်ခြင်း)။ 「買」= かい · 「物」= もの。"
+      },
+      {
+        "id": 3,
+        "text": "おかいどく",
+        "romaji": "Okaidoku",
+        "is_correct": false,
+        "explain_my": "❌ 「おかいどく」= 「お買い得」(တန်သောဈေးဝယ်ခြင်း)။ 「買い物」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しなもの",
+        "romaji": "Shinamono",
+        "is_correct": false,
+        "explain_my": "❌ 「しなもの」= 「品物」(ကုန်ပစ္စည်း)။ 「買い物」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 買い物 = かいもの · 買い出し = かいだし · お買い得 = おかいどく · 品物 = しなもの"
+  },
+  {
+    "id": 1797045620673,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「代金」の読み方は何ですか？",
+    "question_my": "「代金」(ဈေးနှုန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "だいか",
+        "romaji": "Daika",
+        "is_correct": false,
+        "explain_my": "❌ 「だいか」= 「代価」(တန်ဖိုး)။ 「代金」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たいか",
+        "romaji": "Taika",
+        "is_correct": false,
+        "explain_my": "❌ 「たいか」= 「対価」(အစားထိုးတန်ဖိုး)။ 「代金」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "だいきん",
+        "romaji": "Daikin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「代金」= だいきん (ဈေးနှုန်း)။ 「代」= だい · 「金」= きん。"
+      },
+      {
+        "id": 4,
+        "text": "てすうりょう",
+        "romaji": "Tesuuryou",
+        "is_correct": false,
+        "explain_my": "❌ 「てすうりょう」= 「手数料」(ဝန်ဆောင်ခ)။ 「代金」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 代金 = だいきん · 代価 = だいか · 対価 = たいか · 手数料 = てすうりょう"
+  },
+  {
+    "id": 1797045620674,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「料金」の読み方は何ですか？",
+    "question_my": "「料金」(အခကြေးငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しようりょう",
+        "romaji": "Shiyouryou",
+        "is_correct": false,
+        "explain_my": "❌ 「しようりょう」= 「使用料」(အသုံးပြုခ)။ 「料金」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "にゅうじょうりょう",
+        "romaji": "Nyuujouryou",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうじょうりょう」= 「入場料」(ဝင်ကြေး)။ 「料金」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "そうりょう",
+        "romaji": "Souryou",
+        "is_correct": false,
+        "explain_my": "❌ 「そうりょう」= 「送料」(ပို့ဆောင်ခ)။ 「料金」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "りょうきん",
+        "romaji": "Ryoukin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「料金」= りょうきん (အခကြေးငွေ)။ 「料」= りょう · 「金」= きん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 料金 = りょうきん · 使用料 = しようりょう · 入場料 = にゅうじょうりょう · 送料 = そうりょう"
+  },
+  {
+    "id": 1797045620675,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「有料」の読み方は何ですか？",
+    "question_my": "「有料」(အခကြေးငွေပေးရသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆうりょう",
+        "romaji": "Yuuryou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「有料」= ゆうりょう (အခကြေးငွေပေးရသော)။ 「有」= ゆう · 「料」= りょう。"
+      },
+      {
+        "id": 2,
+        "text": "ゆうりょうか",
+        "romaji": "Yuuryouka",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうりょうか」= 「有料化」(အခကြေးငွေကောက်ခံခြင်း)။ 「有料」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ゆうりょうせい",
+        "romaji": "Yuuryousei",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうりょうせい」= 「有料制」(အခကြေးငွေစနစ်)။ 「有料」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かきん",
+        "romaji": "Kakin",
+        "is_correct": false,
+        "explain_my": "❌ 「かきん」= 「課金」(အခကြေးငွေကောက်ခံခြင်း)။ 「有料」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 有料 = ゆうりょう · 有料化 = ゆうりょうか · 有料制 = ゆうりょうせい · 課金 = かきん"
+  },
+  {
+    "id": 1797045620676,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「割引」の読み方は何ですか？",
+    "question_my": "「割引」(လျှော့ဈေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "わりびきりつ",
+        "romaji": "Waribikiritsu",
+        "is_correct": false,
+        "explain_my": "❌ 「わりびきりつ」= 「割引率」(လျှော့ဈေးနှုန်း)။ 「割引」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "わりびき",
+        "romaji": "Waribiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「割引」= わりびき (လျှော့ဈေး)။ 「割」= わり · 「引」= びき。"
+      },
+      {
+        "id": 3,
+        "text": "わりびきけん",
+        "romaji": "Waribikiken",
+        "is_correct": false,
+        "explain_my": "❌ 「わりびきけん」= 「割引券」(လျှော့ဈေးလက်မှတ်)။ 「割引」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ねさげ",
+        "romaji": "Nesage",
+        "is_correct": false,
+        "explain_my": "❌ 「ねさげ」= 「値下げ」(ဈေးလျှော့ခြင်း)။ 「割引」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 割引 = わりびき · 割引率 = わりびきりつ · 割引券 = わりびきけん · 値下げ = ねさげ"
+  },
+  {
+    "id": 1797045620677,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「値引き」の読み方は何ですか？",
+    "question_my": "「値引き」(ဈေးလျှော့ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ねびきりつ",
+        "romaji": "Nebikiritsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ねびきりつ」= 「値引き率」(ဈေးလျှော့နှုန်း)။ 「値引き」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ねびきがく",
+        "romaji": "Nebikigaku",
+        "is_correct": false,
+        "explain_my": "❌ 「ねびきがく」= 「値引き額」(ဈေးလျှော့ပမာဏ)။ 「値引き」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ねびき",
+        "romaji": "Nebiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「値引き」= ねびき (ဈေးလျှော့ခြင်း)။ 「値」= ね · 「引き」= びき。"
+      },
+      {
+        "id": 4,
+        "text": "ねびきこうしょう",
+        "romaji": "Nebikikoushou",
+        "is_correct": false,
+        "explain_my": "❌ 「ねびきこうしょう」= 「値引き交渉」(ဈေးဆစ်ခြင်း)။ 「値引き」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 値引き = ねびき · 値引き率 = ねびきりつ · 値引き額 = ねびきがく · 値引き交渉 = ねびきこうしょう"
+  },
+  {
+    "id": 1797045620678,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「支払い」の読み方は何ですか？",
+    "question_my": "「支払い」(ပေးချေခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しはらいきげん",
+        "romaji": "Shiharakigen",
+        "is_correct": false,
+        "explain_my": "❌ 「しはらいきげん」= 「支払期限」(ပေးချေရမည့်နောက်ဆုံးရက်)။ 「支払い」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しはらいほうほう",
+        "romaji": "Shiharahouhou",
+        "is_correct": false,
+        "explain_my": "❌ 「しはらいほうほう」= 「支払方法」(ပေးချေနည်းလမ်း)။ 「支払い」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しはらいがく",
+        "romaji": "Shiharaigaku",
+        "is_correct": false,
+        "explain_my": "❌ 「しはらいがく」= 「支払額」(ပေးချေရမည့်ပမာဏ)။ 「支払い」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しはらい",
+        "romaji": "Shiharai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「支払い」= しはらい (ပေးချေခြင်း)။ 「支」= し · 「払い」= はらい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 支払い = しはらい · 支払期限 = しはらいきげん · 支払方法 = しはらいほうほう · 支払額 = しはらいがく"
+  },
+  {
+    "id": 1797045620679,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「借金」の読み方は何ですか？",
+    "question_my": "「借金」(ချေးငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゃっきん",
+        "romaji": "Shakkin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「借金」= しゃっきん (ချေးငွေ)။ 「借」= しゃっ · 「金」= きん。"
+      },
+      {
+        "id": 2,
+        "text": "しゃくにゅうきん",
+        "romaji": "Shakunyuukin",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃくにゅうきん」= 「借入金」(ချေးငွေ)။ 「借金」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しゃっきんへんさい",
+        "romaji": "Shakkinhenzai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃっきんへんさい」= 「借金返済」(ချေးငွေပြန်ဆပ်ခြင်း)။ 「借金」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "さいむ",
+        "romaji": "Saimu",
+        "is_correct": false,
+        "explain_my": "❌ 「さいむ」= 「債務」(အကြွေး)။ 「借金」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 借金 = しゃっきん · 借入金 = しゃくにゅうきん · 借金返済 = しゃっきんへんさい · 債務 = さいむ"
+  },
+  {
+    "id": 1797045620680,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「貯金」の読み方は何ですか？",
+    "question_my": "「貯金」(စုငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちょちく",
+        "romaji": "Chochiku",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょちく」= 「貯蓄」(စုဆောင်းငွေ)။ 「貯金」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちょきん",
+        "romaji": "Chokin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「貯金」= ちょきん (စုငွေ)။ 「貯」= ちょ · 「金」= きん。"
+      },
+      {
+        "id": 3,
+        "text": "ちょきんばこ",
+        "romaji": "Chokinbako",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょきんばこ」= 「貯金箱」(စုငွေပုံး)။ 「貯金」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ちょきんつうちょう",
+        "romaji": "Chokintsuuchou",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょきんつうちょう」= 「貯金通帳」(စုငွေစာအုပ်)။ 「貯金」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 貯金 = ちょきん · 貯蓄 = ちょちく · 貯金箱 = ちょきんばこ · 貯金通帳 = ちょきんつうちょう"
+  },
+  {
+    "id": 1797045620681,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「預金」の読み方は何ですか？",
+    "question_my": "「預金」(အပ်ငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "よきんこうざ",
+        "romaji": "Yokinkouza",
+        "is_correct": false,
+        "explain_my": "❌ 「よきんこうざ」= 「預金口座」(အပ်ငွေအကောင့်)။ 「預金」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "よきんがく",
+        "romaji": "Yokingaku",
+        "is_correct": false,
+        "explain_my": "❌ 「よきんがく」= 「預金額」(အပ်ငွေပမာဏ)။ 「預金」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よきん",
+        "romaji": "Yokin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「預金」= よきん (အပ်ငွေ)။ 「預」= よ · 「金」= きん。"
+      },
+      {
+        "id": 4,
+        "text": "よきんしゃ",
+        "romaji": "Yokinsha",
+        "is_correct": false,
+        "explain_my": "❌ 「よきんしゃ」= 「預金者」(အပ်ငွေထည့်သူ)။ 「預金」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 預金 = よきん · 預金口座 = よきんこうざ · 預金額 = よきんがく · 預金者 = よきんしゃ"
+  },
+  {
+    "id": 1797045620682,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「返金」の読み方は何ですか？",
+    "question_my": "「返金」(ပြန်အမ်းငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へんきんほうほう",
+        "romaji": "Henkinhohou",
+        "is_correct": false,
+        "explain_my": "❌ 「へんきんほうほう」= 「返金方法」(ပြန်အမ်းနည်း)။ 「返金」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "へんきんてつづき",
+        "romaji": "Henkintetsuzuki",
+        "is_correct": false,
+        "explain_my": "❌ 「へんきんてつづき」= 「返金手続き」(ပြန်အမ်းလုပ်ငန်းစဉ်)။ 「返金」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "へんきんせいきゅう",
+        "romaji": "Henkinseikyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「へんきんせいきゅう」= 「返金請求」(ပြန်အမ်းတောင်းခံခြင်း)။ 「返金」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "へんきん",
+        "romaji": "Henkin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「返金」= へんきん (ပြန်အမ်းငွေ)။ 「返」= へん · 「金」= きん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 返金 = へんきん · 返金方法 = へんきんほうほう · 返金手続き = へんきんてつづき · 返金請求 = へんきんせいきゅう"
+  }
+]
