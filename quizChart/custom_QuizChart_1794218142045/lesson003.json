@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045211330,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「雷」の読み方は何ですか？",
+    "question_my": "「雷」(မိုးကြိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いなずま",
+        "romaji": "Inazuma",
+        "is_correct": false,
+        "explain_my": "❌ 「いなずま」= 「稲妻」(လျှပ်စီး)။ 「雷」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "らいう",
+        "romaji": "Raiu",
+        "is_correct": false,
+        "explain_my": "❌ 「らいう」= 「雷雨」(မိုးကြိုးမုန်တိုင်း)။ 「雷」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "らいめい",
+        "romaji": "Raimei",
+        "is_correct": false,
+        "explain_my": "❌ 「らいめい」= 「雷鳴」(မိုးကြိုးသံ)။ 「雷」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かみなり",
+        "romaji": "Kaminari",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「雷」= かみなり (မိုးကြိုး)။ 「雷」= かみなり。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 雷 = かみなり · 稲妻 = いなずま · 雷雨 = らいう · 雷鳴 = らいめい"
+  },
+  {
+    "id": 1797045211331,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「嵐」の読み方は何ですか？",
+    "question_my": "「嵐」(မုန်တိုင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あらし",
+        "romaji": "Arashi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「嵐」= あらし (မုန်တိုင်း)။ 「嵐」= あらし。"
+      },
+      {
+        "id": 2,
+        "text": "ぼうふう",
+        "romaji": "Boufuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうふう」= 「暴風」(မုန်တိုင်းလေ)။ 「嵐」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ぼうふうう",
+        "romaji": "Boufuuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうふうう」= 「暴風雨」(မုန်တိုင်းမိုး)။ 「嵐」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おおあめ",
+        "romaji": "Ooame",
+        "is_correct": false,
+        "explain_my": "❌ 「おおあめ」= 「大雨」(မိုးသည်းထန်စွာရွာခြင်း)။ 「嵐」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 嵐 = あらし · 暴風 = ぼうふう · 暴風雨 = ぼうふうう · 大雨 = おおあめ"
+  },
+  {
+    "id": 1797045211332,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「洪水」の読み方は何ですか？",
+    "question_my": "「洪水」(ရေကြီးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つなみ",
+        "romaji": "Tsunami",
+        "is_correct": false,
+        "explain_my": "❌ 「つなみ」= 「津波」(ဆူနာမီ)။ 「洪水」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こうずい",
+        "romaji": "Kouzui",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「洪水」= こうずい (ရေကြီးခြင်း)။ 「洪」= こう · 「水」= ずい。"
+      },
+      {
+        "id": 3,
+        "text": "はんらん",
+        "romaji": "Hanran",
+        "is_correct": false,
+        "explain_my": "❌ 「はんらん」= 「氾濫」(ရေလျှံခြင်း)။ 「洪水」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しんすい",
+        "romaji": "Shinsui",
+        "is_correct": false,
+        "explain_my": "❌ 「しんすい」= 「浸水」(ရေဝင်ခြင်း)။ 「洪水」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 洪水 = こうずい · 津波 = つなみ · 氾濫 = はんらん · 浸水 = しんすい"
+  },
+  {
+    "id": 1797045211333,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「台風」の読み方は何ですか？",
+    "question_my": "「台風」(တိုင်ဖွန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ねったい",
+        "romaji": "Nettai",
+        "is_correct": false,
+        "explain_my": "❌ 「ねったい」= 「熱帯」(အပူပိုင်းဒေသ)။ 「台風」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ていきあつ",
+        "romaji": "Teikiatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ていきあつ」= 「低気圧」(လေဖိအားနည်းရပ်ဝန်း)။ 「台風」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "たいふう",
+        "romaji": "Taifuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「台風」= たいふう (တိုင်ဖွန်း)။ 「台」= たい · 「風」= ふう。"
+      },
+      {
+        "id": 4,
+        "text": "こうきあつ",
+        "romaji": "Koukiatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「こうきあつ」= 「高気圧」(လေဖိအားများရပ်ဝန်း)။ 「台風」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 台風 = たいふう · 熱帯 = ねったい · 低気圧 = ていきあつ · 高気圧 = こうきあつ"
+  },
+  {
+    "id": 1797045211334,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「霧」の読み方は何ですか？",
+    "question_my": "「霧」(မြူ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "もや",
+        "romaji": "Moya",
+        "is_correct": false,
+        "explain_my": "❌ 「もや」= 「もや」(မြူမှုံး)။ 「霧」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かすみ",
+        "romaji": "Kasumi",
+        "is_correct": false,
+        "explain_my": "❌ 「かすみ」= 「霞」(ပါးပါးမြူ)။ 「霧」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "けむり",
+        "romaji": "Kemuri",
+        "is_correct": false,
+        "explain_my": "❌ 「けむり」= 「煙」(မီးခိုး)။ 「霧」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きり",
+        "romaji": "Kiri",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「霧」= きり (မြူ)။ 「霧」= きり。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 霧 = きり · もや = もや · 霞 = かすみ · 煙 = けむり"
+  },
+  {
+    "id": 1797045211335,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「氷」の読み方は何ですか？",
+    "question_my": "「氷」(ရေခဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こおり",
+        "romaji": "Koori",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「氷」= こおり (ရေခဲ)။ 「氷」= こおり。"
+      },
+      {
+        "id": 2,
+        "text": "とうけつ",
+        "romaji": "Touketsu",
+        "is_correct": false,
+        "explain_my": "❌ 「とうけつ」= 「凍結」(ရေခဲခြင်း)။ 「氷」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "れいとう",
+        "romaji": "Reitou",
+        "is_correct": false,
+        "explain_my": "❌ 「れいとう」= 「冷凍」(ရေခဲသေတ္တာထဲထည့်ခြင်း)။ 「氷」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ひょうてん",
+        "romaji": "Hyouten",
+        "is_correct": false,
+        "explain_my": "❌ 「ひょうてん」= 「氷点」(ရေခဲမှတ်)။ 「氷」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 氷 = こおり · 凍結 = とうけつ · 冷凍 = れいとう · 氷点 = ひょうてん"
+  },
+  {
+    "id": 1797045211336,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「霜」の読み方は何ですか？",
+    "question_my": "「霜」(နှင်းခဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しもばしら",
+        "romaji": "Shimobashira",
+        "is_correct": false,
+        "explain_my": "❌ 「しもばしら」= 「霜柱」(နှင်းခဲတိုင်)။ 「霜」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しも",
+        "romaji": "Shimo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「霜」= しも (နှင်းခဲ)။ 「霜」= しも。"
+      },
+      {
+        "id": 3,
+        "text": "しもふり",
+        "romaji": "Shimofuri",
+        "is_correct": false,
+        "explain_my": "❌ 「しもふり」= 「霜降り」(နှင်းခဲကျခြင်း)။ 「霜」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はつしも",
+        "romaji": "Hatsushimo",
+        "is_correct": false,
+        "explain_my": "❌ 「はつしも」= 「初霜」(ပထမနှင်းခဲ)။ 「霜」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 霜 = しも · 霜柱 = しもばしら · 霜降り = しもふり · 初霜 = はつしも"
+  },
+  {
+    "id": 1797045211337,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「強風」の読み方は何ですか？",
+    "question_my": "「強風」(လေပြင်းတိုက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とっぷう",
+        "romaji": "Toppou",
+        "is_correct": false,
+        "explain_my": "❌ 「とっぷう」= 「突風」(လေရုတ်တရက်တိုက်ခြင်း)။ 「強風」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "びふう",
+        "romaji": "Bifuu",
+        "is_correct": false,
+        "explain_my": "❌ 「びふう」= 「微風」(လေညင်းတိုက်ခြင်း)။ 「強風」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きょうふう",
+        "romaji": "Kyoufuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「強風」= きょうふう (လေပြင်းတိုက်ခြင်း)။ 「強」= きょう · 「風」= ふう。"
+      },
+      {
+        "id": 4,
+        "text": "そよかぜ",
+        "romaji": "Soyokaze",
+        "is_correct": false,
+        "explain_my": "❌ 「そよかぜ」= 「そよ風」(လေညင်းလေး)။ 「強風」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 強風 = きょうふう · 突風 = とっぷう · 微風 = びふう · そよ風 = そよかぜ"
+  },
+  {
+    "id": 1797045211338,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「湿度」の読み方は何ですか？",
+    "question_my": "「湿度」(စိုထိုင်းဆ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんそう",
+        "romaji": "Kansou",
+        "is_correct": false,
+        "explain_my": "❌ 「かんそう」= 「乾燥」(ခြောက်သွေ့ခြင်း)။ 「湿度」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "むしあつさ",
+        "romaji": "Mushiatsusa",
+        "is_correct": false,
+        "explain_my": "❌ 「むしあつさ」= 「蒸し暑さ」(ပူအိုက်ခြင်း)။ 「湿度」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しっけ",
+        "romaji": "Shikke",
+        "is_correct": false,
+        "explain_my": "❌ 「しっけ」= 「湿気」(စိုထိုင်းမှု)။ 「湿度」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しつど",
+        "romaji": "Shitsudo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「湿度」= しつど (စိုထိုင်းဆ)။ 「湿」= しつ · 「度」= ど。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 湿度 = しつど · 乾燥 = かんそう · 蒸し暑さ = むしあつさ · 湿気 = しっけ"
+  },
+  {
+    "id": 1797045211339,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「気温」の読み方は何ですか？",
+    "question_my": "「気温」(အပူချိန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きおん",
+        "romaji": "Kion",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「気温」= きおん (အပူချိန်)။ 「気」= き · 「温」= おん。"
+      },
+      {
+        "id": 2,
+        "text": "さいこうきおん",
+        "romaji": "Saikoukion",
+        "is_correct": false,
+        "explain_my": "❌ 「さいこうきおん」= 「最高気温」(အမြင့်ဆုံးအပူချိန်)။ 「気温」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "さいていきおん",
+        "romaji": "Saiteikion",
+        "is_correct": false,
+        "explain_my": "❌ 「さいていきおん」= 「最低気温」(အနိမ့်ဆုံးအပူချိန်)။ 「気温」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "へいきんきおん",
+        "romaji": "Heikinkion",
+        "is_correct": false,
+        "explain_my": "❌ 「へいきんきおん」= 「平均気温」(ပျမ်းမျှအပူချိန်)။ 「気温」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 気温 = きおん · 最高気温 = さいこうきおん · 最低気温 = さいていきおん · 平均気温 = へいきんきおん"
+  },
+  {
+    "id": 1797045211340,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「予報」の読み方は何ですか？",
+    "question_my": "「予報」(ခန့်မှန်းချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "よそく",
+        "romaji": "Yosoku",
+        "is_correct": false,
+        "explain_my": "❌ 「よそく」= 「予測」(ခန့်မှန်းချက်)။ 「予報」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "よほう",
+        "romaji": "Yohou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「予報」= よほう (ခန့်မှန်းချက်)။ 「予」= よ · 「報」= ほう。"
+      },
+      {
+        "id": 3,
+        "text": "よげん",
+        "romaji": "Yogen",
+        "is_correct": false,
+        "explain_my": "❌ 「よげん」= 「予言」(ကြိုတင်ဟောပြောချက်)။ 「予報」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "よこく",
+        "romaji": "Yokoku",
+        "is_correct": false,
+        "explain_my": "❌ 「よこく」= 「予告」(ကြိုတင်အသိပေးချက်)။ 「予報」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 予報 = よほう · 予測 = よそく · 予言 = よげん · 予告 = よこく"
+  }
+]
