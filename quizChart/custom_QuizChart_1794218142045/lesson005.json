@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045303926,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「成績」の読み方は何ですか？",
+    "question_my": "「成績」(အမှတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てんすう",
+        "romaji": "Tensuu",
+        "is_correct": false,
+        "explain_my": "❌ 「てんすう」= 「点数」(အမှတ်)။ 「成績」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せいせき",
+        "romaji": "Seiseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「成績」= せいせき (အမှတ်)။ 「成」= せい · 「績」= せき。"
+      },
+      {
+        "id": 3,
+        "text": "じゅんい",
+        "romaji": "Juni",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅんい」= 「順位」(အဆင့်)။ 「成績」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "とくてん",
+        "romaji": "Tokuten",
+        "is_correct": false,
+        "explain_my": "❌ 「とくてん」= 「得点」(ရမှတ်)။ 「成績」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 成績 = せいせき · 点数 = てんすう · 順位 = じゅんい · 得点 = とくてん"
+  },
+  {
+    "id": 1797045303927,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「評価」の読み方は何ですか？",
+    "question_my": "「評価」(အကဲဖြတ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さてい",
+        "romaji": "Satei",
+        "is_correct": false,
+        "explain_my": "❌ 「さてい」= 「査定」(အကဲဖြတ်ခြင်း)။ 「評価」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "さいてん",
+        "romaji": "Saiten",
+        "is_correct": false,
+        "explain_my": "❌ 「さいてん」= 「採点」(အမှတ်ပေးခြင်း)။ 「評価」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ひょうか",
+        "romaji": "Hyouka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「評価」= ひょうか (အကဲဖြတ်ခြင်း)။ 「評」= ひょう · 「価」= か。"
+      },
+      {
+        "id": 4,
+        "text": "ひひょう",
+        "romaji": "Hihyou",
+        "is_correct": false,
+        "explain_my": "❌ 「ひひょう」= 「批評」(ဝေဖန်ခြင်း)။ 「評価」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 評価 = ひょうか · 査定 = さてい · 採点 = さいてん · 批評 = ひひょう"
+  },
+  {
+    "id": 1797045303928,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「講義」の読み方は何ですか？",
+    "question_my": "「講義」(ပို့ချချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうえん",
+        "romaji": "Kouen",
+        "is_correct": false,
+        "explain_my": "❌ 「こうえん」= 「講演」(ဟောပြောပွဲ)။ 「講義」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "えんしゅう",
+        "romaji": "Enshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「えんしゅう」= 「演習」(လေ့ကျင့်ခန်း)။ 「講義」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "とうろん",
+        "romaji": "Touron",
+        "is_correct": false,
+        "explain_my": "❌ 「とうろん」= 「討論」(ဆွေးနွေးခြင်း)။ 「講義」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "こうぎ",
+        "romaji": "Kougi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「講義」= こうぎ (ပို့ချချက်)။ 「講」= こう · 「義」= ぎ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 講義 = こうぎ · 講演 = こうえん · 演習 = えんしゅう · 討論 = とうろん"
+  },
+  {
+    "id": 1797045303929,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「講座」の読み方は何ですか？",
+    "question_my": "「講座」(သင်တန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうざ",
+        "romaji": "Kouza",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「講座」= こうざ (သင်တန်း)။ 「講」= こう · 「座」= ざ。"
+      },
+      {
+        "id": 2,
+        "text": "かもく",
+        "romaji": "Kamoku",
+        "is_correct": false,
+        "explain_my": "❌ 「かもく」= 「科目」(ဘာသာရပ်)။ 「講座」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "たんい",
+        "romaji": "Tani",
+        "is_correct": false,
+        "explain_my": "❌ 「たんい」= 「単位」(သင်ခန်းစာယူနစ်)။ 「講座」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "りしゅう",
+        "romaji": "Rishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「りしゅう」= 「履修」(သင်ယူခြင်း)။ 「講座」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 講座 = こうざ · 科目 = かもく · 単位 = たんい · 履修 = りしゅう"
+  },
+  {
+    "id": 1797045303930,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「実習」の読み方は何ですか？",
+    "question_my": "「実習」(လက်တွေ့သင်တန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんしゅう",
+        "romaji": "Kenshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「けんしゅう」= 「研修」(လေ့ကျင့်သင်တန်း)။ 「実習」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じっしゅう",
+        "romaji": "Jisshuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「実習」= じっしゅう (လက်တွေ့သင်တန်း)။ 「実」= じつ · 「習」= しゅう。"
+      },
+      {
+        "id": 3,
+        "text": "けんがく",
+        "romaji": "Kengaku",
+        "is_correct": false,
+        "explain_my": "❌ 「けんがく」= 「見学」(လေ့လာကြည့်ရှုခြင်း)။ 「実習」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たいけん",
+        "romaji": "Taiken",
+        "is_correct": false,
+        "explain_my": "❌ 「たいけん」= 「体験」(အတွေ့အကြုံ)။ 「実習」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 実習 = じっしゅう · 研修 = けんしゅう · 見学 = けんがく · 体験 = たいけん"
+  },
+  {
+    "id": 1797045303931,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「課題」の読み方は何ですか？",
+    "question_my": "「課題」(တာဝန်ပေးချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ていしゅつ",
+        "romaji": "Teishutsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ていしゅつ」= 「提出」(တင်ပြခြင်း)။ 「課題」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しめきり",
+        "romaji": "Shimekiri",
+        "is_correct": false,
+        "explain_my": "❌ 「しめきり」= 「締切」(နောက်ဆုံးရက်)။ 「課題」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かだい",
+        "romaji": "Kadai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「課題」= かだい (တာဝန်ပေးချက်)။ 「課」= か · 「題」= だい。"
+      },
+      {
+        "id": 4,
+        "text": "さくせい",
+        "romaji": "Sakusei",
+        "is_correct": false,
+        "explain_my": "❌ 「さくせい」= 「作成」(ပြုလုပ်ခြင်း)။ 「課題」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 課題 = かだい · 提出 = ていしゅつ · 締切 = しめきり · 作成 = さくせい"
+  },
+  {
+    "id": 1797045303932,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「予習」の読み方は何ですか？",
+    "question_my": "「予習」(ကြိုတင်လေ့လာခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "したしらべ",
+        "romaji": "Shitashirabe",
+        "is_correct": false,
+        "explain_my": "❌ 「したしらべ」= 「下調べ」(ကြိုတင်စုံစမ်းခြင်း)။ 「予習」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "よびちしき",
+        "romaji": "Yobichishiki",
+        "is_correct": false,
+        "explain_my": "❌ 「よびちしき」= 「予備知識」(ကြိုတင်သိထားမှု)။ 「予習」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よこく",
+        "romaji": "Yokoku",
+        "is_correct": false,
+        "explain_my": "❌ 「よこく」= 「予告」(ကြိုတင်အသိပေးချက်)။ 「予習」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "よしゅう",
+        "romaji": "Yoshuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「予習」= よしゅう (ကြိုတင်လေ့လာခြင်း)။ 「予」= よ · 「習」= しゅう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 予習 = よしゅう · 下調べ = したしらべ · 予備知識 = よびちしき · 予告 = よこく"
+  },
+  {
+    "id": 1797045303933,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「復習」の読み方は何ですか？",
+    "question_my": "「復習」(ပြန်လည်လေ့လာခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふくしゅう",
+        "romaji": "Fukushuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「復習」= ふくしゅう (ပြန်လည်လေ့လာခြင်း)။ 「復」= ふく · 「習」= しゅう。"
+      },
+      {
+        "id": 2,
+        "text": "そうふくしゅう",
+        "romaji": "Soufukushuu",
+        "is_correct": false,
+        "explain_my": "❌ 「そうふくしゅう」= 「総復習」(အလုံးစုံပြန်လည်လေ့လာခြင်း)။ 「復習」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ふりかえり",
+        "romaji": "Furikaeri",
+        "is_correct": false,
+        "explain_my": "❌ 「ふりかえり」= 「振り返り」(ပြန်လည်သုံးသပ်ခြင်း)။ 「復習」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "れんしゅう",
+        "romaji": "Renshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「れんしゅう」= 「練習」(လေ့ကျင့်မှု)။ 「復習」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 復習 = ふくしゅう · 総復習 = そうふくしゅう · 振り返り = ふりかえり · 練習 = れんしゅう"
+  },
+  {
+    "id": 1797045303934,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「進学」の読み方は何ですか？",
+    "question_my": "「進学」(အထက်ကျောင်းတက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りゅうがく",
+        "romaji": "Ryuugaku",
+        "is_correct": false,
+        "explain_my": "❌ 「りゅうがく」= 「留学」(နိုင်ငံခြားမှာစာသင်ခြင်း)။ 「進学」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しんがく",
+        "romaji": "Shingaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「進学」= しんがく (အထက်ကျောင်းတက်ခြင်း)။ 「進」= しん · 「学」= がく。"
+      },
+      {
+        "id": 3,
+        "text": "しんきゅう",
+        "romaji": "Shinkyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「しんきゅう」= 「進級」(အတန်းတက်ခြင်း)။ 「進学」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "へんにゅう",
+        "romaji": "Hennyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「へんにゅう」= 「編入」(ကျောင်းပြောင်းဝင်ခြင်း)။ 「進学」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 進学 = しんがく · 留学 = りゅうがく · 進級 = しんきゅう · 編入 = へんにゅう"
+  },
+  {
+    "id": 1797045303935,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「受験」の読み方は何ですか？",
+    "question_my": "「受験」(စာမေးပွဲဖြေခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅけんせい",
+        "romaji": "Jukensei",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅけんせい」= 「受験生」(စာမေးပွဲဖြေသူ)။ 「受験」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅけんりょう",
+        "romaji": "Jukenryou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅけんりょう」= 「受験料」(စာမေးပွဲကြေး)။ 「受験」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅけん",
+        "romaji": "Juken",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「受験」= じゅけん (စာမေးပွဲဖြေခြင်း)။ 「受」= じゅ · 「験」= けん。"
+      },
+      {
+        "id": 4,
+        "text": "うけつけ",
+        "romaji": "Uketsuke",
+        "is_correct": false,
+        "explain_my": "❌ 「うけつけ」= 「受付」(လက်ခံဌာန)။ 「受験」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 受験 = じゅけん · 受験生 = じゅけんせい · 受験料 = じゅけんりょう · 受付 = うけつけ"
+  },
+  {
+    "id": 1797045303936,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「合格」の読み方は何ですか？",
+    "question_my": "「合格」(အောင်မြင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふごうかく",
+        "romaji": "Fugoukaku",
+        "is_correct": false,
+        "explain_my": "❌ 「ふごうかく」= 「不合格」(မအောင်မြင်ခြင်း)။ 「合格」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ごうかくしゃ",
+        "romaji": "Goukakusha",
+        "is_correct": false,
+        "explain_my": "❌ 「ごうかくしゃ」= 「合格者」(အောင်မြင်သူ)။ 「合格」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ごうかくりつ",
+        "romaji": "Goukakuritsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ごうかくりつ」= 「合格率」(အောင်ချက်)။ 「合格」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ごうかく",
+        "romaji": "Goukaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「合格」= ごうかく (အောင်မြင်ခြင်း)။ 「合」= ごう · 「格」= かく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 合格 = ごうかく · 不合格 = ふごうかく · 合格者 = ごうかくしゃ · 合格率 = ごうかくりつ"
+  }
+]
