@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045643424,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「運動」の読み方は何ですか？",
+    "question_my": "「運動」(အားကစား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たいそう",
+        "romaji": "Taisou",
+        "is_correct": false,
+        "explain_my": "❌ 「たいそう」= 「体操」(ကိုယ်လက်လှုပ်ရှားမှု)။ 「運動」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たいいく",
+        "romaji": "Taiiku",
+        "is_correct": false,
+        "explain_my": "❌ 「たいいく」= 「体育」(ကာယပညာ)။ 「運動」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "うんどう",
+        "romaji": "Undou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「運動」= うんどう (အားကစား)။ 「運」= うん · 「動」= どう。"
+      },
+      {
+        "id": 4,
+        "text": "うんどうりょう",
+        "romaji": "Undouryou",
+        "is_correct": false,
+        "explain_my": "❌ 「うんどうりょう」= 「運動量」(လေ့ကျင့်မှုပမာဏ)။ 「運動」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 運動 = うんどう · 体操 = たいそう · 体育 = たいいく · 運動量 = うんどうりょう"
+  },
+  {
+    "id": 1797045643425,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「選手」の読み方は何ですか？",
+    "question_my": "「選手」(အားကစားသမား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せんしゅけん",
+        "romaji": "Senshuken",
+        "is_correct": false,
+        "explain_my": "❌ 「せんしゅけん」= 「選手権」(ချန်ပီယံပြိုင်ပွဲ)။ 「選手」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せんしゅだん",
+        "romaji": "Senshudan",
+        "is_correct": false,
+        "explain_my": "❌ 「せんしゅだん」= 「選手団」(အားကစားအဖွဲ့)။ 「選手」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きょうぎしゃ",
+        "romaji": "Kyougisha",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうぎしゃ」= 「競技者」(ပြိုင်ပွဲဝင်သူ)။ 「選手」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "せんしゅ",
+        "romaji": "Senshu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「選手」= せんしゅ (အားကစားသမား)။ 「選」= せん · 「手」= しゅ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 選手 = せんしゅ · 選手権 = せんしゅけん · 選手団 = せんしゅだん · 競技者 = きょうぎしゃ"
+  },
+  {
+    "id": 1797045643426,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「試合」の読み方は何ですか？",
+    "question_my": "「試合」(ပွဲစဉ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しあい",
+        "romaji": "Shiai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「試合」= しあい (ပွဲစဉ်)။ 「試」= し · 「合」= あい。"
+      },
+      {
+        "id": 2,
+        "text": "たいせん",
+        "romaji": "Taisen",
+        "is_correct": false,
+        "explain_my": "❌ 「たいせん」= 「対戦」(ပြိုင်ပွဲ)။ 「試合」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "けっせん",
+        "romaji": "Kessen",
+        "is_correct": false,
+        "explain_my": "❌ 「けっせん」= 「決戦」(အဆုံးအဖြတ်ပွဲ)။ 「試合」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "よせん",
+        "romaji": "Yosen",
+        "is_correct": false,
+        "explain_my": "❌ 「よせん」= 「予選」(ကြိုတင်ပွဲစဉ်)။ 「試合」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 試合 = しあい · 対戦 = たいせん · 決戦 = けっせん · 予選 = よせん"
+  },
+  {
+    "id": 1797045643427,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「勝負」の読み方は何ですか？",
+    "question_my": "「勝負」(အနိုင်အရှုံး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうはい",
+        "romaji": "Shouhai",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうはい」= 「勝敗」(အနိုင်အရှုံး)။ 「勝負」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しょうぶ",
+        "romaji": "Shoubu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「勝負」= しょうぶ (အနိုင်အရှုံး)။ 「勝」= しょう · 「負」= ぶ。"
+      },
+      {
+        "id": 3,
+        "text": "けっちゃく",
+        "romaji": "Ketchaku",
+        "is_correct": false,
+        "explain_my": "❌ 「けっちゃく」= 「決着」(အဆုံးအဖြတ်)။ 「勝負」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たいけつ",
+        "romaji": "Taiketsu",
+        "is_correct": false,
+        "explain_my": "❌ 「たいけつ」= 「対決」(ထိပ်တိုက်တွေ့ဆုံမှု)။ 「勝負」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 勝負 = しょうぶ · 勝敗 = しょうはい · 決着 = けっちゃく · 対決 = たいけつ"
+  },
+  {
+    "id": 1797045643428,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「勝利」の読み方は何ですか？",
+    "question_my": "「勝利」(အောင်ပွဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆうしょう",
+        "romaji": "Yuushou",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうしょう」= 「優勝」(ချန်ပီယံဖြစ်ခြင်း)။ 「勝利」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ゆうしょうしゃ",
+        "romaji": "Yuushousha",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうしょうしゃ」= 「優勝者」(ချန်ပီယံ)။ 「勝利」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しょうり",
+        "romaji": "Shouri",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「勝利」= しょうり (အောင်ပွဲ)။ 「勝」= しょう · 「利」= り。"
+      },
+      {
+        "id": 4,
+        "text": "しょうしゃ",
+        "romaji": "Shousha",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうしゃ」= 「勝者」(အနိုင်ရသူ)။ 「勝利」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 勝利 = しょうり · 優勝 = ゆうしょう · 優勝者 = ゆうしょうしゃ · 勝者 = しょうしゃ"
+  },
+  {
+    "id": 1797045643429,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「敗北」の読み方は何ですか？",
+    "question_my": "「敗北」(ရှုံးနိမ့်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はいせん",
+        "romaji": "Haisen",
+        "is_correct": false,
+        "explain_my": "❌ 「はいせん」= 「敗戦」(ရှုံးနိမ့်မှု)။ 「敗北」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "はいしゃ",
+        "romaji": "Haisha",
+        "is_correct": false,
+        "explain_my": "❌ 「はいしゃ」= 「敗者」(ရှုံးနိမ့်သူ)။ 「敗北」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はいたい",
+        "romaji": "Haitai",
+        "is_correct": false,
+        "explain_my": "❌ 「はいたい」= 「敗退」(ပြိုင်ပွဲမှထွက်ခွာရခြင်း)။ 「敗北」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はいぼく",
+        "romaji": "Haiboku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「敗北」= はいぼく (ရှုံးနိမ့်မှု)။ 「敗」= はい · 「北」= ぼく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 敗北 = はいぼく · 敗戦 = はいせん · 敗者 = はいしゃ · 敗退 = はいたい"
+  },
+  {
+    "id": 1797045643430,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「記録」の読み方は何ですか？",
+    "question_my": "「記録」(စံချိန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きろく",
+        "romaji": "Kiroku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「記録」= きろく (စံချိန်)။ 「記」= き · 「録」= ろく。"
+      },
+      {
+        "id": 2,
+        "text": "きろくてき",
+        "romaji": "Kirokuteki",
+        "is_correct": false,
+        "explain_my": "❌ 「きろくてき」= 「記録的」(စံချိန်တင်သော)။ 「記録」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しんきろく",
+        "romaji": "Shinkiroku",
+        "is_correct": false,
+        "explain_my": "❌ 「しんきろく」= 「新記録」(စံချိန်သစ်)။ 「記録」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きろくほじしゃ",
+        "romaji": "Kirokuhojisha",
+        "is_correct": false,
+        "explain_my": "❌ 「きろくほじしゃ」= 「記録保持者」(စံချိန်ပိုင်ရှင်)။ 「記録」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 記録 = きろく · 記録的 = きろくてき · 新記録 = しんきろく · 記録保持者 = きろくほじしゃ"
+  },
+  {
+    "id": 1797045643431,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「体力」の読み方は何ですか？",
+    "question_my": "「体力」(ကိုယ်ခံအား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たいりょくそくてい",
+        "romaji": "Tairyokusokutei",
+        "is_correct": false,
+        "explain_my": "❌ 「たいりょくそくてい」= 「体力測定」(ကိုယ်ခံအားစစ်ဆေးခြင်း)။ 「体力」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たいりょく",
+        "romaji": "Tairyoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「体力」= たいりょく (ကိုယ်ခံအား)။ 「体」= たい · 「力」= りょく。"
+      },
+      {
+        "id": 3,
+        "text": "たいりょくづくり",
+        "romaji": "Tairyokuzukuri",
+        "is_correct": false,
+        "explain_my": "❌ 「たいりょくづくり」= 「体力作り」(ကိုယ်ခံအားတည်ဆောက်ခြင်း)။ 「体力」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たいりょくていか",
+        "romaji": "Tairyokuteika",
+        "is_correct": false,
+        "explain_my": "❌ 「たいりょくていか」= 「体力低下」(ကိုယ်ခံအားကျဆင်းခြင်း)။ 「体力」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 体力 = たいりょく · 体力測定 = たいりょくそくてい · 体力作り = たいりょくづくり · 体力低下 = たいりょくていか"
+  },
+  {
+    "id": 1797045643432,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「筋肉」の読み方は何ですか？",
+    "question_my": "「筋肉」(ကြွက်သား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きんりょく",
+        "romaji": "Kinryoku",
+        "is_correct": false,
+        "explain_my": "❌ 「きんりょく」= 「筋力」(ကြွက်သားအား)။ 「筋肉」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "きんにくつう",
+        "romaji": "Kinnikutsuu",
+        "is_correct": false,
+        "explain_my": "❌ 「きんにくつう」= 「筋肉痛」(ကြွက်သားနာကျင်မှု)။ 「筋肉」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きんにく",
+        "romaji": "Kinniku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「筋肉」= きんにく (ကြွက်သား)။ 「筋」= きん · 「肉」= にく。"
+      },
+      {
+        "id": 4,
+        "text": "きんにくりょう",
+        "romaji": "Kinnikuryou",
+        "is_correct": false,
+        "explain_my": "❌ 「きんにくりょう」= 「筋肉量」(ကြွက်သားပမာဏ)။ 「筋肉」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 筋肉 = きんにく · 筋力 = きんりょく · 筋肉痛 = きんにくつう · 筋肉量 = きんにくりょう"
+  },
+  {
+    "id": 1797045643433,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「持久力」の読み方は何ですか？",
+    "question_my": "「持久力」(ခံနိုင်ရည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じきゅうそう",
+        "romaji": "Jikyuusou",
+        "is_correct": false,
+        "explain_my": "❌ 「じきゅうそう」= 「持久走」(ခံနိုင်ရည်ပြေးခြင်း)။ 「持久力」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じきゅうせん",
+        "romaji": "Jikyuusen",
+        "is_correct": false,
+        "explain_my": "❌ 「じきゅうせん」= 「持久戦」(ခံနိုင်ရည်တိုက်ပွဲ)။ 「持久力」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じきゅうせい",
+        "romaji": "Jikyuusei",
+        "is_correct": false,
+        "explain_my": "❌ 「じきゅうせい」= 「持久性」(ခံနိုင်ရည်ရှိမှု)။ 「持久力」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "じきゅうりょく",
+        "romaji": "Jikyuuryoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「持久力」= じきゅうりょく (ခံနိုင်ရည်)။ 「持」= じ · 「久」= きゅう · 「力」= りょく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 持久力 = じきゅうりょく · 持久走 = じきゅうそう · 持久戦 = じきゅうせん · 持久性 = じきゅうせい"
+  },
+  {
+    "id": 1797045643434,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「柔軟性」の読み方は何ですか？",
+    "question_my": "「柔軟性」(ပျော့ပျောင်းမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅうなんせい",
+        "romaji": "Juunansei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「柔軟性」= じゅうなんせい (ပျော့ပျောင်းမှု)။ 「柔」= じゅう · 「軟」= なん · 「性」= せい。"
+      },
+      {
+        "id": 2,
+        "text": "じゅうなん",
+        "romaji": "Juunan",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうなん」= 「柔軟」(ပျော့ပျောင်းမှု)။ 「柔軟性」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅうなんたいそう",
+        "romaji": "Juunantaisou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうなんたいそう」= 「柔軟体操」(ပျော့ပျောင်းလေ့ကျင့်ခန်း)။ 「柔軟性」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "じゅうなんうんどう",
+        "romaji": "Juunanundou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうなんうんどう」= 「柔軟運動」(ပျော့ပျောင်းလေ့ကျင့်မှု)။ 「柔軟性」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 柔軟性 = じゅうなんせい · 柔軟 = じゅうなん · 柔軟体操 = じゅうなんたいそう · 柔軟運動 = じゅうなんうんどう"
+  }
+]
