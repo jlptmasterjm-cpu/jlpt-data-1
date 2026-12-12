@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797044460863,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「社会」の読み方は何ですか？",
+    "question_my": "「社会」(လူ့အဖွဲ့အစည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せいふ",
+        "romaji": "Seifu",
+        "is_correct": false,
+        "explain_my": "❌ 「せいふ」= 「政府」(အစိုးရ)။ 「社会」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こくみん",
+        "romaji": "Kokumin",
+        "is_correct": false,
+        "explain_my": "❌ 「こくみん」= 「国民」(ပြည်သူ)။ 「社会」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しゃかい",
+        "romaji": "Shakai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「社会」= しゃかい (လူ့အဖွဲ့အစည်း)။ 「社」= しゃ · 「会」= かい。"
+      },
+      {
+        "id": 4,
+        "text": "ぶんか",
+        "romaji": "Bunka",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶんか」= 「文化」(ယဉ်ကျေးမှု)။ 「社会」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 社会 = しゃかい · 政府 = せいふ · 国民 = こくみん · 文化 = ぶんか"
+  },
+  {
+    "id": 1797044460864,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「経済」の読み方は何ですか？",
+    "question_my": "「経済」(စီးပွားရေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きんゆう",
+        "romaji": "Kinyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「きんゆう」= 「金融」(ငွေကြေးလုပ်ငန်း)။ 「経済」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ぼうえき",
+        "romaji": "Boueki",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうえき」= 「貿易」(ကုန်သွယ်ရေး)။ 「経済」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いちば",
+        "romaji": "Ichiba",
+        "is_correct": false,
+        "explain_my": "❌ 「いちば」= 「市場」(ဈေးကွက်)။ 「経済」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "けいざい",
+        "romaji": "Keizai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「経済」= けいざい (စီးပွားရေး)။ 「経」= けい · 「済」= ざい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 経済 = けいざい · 金融 = きんゆう · 貿易 = ぼうえき · 市場 = いちば"
+  },
+  {
+    "id": 1797044460865,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「政治」の読み方は何ですか？",
+    "question_my": "「政治」(နိုင်ငံရေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せいじ",
+        "romaji": "Seiji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「政治」= せいじ (နိုင်ငံရေး)။ 「政」= せい · 「治」= じ。"
+      },
+      {
+        "id": 2,
+        "text": "せんきょ",
+        "romaji": "Senkyo",
+        "is_correct": false,
+        "explain_my": "❌ 「せんきょ」= 「選挙」(ရွေးကောက်ပွဲ)။ 「政治」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "せいとう",
+        "romaji": "Seitou",
+        "is_correct": false,
+        "explain_my": "❌ 「せいとう」= 「政党」(နိုင်ငံရေးပါတီ)။ 「政治」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ぎかい",
+        "romaji": "Gikai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎかい」= 「議会」(ပါလီမန်)။ 「政治」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 政治 = せいじ · 選挙 = せんきょ · 政党 = せいとう · 議会 = ぎかい"
+  },
+  {
+    "id": 1797044460866,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「法律」の読み方は何ですか？",
+    "question_my": "「法律」(ဥပဒေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きそく",
+        "romaji": "Kisoku",
+        "is_correct": false,
+        "explain_my": "❌ 「きそく」= 「規則」(စည်းမျဉ်း)။ 「法律」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ほうりつ",
+        "romaji": "Houritsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「法律」= ほうりつ (ဥပဒေ)။ 「法」= ほう · 「律」= りつ。"
+      },
+      {
+        "id": 3,
+        "text": "じょうれい",
+        "romaji": "Jourei",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうれい」= 「条例」(ပြဋ္ဌာန်းချက်)။ 「法律」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "けんり",
+        "romaji": "Kenri",
+        "is_correct": false,
+        "explain_my": "❌ 「けんり」= 「権利」(အခွင့်အရေး)။ 「法律」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 法律 = ほうりつ · 規則 = きそく · 条例 = じょうれい · 権利 = けんり"
+  },
+  {
+    "id": 1797044460867,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「会社」の読み方は何ですか？",
+    "question_my": "「会社」(ကုမ္ပဏီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きぎょう",
+        "romaji": "Kigyou",
+        "is_correct": false,
+        "explain_my": "❌ 「きぎょう」= 「企業」(လုပ်ငန်း)။ 「会社」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こうじょう",
+        "romaji": "Koujou",
+        "is_correct": false,
+        "explain_my": "❌ 「こうじょう」= 「工場」(စက်ရုံ)။ 「会社」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「会社」= かいしゃ (ကုမ္ပဏီ)။ 「会」= かい · 「社」= しゃ。"
+      },
+      {
+        "id": 4,
+        "text": "てんぽ",
+        "romaji": "Tenpo",
+        "is_correct": false,
+        "explain_my": "❌ 「てんぽ」= 「店舗」(ဆိုင်)။ 「会社」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 会社 = かいしゃ · 企業 = きぎょう · 工場 = こうじょう · 店舗 = てんぽ"
+  },
+  {
+    "id": 1797044460868,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「仕事」の読み方は何ですか？",
+    "question_my": "「仕事」(အလုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さぎょう",
+        "romaji": "Sagyou",
+        "is_correct": false,
+        "explain_my": "❌ 「さぎょう」= 「作業」(လုပ်ငန်း)။ 「仕事」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ぎょうむ",
+        "romaji": "Gyoumu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎょうむ」= 「業務」(လုပ်ငန်းတာဝန်)။ 「仕事」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しょくぎょう",
+        "romaji": "Shokugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「しょくぎょう」= 「職業」(အသက်မွေးဝမ်းကျောင်း)။ 「仕事」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しごと",
+        "romaji": "Shigoto",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「仕事」= しごと (အလုပ်)။ 「仕」= し · 「事」= ごと。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 仕事 = しごと · 作業 = さぎょう · 業務 = ぎょうむ · 職業 = しょくぎょう"
+  },
+  {
+    "id": 1797044460869,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「給料」の読み方は何ですか？",
+    "question_my": "「給料」(လစာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きゅうりょう",
+        "romaji": "Kyuuryou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「給料」= きゅうりょう (လစာ)။ 「給」= きゅう · 「料」= りょう。"
+      },
+      {
+        "id": 2,
+        "text": "ちんぎん",
+        "romaji": "Chingin",
+        "is_correct": false,
+        "explain_my": "❌ 「ちんぎん」= 「賃金」(လုပ်ခလစာ)။ 「給料」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "てあて",
+        "romaji": "Teate",
+        "is_correct": false,
+        "explain_my": "❌ 「てあて」= 「手当」(ထောက်ပံ့ကြေး)။ 「給料」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ねんしゅう",
+        "romaji": "Nenshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ねんしゅう」= 「年収」(နှစ်ဝင်ငွေ)။ 「給料」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 給料 = きゅうりょう · 賃金 = ちんぎん · 手当 = てあて · 年収 = ねんしゅう"
+  },
+  {
+    "id": 1797044460870,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「残業」の読み方は何ですか？",
+    "question_my": "「残業」(အချိန်ပိုအလုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅっきん",
+        "romaji": "Shukkin",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅっきん」= 「出勤」(အလုပ်တက်ခြင်း)။ 「残業」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ざんぎょう",
+        "romaji": "Zangyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「残業」= ざんぎょう (အချိန်ပိုအလုပ်)။ 「残」= ざん · 「業」= ぎょう。"
+      },
+      {
+        "id": 3,
+        "text": "たいきん",
+        "romaji": "Taikin",
+        "is_correct": false,
+        "explain_my": "❌ 「たいきん」= 「退勤」(အလုပ်ဆင်းခြင်း)။ 「残業」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きゅうけい",
+        "romaji": "Kyuukei",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅうけい」= 「休憩」(အနားယူခြင်း)။ 「残業」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 残業 = ざんぎょう · 出勤 = しゅっきん · 退勤 = たいきん · 休憩 = きゅうけい"
+  },
+  {
+    "id": 1797044460871,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「職場」の読み方は何ですか？",
+    "question_my": "「職場」(လုပ်ငန်းခွင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じむしょ",
+        "romaji": "Jimusho",
+        "is_correct": false,
+        "explain_my": "❌ 「じむしょ」= 「事務所」(ရုံးခန်း)။ 「職場」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "げんば",
+        "romaji": "Genba",
+        "is_correct": false,
+        "explain_my": "❌ 「げんば」= 「現場」(လုပ်ငန်းနေရာ)။ 「職場」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しょくば",
+        "romaji": "Shokuba",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「職場」= しょくば (လုပ်ငန်းခွင်)။ 「職」= しょく · 「場」= ば。"
+      },
+      {
+        "id": 4,
+        "text": "かいじょう",
+        "romaji": "Kaijou",
+        "is_correct": false,
+        "explain_my": "❌ 「かいじょう」= 「会場」(ခန်းမ)။ 「職場」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 職場 = しょくば · 事務所 = じむしょ · 現場 = げんば · 会場 = かいじょう"
+  },
+  {
+    "id": 1797044460872,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「労働」の読み方は何ですか？",
+    "question_my": "「労働」(လုပ်အား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こよう",
+        "romaji": "Koyou",
+        "is_correct": false,
+        "explain_my": "❌ 「こよう」= 「雇用」(အလုပ်ခန့်ခြင်း)။ 「労働」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しつぎょう",
+        "romaji": "Shitsugyou",
+        "is_correct": false,
+        "explain_my": "❌ 「しつぎょう」= 「失業」(အလုပ်လက်မဲ့ဖြစ်ခြင်း)။ 「労働」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅうしょく",
+        "romaji": "Shuushoku",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうしょく」= 「就職」(အလုပ်ရခြင်း)။ 「労働」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ろうどう",
+        "romaji": "Roudou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「労働」= ろうどう (လုပ်အား)။ 「労」= ろう · 「働」= どう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 労働 = ろうどう · 雇用 = こよう · 失業 = しつぎょう · 就職 = しゅうしょく"
+  },
+  {
+    "id": 1797044460873,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「退職」の読み方は何ですか？",
+    "question_my": "「退職」(အလုပ်ထွက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たいしょく",
+        "romaji": "Taishoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「退職」= たいしょく (အလုပ်ထွက်ခြင်း)။ 「退」= たい · 「職」= しょく。"
+      },
+      {
+        "id": 2,
+        "text": "てんしょく",
+        "romaji": "Tenshoku",
+        "is_correct": false,
+        "explain_my": "❌ 「てんしょく」= 「転職」(အလုပ်ပြောင်းခြင်း)။ 「退職」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じしょく",
+        "romaji": "Jishoku",
+        "is_correct": false,
+        "explain_my": "❌ 「じしょく」= 「辞職」(နှုတ်ထွက်ခြင်း)။ 「退職」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ていねん",
+        "romaji": "Teinen",
+        "is_correct": false,
+        "explain_my": "❌ 「ていねん」= 「定年」(အငြိမ်းစားယူရမည့်အရွယ်)။ 「退職」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 退職 = たいしょく · 転職 = てんしょく · 辞職 = じしょく · 定年 = ていねん"
+  }
+]
