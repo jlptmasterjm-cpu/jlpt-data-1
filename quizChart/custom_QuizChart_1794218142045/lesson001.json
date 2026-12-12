@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045160030,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「結果」の読み方は何ですか？",
+    "question_my": "「結果」(ရလဒ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せいか",
+        "romaji": "Seika",
+        "is_correct": false,
+        "explain_my": "❌ 「せいか」= 「成果」(အောင်မြင်မှုရလဒ်)။ 「結果」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "けっか",
+        "romaji": "Kekka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「結果」= けっか (ရလဒ်)။ 「結」= けっ · 「果」= か。"
+      },
+      {
+        "id": 3,
+        "text": "けつろん",
+        "romaji": "Ketsuron",
+        "is_correct": false,
+        "explain_my": "❌ 「けつろん」= 「結論」(နိဂုံး)။ 「結果」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きけつ",
+        "romaji": "Kiketsu",
+        "is_correct": false,
+        "explain_my": "❌ 「きけつ」= 「帰結」(အကျိုးဆက်)။ 「結果」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 結果 = けっか · 成果 = せいか · 結論 = けつろん · 帰結 = きけつ"
+  },
+  {
+    "id": 1797045160031,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「理由」の読み方は何ですか？",
+    "question_my": "「理由」(အကြောင်းရင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんきょ",
+        "romaji": "Konkyo",
+        "is_correct": false,
+        "explain_my": "❌ 「こんきょ」= 「根拠」(အခြေခံအကြောင်း)။ 「理由」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "どうき",
+        "romaji": "Douki",
+        "is_correct": false,
+        "explain_my": "❌ 「どうき」= 「動機」(လှုံ့ဆော်မှု)။ 「理由」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "りゆう",
+        "romaji": "Riyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「理由」= りゆう (အကြောင်းရင်း)။ 「理」= り · 「由」= ゆう。"
+      },
+      {
+        "id": 4,
+        "text": "けいい",
+        "romaji": "Keii",
+        "is_correct": false,
+        "explain_my": "❌ 「けいい」= 「経緯」(ဖြစ်စဉ်အခြေအနေ)။ 「理由」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 理由 = りゆう · 根拠 = こんきょ · 動機 = どうき · 経緯 = けいい"
+  },
+  {
+    "id": 1797045160032,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「目的」の読み方は何ですか？",
+    "question_my": "「目的」(ရည်ရွယ်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "もくひょう",
+        "romaji": "Mokuhyou",
+        "is_correct": false,
+        "explain_my": "❌ 「もくひょう」= 「目標」(ရည်မှန်းချက်)။ 「目的」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ねらい",
+        "romaji": "Nerai",
+        "is_correct": false,
+        "explain_my": "❌ 「ねらい」= 「狙い」(ပစ်မှတ်)။ 「目的」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いと",
+        "romaji": "Ito",
+        "is_correct": false,
+        "explain_my": "❌ 「いと」= 「意図」(ရည်ရွယ်ချက်)။ 「目的」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "もくてき",
+        "romaji": "Mokuteki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「目的」= もくてき (ရည်ရွယ်ချက်)။ 「目」= もく · 「的」= てき。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 目的 = もくてき · 目標 = もくひょう · 狙い = ねらい · 意図 = いと"
+  },
+  {
+    "id": 1797045160033,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「価値」の読み方は何ですか？",
+    "question_my": "「価値」(တန်ဖိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かち",
+        "romaji": "Kachi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「価値」= かち (တန်ဖိုး)။ 「価」= か · 「値」= ち。"
+      },
+      {
+        "id": 2,
+        "text": "かかく",
+        "romaji": "Kakaku",
+        "is_correct": false,
+        "explain_my": "❌ 「かかく」= 「価格」(သတ်မှတ်ဈေး)။ 「価値」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ねだん",
+        "romaji": "Nedan",
+        "is_correct": false,
+        "explain_my": "❌ 「ねだん」= 「値段」(ရောင်းဈေး)။ 「価値」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かちかん",
+        "romaji": "Kachikan",
+        "is_correct": false,
+        "explain_my": "❌ 「かちかん」= 「価値観」(တန်ဖိုးထားမှု)။ 「価値」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 価値 = かち · 価格 = かかく · 値段 = ねだん · 価値観 = かちかん"
+  },
+  {
+    "id": 1797045160034,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「効果」の読み方は何ですか？",
+    "question_my": "「効果」(အကျိုးသက်ရောက်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうのう",
+        "romaji": "Kounou",
+        "is_correct": false,
+        "explain_my": "❌ 「こうのう」= 「効能」(အာနိသင်)။ 「効果」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "こうか",
+        "romaji": "Kouka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「効果」= こうか (အကျိုးသက်ရောက်မှု)။ 「効」= こう · 「果」= か。"
+      },
+      {
+        "id": 3,
+        "text": "こうりょく",
+        "romaji": "Kouryoku",
+        "is_correct": false,
+        "explain_my": "❌ 「こうりょく」= 「効力」(အကျိုးသက်ရောက်မှု)။ 「効果」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ふくさよう",
+        "romaji": "Fukusayou",
+        "is_correct": false,
+        "explain_my": "❌ 「ふくさよう」= 「副作用」(ဘေးထွက်ဆိုးကျိုး)။ 「効果」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 効果 = こうか · 効能 = こうのう · 効力 = こうりょく · 副作用 = ふくさよう"
+  },
+  {
+    "id": 1797045160035,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「印象」の読み方は何ですか？",
+    "question_my": "「印象」(ခံစားရသော အထင်အမြင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いんしょうてき",
+        "romaji": "Inshouteki",
+        "is_correct": false,
+        "explain_my": "❌ 「いんしょうてき」= 「印象的」(အထင်ကြီးစရာ)။ 「印象」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かんじ",
+        "romaji": "Kanji",
+        "is_correct": false,
+        "explain_my": "❌ 「かんじ」= 「感じ」(ခံစားမှု)။ 「印象」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いんしょう",
+        "romaji": "Inshou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「印象」= いんしょう (ခံစားရသော အထင်အမြင်)။ 「印」= いん · 「象」= しょう。"
+      },
+      {
+        "id": 4,
+        "text": "かんしょく",
+        "romaji": "Kanshoku",
+        "is_correct": false,
+        "explain_my": "❌ 「かんしょく」= 「感触」(ခံစားရမှု)။ 「印象」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 印象 = いんしょう · 印象的 = いんしょうてき · 感じ = かんじ · 感触 = かんしょく"
+  },
+  {
+    "id": 1797045160036,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「表現」の読み方は何ですか？",
+    "question_my": "「表現」(ဖော်ပြချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あらわしかた",
+        "romaji": "Arawashikata",
+        "is_correct": false,
+        "explain_my": "❌ 「あらわしかた」= 「表し方」(ဖော်ပြပုံ)။ 「表現」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いいまわし",
+        "romaji": "Iimawashi",
+        "is_correct": false,
+        "explain_my": "❌ 「いいまわし」= 「言い回し」(အသုံးအနှုန်း)။ 「表現」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "びょうしゃ",
+        "romaji": "Byousha",
+        "is_correct": false,
+        "explain_my": "❌ 「びょうしゃ」= 「描写」(ဖော်ပြချက်)။ 「表現」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ひょうげん",
+        "romaji": "Hyougen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「表現」= ひょうげん (ဖော်ပြချက်)။ 「表」= ひょう · 「現」= げん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 表現 = ひょうげん · 表し方 = あらわしかた · 言い回し = いいまわし · 描写 = びょうしゃ"
+  },
+  {
+    "id": 1797045160037,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「予想」の読み方は何ですか？",
+    "question_my": "「予想」(ခန့်မှန်းချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "よそう",
+        "romaji": "Yosou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「予想」= よそう (ခန့်မှန်းချက်)။ 「予」= よ · 「想」= そう。"
+      },
+      {
+        "id": 2,
+        "text": "よそく",
+        "romaji": "Yosoku",
+        "is_correct": false,
+        "explain_my": "❌ 「よそく」= 「予測」(ခန့်မှန်းချက်)။ 「予想」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よげん",
+        "romaji": "Yogen",
+        "is_correct": false,
+        "explain_my": "❌ 「よげん」= 「予言」(ကြိုတင်ဟောပြောချက်)။ 「予想」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "よこく",
+        "romaji": "Yokoku",
+        "is_correct": false,
+        "explain_my": "❌ 「よこく」= 「予告」(ကြိုတင်အသိပေးချက်)။ 「予想」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 予想 = よそう · 予測 = よそく · 予言 = よげん · 予告 = よこく"
+  },
+  {
+    "id": 1797045160038,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「要求」の読み方は何ですか？",
+    "question_my": "「要求」(တောင်းဆိုချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ようぼう",
+        "romaji": "Youbou",
+        "is_correct": false,
+        "explain_my": "❌ 「ようぼう」= 「要望」(တောင်းဆိုချက်)။ 「要求」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ようきゅう",
+        "romaji": "Youkyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「要求」= ようきゅう (တောင်းဆိုချက်)။ 「要」= よう · 「求」= きゅう。"
+      },
+      {
+        "id": 3,
+        "text": "せいきゅう",
+        "romaji": "Seikyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「せいきゅう」= 「請求」(တောင်းခံချက်)။ 「要求」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ちゅうもん",
+        "romaji": "Chuumon",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゅうもん」= 「注文」(မှာယူမှု)။ 「要求」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 要求 = ようきゅう · 要望 = ようぼう · 請求 = せいきゅう · 注文 = ちゅうもん"
+  },
+  {
+    "id": 1797045160039,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「提案」の読み方は何ですか？",
+    "question_my": "「提案」(အဆိုပြုချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ていあんしゃ",
+        "romaji": "Teiansha",
+        "is_correct": false,
+        "explain_my": "❌ 「ていあんしゃ」= 「提案者」(အဆိုပြုသူ)။ 「提案」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ていあんしょ",
+        "romaji": "Teiansho",
+        "is_correct": false,
+        "explain_my": "❌ 「ていあんしょ」= 「提案書」(အဆိုပြုလွှာ)။ 「提案」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ていあん",
+        "romaji": "Teian",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「提案」= ていあん (အဆိုပြုချက်)။ 「提」= てい · 「案」= あん。"
+      },
+      {
+        "id": 4,
+        "text": "ていあんないよう",
+        "romaji": "Teiannaiyou",
+        "is_correct": false,
+        "explain_my": "❌ 「ていあんないよう」= 「提案内容」(အဆိုပြုချက်အကြောင်းအရာ)။ 「提案」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 提案 = ていあん · 提案者 = ていあんしゃ · 提案書 = ていあんしょ · 提案内容 = ていあんないよう"
+  },
+  {
+    "id": 1797045160040,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「期待」の読み方は何ですか？",
+    "question_my": "「期待」(မျှော်လင့်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きたいかん",
+        "romaji": "Kitaikan",
+        "is_correct": false,
+        "explain_my": "❌ 「きたいかん」= 「期待感」(မျှော်လင့်စိတ်)။ 「期待」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "きたいち",
+        "romaji": "Kitaichi",
+        "is_correct": false,
+        "explain_my": "❌ 「きたいち」= 「期待値」(မျှော်မှန်းတန်ဖိုး)။ 「期待」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きたいはずれ",
+        "romaji": "Kitaihazure",
+        "is_correct": false,
+        "explain_my": "❌ 「きたいはずれ」= 「期待外れ」(မျှော်လင့်သလို မဖြစ်ခြင်း)။ 「期待」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きたい",
+        "romaji": "Kitai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「期待」= きたい (မျှော်လင့်ချက်)။ 「期」= き · 「待」= たい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 期待 = きたい · 期待感 = きたいかん · 期待値 = きたいち · 期待外れ = きたいはずれ"
+  }
+]
