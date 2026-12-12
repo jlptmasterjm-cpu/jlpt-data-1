@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045582339,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「自然」の読み方は何ですか？",
+    "question_my": "「自然」(သဘာဝ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てんねん",
+        "romaji": "Tennen",
+        "is_correct": false,
+        "explain_my": "❌ 「てんねん」= 「天然」(သဘာဝ)။ 「自然」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しぜんかい",
+        "romaji": "Shizenkai",
+        "is_correct": false,
+        "explain_my": "❌ 「しぜんかい」= 「自然界」(သဘာဝလောက)။ 「自然」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "だいしぜん",
+        "romaji": "Daishizen",
+        "is_correct": false,
+        "explain_my": "❌ 「だいしぜん」= 「大自然」(သဘာဝကြီး)။ 「自然」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しぜん",
+        "romaji": "Shizen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「自然」= しぜん (သဘာဝ)။ 「自」= し · 「然」= ぜん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 自然 = しぜん · 天然 = てんねん · 自然界 = しぜんかい · 大自然 = だいしぜん"
+  },
+  {
+    "id": 1797045582340,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「森林」の読み方は何ですか？",
+    "question_my": "「森林」(သစ်တော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんりん",
+        "romaji": "Shinrin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「森林」= しんりん (သစ်တော)။ 「森」= しん · 「林」= りん。"
+      },
+      {
+        "id": 2,
+        "text": "はやし",
+        "romaji": "Hayashi",
+        "is_correct": false,
+        "explain_my": "❌ 「はやし」= 「林」(သစ်တော)။ 「森林」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅもく",
+        "romaji": "Jumoku",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅもく」= 「樹木」(သစ်ပင်)။ 「森林」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しょくりん",
+        "romaji": "Shokurin",
+        "is_correct": false,
+        "explain_my": "❌ 「しょくりん」= 「植林」(သစ်ပင်စိုက်ခြင်း)။ 「森林」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 森林 = しんりん · 林 = はやし · 樹木 = じゅもく · 植林 = しょくりん"
+  },
+  {
+    "id": 1797045582341,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「草原」の読み方は何ですか？",
+    "question_my": "「草原」(မြက်ခင်းပြင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くさち",
+        "romaji": "Kusachi",
+        "is_correct": false,
+        "explain_my": "❌ 「くさち」= 「草地」(မြက်ခင်း)။ 「草原」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "そうげん",
+        "romaji": "Sougen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「草原」= そうげん (မြက်ခင်းပြင်)။ 「草」= そう · 「原」= げん。"
+      },
+      {
+        "id": 3,
+        "text": "ぼくじょう",
+        "romaji": "Bokujou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼくじょう」= 「牧場」(မွေးမြူရေးခြံ)။ 「草原」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "げんや",
+        "romaji": "Genya",
+        "is_correct": false,
+        "explain_my": "❌ 「げんや」= 「原野」(လွင်ပြင်ရိုင်း)။ 「草原」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 草原 = そうげん · 草地 = くさち · 牧場 = ぼくじょう · 原野 = げんや"
+  },
+  {
+    "id": 1797045582342,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「砂漠」の読み方は何ですか？",
+    "question_my": "「砂漠」(သဲကန္တာရ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さきゅう",
+        "romaji": "Sakyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「さきゅう」= 「砂丘」(သဲခုံ)။ 「砂漠」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "すなち",
+        "romaji": "Sunachi",
+        "is_correct": false,
+        "explain_my": "❌ 「すなち」= 「砂地」(သဲမြေ)။ 「砂漠」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "さばく",
+        "romaji": "Sabaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「砂漠」= さばく (သဲကန္တာရ)။ 「砂」= さ · 「漠」= ばく。"
+      },
+      {
+        "id": 4,
+        "text": "こうや",
+        "romaji": "Kouya",
+        "is_correct": false,
+        "explain_my": "❌ 「こうや」= 「荒野」(လွင်ပြင်ရိုင်း)။ 「砂漠」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 砂漠 = さばく · 砂丘 = さきゅう · 砂地 = すなち · 荒野 = こうや"
+  },
+  {
+    "id": 1797045582343,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「島」の読み方は何ですか？",
+    "question_my": "「島」(ကျွန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しまじま",
+        "romaji": "Shimajima",
+        "is_correct": false,
+        "explain_my": "❌ 「しまじま」= 「島々」(ကျွန်းများ)။ 「島」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "りとう",
+        "romaji": "Ritou",
+        "is_correct": false,
+        "explain_my": "❌ 「りとう」= 「離島」(ဝေးလံကျွန်း)။ 「島」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はんとう",
+        "romaji": "Hantou",
+        "is_correct": false,
+        "explain_my": "❌ 「はんとう」= 「半島」(ကျွန်းဆွယ်)။ 「島」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しま",
+        "romaji": "Shima",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「島」= しま (ကျွန်း)။ 「島」= しま。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 島 = しま · 島々 = しまじま · 離島 = りとう · 半島 = はんとう"
+  },
+  {
+    "id": 1797045582344,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「湖」の読み方は何ですか？",
+    "question_my": "「湖」(အင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みずうみ",
+        "romaji": "Mizuumi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「湖」= みずうみ (အင်း)။ 「湖」= みずうみ。"
+      },
+      {
+        "id": 2,
+        "text": "こはん",
+        "romaji": "Kohan",
+        "is_correct": false,
+        "explain_my": "❌ 「こはん」= 「湖畔」(အင်းကမ်းခြေ)။ 「湖」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "いけ",
+        "romaji": "Ike",
+        "is_correct": false,
+        "explain_my": "❌ 「いけ」= 「池」(ရေကန်)။ 「湖」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ぬま",
+        "romaji": "Numa",
+        "is_correct": false,
+        "explain_my": "❌ 「ぬま」= 「沼」(ရွှံ့နွံကန်)။ 「湖」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 湖 = みずうみ · 湖畔 = こはん · 池 = いけ · 沼 = ぬま"
+  },
+  {
+    "id": 1797045582345,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「滝」の読み方は何ですか？",
+    "question_my": "「滝」(ရေတံခွန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たきつぼ",
+        "romaji": "Takitsubo",
+        "is_correct": false,
+        "explain_my": "❌ 「たきつぼ」= 「滝壺」(ရေတံခွန်အောက်ကန်)။ 「滝」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たき",
+        "romaji": "Taki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「滝」= たき (ရေတံခွန်)။ 「滝」= たき。"
+      },
+      {
+        "id": 3,
+        "text": "ばくふ",
+        "romaji": "Bakufu",
+        "is_correct": false,
+        "explain_my": "❌ 「ばくふ」= 「瀑布」(ရေတံခွန်)။ 「滝」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "けいりゅう",
+        "romaji": "Keiryuu",
+        "is_correct": false,
+        "explain_my": "❌ 「けいりゅう」= 「渓流」(တောင်ချောင်းစီး)။ 「滝」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 滝 = たき · 滝壺 = たきつぼ · 瀑布 = ばくふ · 渓流 = けいりゅう"
+  },
+  {
+    "id": 1797045582346,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「崖」の読み方は何ですか？",
+    "question_my": "「崖」(ချောက်ကမ်းပါး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "だんがい",
+        "romaji": "Dangai",
+        "is_correct": false,
+        "explain_my": "❌ 「だんがい」= 「断崖」(ချောက်ကမ်းပါး)။ 「崖」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ぜっぺき",
+        "romaji": "Zeppeki",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜっぺき」= 「絶壁」(မတ်စောက်သောကမ်းပါး)။ 「崖」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "がけ",
+        "romaji": "Gake",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「崖」= がけ (ချောက်ကမ်းပါး)။ 「崖」= がけ。"
+      },
+      {
+        "id": 4,
+        "text": "いわば",
+        "romaji": "Iwaba",
+        "is_correct": false,
+        "explain_my": "❌ 「いわば」= 「岩場」(ကျောက်ဆောင်နေရာ)။ 「崖」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 崖 = がけ · 断崖 = だんがい · 絶壁 = ぜっぺき · 岩場 = いわば"
+  },
+  {
+    "id": 1797045582347,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「谷」の読み方は何ですか？",
+    "question_my": "「谷」(ချိုင့်ဝှမ်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たにま",
+        "romaji": "Tanima",
+        "is_correct": false,
+        "explain_my": "❌ 「たにま」= 「谷間」(ချိုင့်ဝှမ်း)။ 「谷」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "けいこく",
+        "romaji": "Keikoku",
+        "is_correct": false,
+        "explain_my": "❌ 「けいこく」= 「渓谷」(ချိုင့်ဝှမ်း)။ 「谷」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ぼんち",
+        "romaji": "Bonchi",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼんち」= 「盆地」(ချိုင့်ဝှမ်းလွင်ပြင်)။ 「谷」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たに",
+        "romaji": "Tani",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「谷」= たに (ချိုင့်ဝှမ်း)။ 「谷」= たに。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 谷 = たに · 谷間 = たにま · 渓谷 = けいこく · 盆地 = ぼんち"
+  },
+  {
+    "id": 1797045582348,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「丘」の読み方は何ですか？",
+    "question_my": "「丘」(တောင်ကုန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おか",
+        "romaji": "Oka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「丘」= おか (တောင်ကုန်း)။ 「丘」= おか。"
+      },
+      {
+        "id": 2,
+        "text": "きゅうりょう",
+        "romaji": "Kyuuryou",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅうりょう」= 「丘陵」(တောင်ကုန်းများ)။ 「丘」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "たかだい",
+        "romaji": "Takadai",
+        "is_correct": false,
+        "explain_my": "❌ 「たかだい」= 「高台」(မြင့်သောနေရာ)။ 「丘」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しゃめん",
+        "romaji": "Shamen",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃめん」= 「斜面」(စောင်းသောမျက်နှာပြင်)။ 「丘」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 丘 = おか · 丘陵 = きゅうりょう · 高台 = たかだい · 斜面 = しゃめん"
+  },
+  {
+    "id": 1797045582349,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「平原」の読み方は何ですか？",
+    "question_my": "「平原」(လွင်ပြင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へいや",
+        "romaji": "Heiya",
+        "is_correct": false,
+        "explain_my": "❌ 「へいや」= 「平野」(လွင်ပြင်)။ 「平原」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "へいげん",
+        "romaji": "Heigen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「平原」= へいげん (လွင်ပြင်)။ 「平」= へい · 「原」= げん。"
+      },
+      {
+        "id": 3,
+        "text": "だいち",
+        "romaji": "Daichi",
+        "is_correct": false,
+        "explain_my": "❌ 「だいち」= 「大地」(မြေကြီး)။ 「平原」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はらっぱ",
+        "romaji": "Harappa",
+        "is_correct": false,
+        "explain_my": "❌ 「はらっぱ」= 「原っぱ」(လွင်ပြင်)။ 「平原」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 平原 = へいげん · 平野 = へいや · 大地 = だいち · 原っぱ = はらっぱ"
+  }
+]
