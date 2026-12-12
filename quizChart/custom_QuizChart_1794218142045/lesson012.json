@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045601692,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「感情」の読み方は何ですか？",
+    "question_my": "「感情」(ခံစားမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんじょう",
+        "romaji": "Kanjou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「感情」= かんじょう (ခံစားမှု)။ 「感」= かん · 「情」= じょう。"
+      },
+      {
+        "id": 2,
+        "text": "じょうちょ",
+        "romaji": "Jouchou",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうちょ」= 「情緒」(ခံစားမှု)။ 「感情」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じょうかん",
+        "romaji": "Joukan",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうかん」= 「情感」(ခံစားမှု)။ 「感情」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かんせい",
+        "romaji": "Kansei",
+        "is_correct": false,
+        "explain_my": "❌ 「かんせい」= 「感性」(ခံစားနိုင်စွမ်း)။ 「感情」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 感情 = かんじょう · 情緒 = じょうちょ · 情感 = じょうかん · 感性 = かんせい"
+  },
+  {
+    "id": 1797045601693,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「性格」の読み方は何ですか？",
+    "question_my": "「性格」(စိတ်နေစိတ်ထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひとがら",
+        "romaji": "Hitogara",
+        "is_correct": false,
+        "explain_my": "❌ 「ひとがら」= 「人柄」(လူတစ်ယောက်ရဲ့စိတ်နေသဘောထား)။ 「性格」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "せいかく",
+        "romaji": "Seikaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「性格」= せいかく (စိတ်နေစိတ်ထား)။ 「性」= せい · 「格」= かく。"
+      },
+      {
+        "id": 3,
+        "text": "きしょう",
+        "romaji": "Kishou",
+        "is_correct": false,
+        "explain_my": "❌ 「きしょう」= 「気性」(စိတ်နေသဘောထား)။ 「性格」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "せいしつ",
+        "romaji": "Seishitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「せいしつ」= 「性質」(သဘောသဘာဝ)။ 「性格」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 性格 = せいかく · 人柄 = ひとがら · 気性 = きしょう · 性質 = せいしつ"
+  },
+  {
+    "id": 1797045601694,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「気持ち」の読み方は何ですか？",
+    "question_my": "「気持ち」(ခံစားချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きぶん",
+        "romaji": "Kibun",
+        "is_correct": false,
+        "explain_my": "❌ 「きぶん」= 「気分」(စိတ်အခြေအနေ)။ 「気持ち」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しんきょう",
+        "romaji": "Shinkyou",
+        "is_correct": false,
+        "explain_my": "❌ 「しんきょう」= 「心境」(စိတ်အခြေအနေ)။ 「気持ち」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きもち",
+        "romaji": "Kimochi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「気持ち」= きもち (ခံစားချက်)။ 「気」= き · 「持ち」= もち。"
+      },
+      {
+        "id": 4,
+        "text": "こころもち",
+        "romaji": "Kokoromochi",
+        "is_correct": false,
+        "explain_my": "❌ 「こころもち」= 「心持ち」(ခံစားချက်)။ 「気持ち」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 気持ち = きもち · 気分 = きぶん · 心境 = しんきょう · 心持ち = こころもち"
+  },
+  {
+    "id": 1797045601695,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「喜び」の読み方は何ですか？",
+    "question_my": "「喜び」(ဝမ်းသာမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きえつ",
+        "romaji": "Kietsu",
+        "is_correct": false,
+        "explain_my": "❌ 「きえつ」= 「喜悦」(ဝမ်းသာမှု)။ 「喜び」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "かんき",
+        "romaji": "Kanki",
+        "is_correct": false,
+        "explain_my": "❌ 「かんき」= 「歓喜」(ဝမ်းသာမှု)။ 「喜び」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ゆかい",
+        "romaji": "Yukai",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆかい」= 「愉快」(စိတ်ချမ်းသာမှု)။ 「喜び」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "よろこび",
+        "romaji": "Yorokobi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「喜び」= よろこび (ဝမ်းသာမှု)။ 「喜」= よろこ · 「び」= び。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 喜び = よろこび · 喜悦 = きえつ · 歓喜 = かんき · 愉快 = ゆかい"
+  },
+  {
+    "id": 1797045601696,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「悲しみ」の読み方は何ですか？",
+    "question_my": "「悲しみ」(ဝမ်းနည်းမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かなしみ",
+        "romaji": "Kanashimi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「悲しみ」= かなしみ (ဝမ်းနည်းမှု)။ 「悲」= かな · 「しみ」= しみ。"
+      },
+      {
+        "id": 2,
+        "text": "ひあい",
+        "romaji": "Hiai",
+        "is_correct": false,
+        "explain_my": "❌ 「ひあい」= 「悲哀」(ဝမ်းနည်းမှု)။ 「悲しみ」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ひつう",
+        "romaji": "Hitsuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ひつう」= 「悲痛」(ဝမ်းနည်းကြေကွဲမှု)။ 「悲しみ」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "あいしゅう",
+        "romaji": "Aishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「あいしゅう」= 「哀愁」(ဝမ်းနည်းလွမ်းဆွတ်မှု)။ 「悲しみ」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 悲しみ = かなしみ · 悲哀 = ひあい · 悲痛 = ひつう · 哀愁 = あいしゅう"
+  },
+  {
+    "id": 1797045601697,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「怒り」の読み方は何ですか？",
+    "question_my": "「怒り」(ဒေါသထွက်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "げきど",
+        "romaji": "Gekido",
+        "is_correct": false,
+        "explain_my": "❌ 「げきど」= 「激怒」(ပြင်းထန်သောဒေါသ)။ 「怒り」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いかり",
+        "romaji": "Ikari",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「怒り」= いかり (ဒေါသထွက်မှု)။ 「怒」= いか · 「り」= り。"
+      },
+      {
+        "id": 3,
+        "text": "いきどおり",
+        "romaji": "Ikidoori",
+        "is_correct": false,
+        "explain_my": "❌ 「いきどおり」= 「憤り」(ဒေါသထွက်မှု)။ 「怒り」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はらだち",
+        "romaji": "Haradachi",
+        "is_correct": false,
+        "explain_my": "❌ 「はらだち」= 「腹立ち」(ဒေါသထွက်မှု)။ 「怒り」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 怒り = いかり · 激怒 = げきど · 憤り = いきどおり · 腹立ち = はらだち"
+  },
+  {
+    "id": 1797045601698,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「驚き」の読み方は何ですか？",
+    "question_my": "「驚き」(အံ့အားသင့်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょうがく",
+        "romaji": "Kyougaku",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうがく」= 「驚愕」(အံ့အားသင့်မှု)။ 「驚き」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "きょうたん",
+        "romaji": "Kyoutan",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうたん」= 「驚嘆」(အံ့ဩမှု)။ 「驚き」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "おどろき",
+        "romaji": "Odoroki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「驚き」= おどろき (အံ့အားသင့်မှု)။ 「驚」= おどろ · 「き」= き。"
+      },
+      {
+        "id": 4,
+        "text": "びっくり",
+        "romaji": "Bikkuri",
+        "is_correct": false,
+        "explain_my": "❌ 「びっくり」= 「びっくり」(အံ့အားသင့်မှု)။ 「驚き」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 驚き = おどろき · 驚愕 = きょうがく · 驚嘆 = きょうたん · びっくり = びっくり"
+  },
+  {
+    "id": 1797045601699,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「恥ずかしさ」の読み方は何ですか？",
+    "question_my": "「恥ずかしさ」(ရှက်ရွံ့မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てれ",
+        "romaji": "Tere",
+        "is_correct": false,
+        "explain_my": "❌ 「てれ」= 「照れ」(ရှက်ရွံ့မှု)။ 「恥ずかしさ」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅうち",
+        "romaji": "Shuuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうち」= 「羞恥」(ရှက်ရွံ့မှု)။ 「恥ずかしさ」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "はじ",
+        "romaji": "Haji",
+        "is_correct": false,
+        "explain_my": "❌ 「はじ」= 「恥」(အရှက်)။ 「恥ずかしさ」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はずかしさ",
+        "romaji": "Hazukashisa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「恥ずかしさ」= はずかしさ (ရှက်ရွံ့မှု)။ 「恥」= はずか · 「しさ」= しさ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 恥ずかしさ = はずかしさ · 照れ = てれ · 羞恥 = しゅうち · 恥 = はじ"
+  },
+  {
+    "id": 1797045601700,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「寂しさ」の読み方は何ですか？",
+    "question_my": "「寂しさ」(အထီးကျန်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さびしさ",
+        "romaji": "Sabishisa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「寂しさ」= さびしさ (အထီးကျန်မှု)။ 「寂」= さび · 「しさ」= しさ。"
+      },
+      {
+        "id": 2,
+        "text": "こどく",
+        "romaji": "Kodoku",
+        "is_correct": false,
+        "explain_my": "❌ 「こどく」= 「孤独」(အထီးကျန်မှု)။ 「寂しさ」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "こりつ",
+        "romaji": "Koritsu",
+        "is_correct": false,
+        "explain_my": "❌ 「こりつ」= 「孤立」(အထီးကျန်ခြင်း)။ 「寂しさ」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ひとり",
+        "romaji": "Hitori",
+        "is_correct": false,
+        "explain_my": "❌ 「ひとり」= 「独り」(တစ်ယောက်တည်း)။ 「寂しさ」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 寂しさ = さびしさ · 孤独 = こどく · 孤立 = こりつ · 独り = ひとり"
+  },
+  {
+    "id": 1797045601701,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「不安」の読み方は何ですか？",
+    "question_my": "「不安」(စိုးရိမ်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けねん",
+        "romaji": "Kenen",
+        "is_correct": false,
+        "explain_my": "❌ 「けねん」= 「懸念」(စိုးရိမ်မှု)။ 「不安」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ふあん",
+        "romaji": "Fuan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「不安」= ふあん (စိုးရိမ်မှု)။ 「不」= ふ · 「安」= あん。"
+      },
+      {
+        "id": 3,
+        "text": "ゆうりょ",
+        "romaji": "Yuuryo",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうりょ」= 「憂慮」(စိုးရိမ်မှု)။ 「不安」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "おそれ",
+        "romaji": "Osore",
+        "is_correct": false,
+        "explain_my": "❌ 「おそれ」= 「恐れ」(ကြောက်ရွံ့မှု)။ 「不安」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 不安 = ふあん · 懸念 = けねん · 憂慮 = ゆうりょ · 恐れ = おそれ"
+  },
+  {
+    "id": 1797045601702,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「満足」の読み方は何ですか？",
+    "question_my": "「満足」(ကျေနပ်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅうそく",
+        "romaji": "Juusoku",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうそく」= 「充足」(ပြည့်စုံမှု)။ 「満足」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "まんきつ",
+        "romaji": "Mankitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「まんきつ」= 「満喫」(အပြည့်အဝခံစားခြင်း)။ 「満足」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "まんぞく",
+        "romaji": "Manzoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「満足」= まんぞく (ကျေနပ်မှု)။ 「満」= まん · 「足」= ぞく。"
+      },
+      {
+        "id": 4,
+        "text": "なっとく",
+        "romaji": "Nattoku",
+        "is_correct": false,
+        "explain_my": "❌ 「なっとく」= 「納得」(လက်ခံသဘောတူခြင်း)။ 「満足」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 満足 = まんぞく · 充足 = じゅうそく · 満喫 = まんきつ · 納得 = なっとく"
+  }
+]
