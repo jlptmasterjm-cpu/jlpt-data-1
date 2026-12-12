@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797045359829,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「台所」の読み方は何ですか？",
+    "question_my": "「台所」(မီးဖိုချောင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちゅうぼう",
+        "romaji": "Chuubou",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゅうぼう」= 「厨房」(မီးဖိုချောင်)။ 「台所」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しょくどう",
+        "romaji": "Shokudou",
+        "is_correct": false,
+        "explain_my": "❌ 「しょくどう」= 「食堂」(ထမင်းစားဆောင်)။ 「台所」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "よくしつ",
+        "romaji": "Yokushitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「よくしつ」= 「浴室」(ရေချိုးခန်း)။ 「台所」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "だいどころ",
+        "romaji": "Daidokoro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「台所」= だいどころ (မီးဖိုချောင်)။ 「台」= だい · 「所」= どころ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 台所 = だいどころ · 厨房 = ちゅうぼう · 食堂 = しょくどう · 浴室 = よくしつ"
+  },
+  {
+    "id": 1797045359830,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「風呂」の読み方は何ですか？",
+    "question_my": "「風呂」(ရေချိုးကန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふろ",
+        "romaji": "Furo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「風呂」= ふろ (ရေချိုးကန်)။ 「風」= ふ · 「呂」= ろ。"
+      },
+      {
+        "id": 2,
+        "text": "おんせん",
+        "romaji": "Onsen",
+        "is_correct": false,
+        "explain_my": "❌ 「おんせん」= 「温泉」(ရေပူစမ်း)။ 「風呂」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ゆ",
+        "romaji": "Yu",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆ」= 「湯」(ရေနွေး)။ 「風呂」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "せんとう",
+        "romaji": "Sentou",
+        "is_correct": false,
+        "explain_my": "❌ 「せんとう」= 「銭湯」(အများသုံးရေချိုးရုံ)။ 「風呂」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 風呂 = ふろ · 温泉 = おんせん · 湯 = ゆ · 銭湯 = せんとう"
+  },
+  {
+    "id": 1797045359831,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「寝室」の読み方は何ですか？",
+    "question_my": "「寝室」(အိပ်ခန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふとん",
+        "romaji": "Futon",
+        "is_correct": false,
+        "explain_my": "❌ 「ふとん」= 「布団」(ဖူတွန်)။ 「寝室」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しんしつ",
+        "romaji": "Shinshitsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「寝室」= しんしつ (အိပ်ခန်း)။ 「寝」= しん · 「室」= しつ。"
+      },
+      {
+        "id": 3,
+        "text": "まくら",
+        "romaji": "Makura",
+        "is_correct": false,
+        "explain_my": "❌ 「まくら」= 「枕」(ခေါင်းအုံး)။ 「寝室」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "もうふ",
+        "romaji": "Moufu",
+        "is_correct": false,
+        "explain_my": "❌ 「もうふ」= 「毛布」(စောင်)။ 「寝室」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 寝室 = しんしつ · 布団 = ふとん · 枕 = まくら · 毛布 = もうふ"
+  },
+  {
+    "id": 1797045359832,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「階段」の読み方は何ですか？",
+    "question_my": "「階段」(လှေကား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ろうか",
+        "romaji": "Rouka",
+        "is_correct": false,
+        "explain_my": "❌ 「ろうか」= 「廊下」(စင်္ကြန်)။ 「階段」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おくじょう",
+        "romaji": "Okujou",
+        "is_correct": false,
+        "explain_my": "❌ 「おくじょう」= 「屋上」(အိမ်ခေါင်မိုး)။ 「階段」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かいだん",
+        "romaji": "Kaidan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「階段」= かいだん (လှေကား)။ 「階」= かい · 「段」= だん。"
+      },
+      {
+        "id": 4,
+        "text": "ちか",
+        "romaji": "Chika",
+        "is_correct": false,
+        "explain_my": "❌ 「ちか」= 「地下」(မြေအောက်)။ 「階段」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 階段 = かいだん · 廊下 = ろうか · 屋上 = おくじょう · 地下 = ちか"
+  },
+  {
+    "id": 1797045359833,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「家具」の読み方は何ですか？",
+    "question_my": "「家具」(ပရိဘောဂ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たな",
+        "romaji": "Tana",
+        "is_correct": false,
+        "explain_my": "❌ 「たな」= 「棚」(စင်)။ 「家具」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "とだな",
+        "romaji": "Todana",
+        "is_correct": false,
+        "explain_my": "❌ 「とだな」= 「戸棚」(ဗီရို)။ 「家具」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "たんす",
+        "romaji": "Tansu",
+        "is_correct": false,
+        "explain_my": "❌ 「たんす」= 「箪笥」(ဗီရို)။ 「家具」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "かぐ",
+        "romaji": "Kagu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「家具」= かぐ (ပရိဘောဂ)။ 「家」= か · 「具」= ぐ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 家具 = かぐ · 棚 = たな · 戸棚 = とだな · 箪笥 = たんす"
+  },
+  {
+    "id": 1797045359834,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「電気」の読み方は何ですか？",
+    "question_my": "「電気」(လျှပ်စစ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "でんき",
+        "romaji": "Denki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「電気」= でんき (လျှပ်စစ်)။ 「電」= でん · 「気」= き。"
+      },
+      {
+        "id": 2,
+        "text": "でんとう",
+        "romaji": "Dentou",
+        "is_correct": false,
+        "explain_my": "❌ 「でんとう」= 「電灯」(မီးလုံး)။ 「電気」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "でんち",
+        "romaji": "Denchi",
+        "is_correct": false,
+        "explain_my": "❌ 「でんち」= 「電池」(ဘက်ထရီ)။ 「電気」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "でんせん",
+        "romaji": "Densen",
+        "is_correct": false,
+        "explain_my": "❌ 「でんせん」= 「電線」(လျှပ်စစ်ကြိုး)။ 「電気」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 電気 = でんき · 電灯 = でんとう · 電池 = でんち · 電線 = でんせん"
+  },
+  {
+    "id": 1797045359835,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「水道」の読み方は何ですか？",
+    "question_my": "「水道」(ရေပိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "みず",
+        "romaji": "Mizu",
+        "is_correct": false,
+        "explain_my": "❌ 「みず」= 「水」(ရေ)။ 「水道」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "すいどう",
+        "romaji": "Suidou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「水道」= すいどう (ရေပိုက်)။ 「水」= すい · 「道」= どう。"
+      },
+      {
+        "id": 3,
+        "text": "いど",
+        "romaji": "Ido",
+        "is_correct": false,
+        "explain_my": "❌ 「いど」= 「井戸」(ရေတွင်း)။ 「水道」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "じゃぐち",
+        "romaji": "Jaguchi",
+        "is_correct": false,
+        "explain_my": "❌ 「じゃぐち」= 「蛇口」(ရေပိုက်ခေါင်း)။ 「水道」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 水道 = すいどう · 水 = みず · 井戸 = いど · 蛇口 = じゃぐち"
+  },
+  {
+    "id": 1797045359836,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「住宅」の読み方は何ですか？",
+    "question_my": "「住宅」(အိမ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "だんち",
+        "romaji": "Danchi",
+        "is_correct": false,
+        "explain_my": "❌ 「だんち」= 「団地」(အိမ်ရာအစု)။ 「住宅」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いっこだて",
+        "romaji": "Ikkodate",
+        "is_correct": false,
+        "explain_my": "❌ 「いっこだて」= 「一戸建て」(တစ်လုံးတည်းအိမ်)။ 「住宅」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅうたく",
+        "romaji": "Juutaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「住宅」= じゅうたく (အိမ်)။ 「住」= じゅう · 「宅」= たく。"
+      },
+      {
+        "id": 4,
+        "text": "しゅうごうじゅうたく",
+        "romaji": "Shuugoujuutaku",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうごうじゅうたく」= 「集合住宅」(တိုက်ခန်းအိမ်)။ 「住宅」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 住宅 = じゅうたく · 団地 = だんち · 一戸建て = いっこだて · 集合住宅 = しゅうごうじゅうたく"
+  },
+  {
+    "id": 1797045359837,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「住居」の読み方は何ですか？",
+    "question_my": "「住居」(နေအိမ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょじゅう",
+        "romaji": "Kyojuu",
+        "is_correct": false,
+        "explain_my": "❌ 「きょじゅう」= 「居住」(နေထိုင်ခြင်း)။ 「住居」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅうしょ",
+        "romaji": "Juusho",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうしょ」= 「住所」(လိပ်စာ)။ 「住居」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "てんきょ",
+        "romaji": "Tenkyo",
+        "is_correct": false,
+        "explain_my": "❌ 「てんきょ」= 「転居」(ပြောင်းရွှေ့နေထိုင်ခြင်း)။ 「住居」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "じゅうきょ",
+        "romaji": "Juukyo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「住居」= じゅうきょ (နေအိမ်)။ 「住」= じゅう · 「居」= きょ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 住居 = じゅうきょ · 居住 = きょじゅう · 住所 = じゅうしょ · 転居 = てんきょ"
+  },
+  {
+    "id": 1797045359838,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「別荘」の読み方は何ですか？",
+    "question_my": "「別荘」(အပန်းဖြေအိမ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "べっそう",
+        "romaji": "Bessou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「別荘」= べっそう (အပန်းဖြေအိမ်)။ 「別」= べっ · 「荘」= そう。"
+      },
+      {
+        "id": 2,
+        "text": "べってい",
+        "romaji": "Bettei",
+        "is_correct": false,
+        "explain_my": "❌ 「べってい」= 「別邸」(အိမ်ကြီး)။ 「別荘」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "さんそう",
+        "romaji": "Sansou",
+        "is_correct": false,
+        "explain_my": "❌ 「さんそう」= 「山荘」(တောင်ပေါ်အိမ်)။ 「別荘」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "はなれ",
+        "romaji": "Hanare",
+        "is_correct": false,
+        "explain_my": "❌ 「はなれ」= 「離れ」(သီးခြားအခန်း)။ 「別荘」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 別荘 = べっそう · 別邸 = べってい · 山荘 = さんそう · 離れ = はなれ"
+  },
+  {
+    "id": 1797045359839,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「居間」の読み方は何ですか？",
+    "question_my": "「居間」(ဧည့်ခန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちゃのま",
+        "romaji": "Chanoma",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゃのま」= 「茶の間」(ဧည့်ခန်း)။ 「居間」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いま",
+        "romaji": "Ima",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「居間」= いま (ဧည့်ခန်း)။ 「居」= い · 「間」= ま。"
+      },
+      {
+        "id": 3,
+        "text": "きゃくま",
+        "romaji": "Kyakuma",
+        "is_correct": false,
+        "explain_my": "❌ 「きゃくま」= 「客間」(ဧည့်ခန်း)။ 「居間」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "しょさい",
+        "romaji": "Shosai",
+        "is_correct": false,
+        "explain_my": "❌ 「しょさい」= 「書斎」(စာကြည့်ခန်း)။ 「居間」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 居間 = いま · 茶の間 = ちゃのま · 客間 = きゃくま · 書斎 = しょさい"
+  }
+]
