@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126829842,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「環境」の読み方は何ですか？",
+    "question_my": "「環境」(ပတ်ဝန်းကျင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんけい",
+        "romaji": "Kankei",
+        "is_correct": false,
+        "explain_my": "❌ 「かんけい」လို့ မဖတ်ပါ။ အမှန်က 「環境」= かんきょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かんきょう",
+        "romaji": "Kankyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「環境」= かんきょう (ပတ်ဝန်းကျင်)။ 「環」= かん · 「境」= きょう。"
+      },
+      {
+        "id": 3,
+        "text": "きょうかん",
+        "romaji": "Kyoukan",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうかん」လို့ မဖတ်ပါ။ အမှန်က 「環境」= かんきょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かんきょ",
+        "romaji": "Kankyo",
+        "is_correct": false,
+        "explain_my": "❌ 「かんきょ」လို့ မဖတ်ပါ။ အမှန်က 「環境」= かんきょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 環境 = かんきょう · 「環」= かん · 「境」= きょう"
+  },
+  {
+    "id": 1797126829843,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「期待」の読み方は何ですか？",
+    "question_my": "「期待」(မျှော်လင့်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きだい",
+        "romaji": "Kidai",
+        "is_correct": false,
+        "explain_my": "❌ 「きだい」လို့ မဖတ်ပါ။ အမှန်က 「期待」= きたい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "たいき",
+        "romaji": "Taiki",
+        "is_correct": false,
+        "explain_my": "❌ 「たいき」လို့ မဖတ်ပါ။ အမှန်က 「期待」= きたい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "きたい",
+        "romaji": "Kitai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「期待」= きたい (မျှော်လင့်ချက်)။ 「期」= き · 「待」= たい。"
+      },
+      {
+        "id": 4,
+        "text": "きてい",
+        "romaji": "Kitei",
+        "is_correct": false,
+        "explain_my": "❌ 「きてい」လို့ မဖတ်ပါ။ အမှန်က 「期待」= きたい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 期待 = きたい · 「期」= き · 「待」= たい"
+  },
+  {
+    "id": 1797126829844,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「義務」の読み方は何ですか？",
+    "question_my": "「義務」(တာဝန်ဝတ္တရား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぎぶ",
+        "romaji": "Gibu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎぶ」လို့ မဖတ်ပါ။ အမှန်က 「義務」= ぎむ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "むぎ",
+        "romaji": "Mugi",
+        "is_correct": false,
+        "explain_my": "❌ 「むぎ」လို့ မဖတ်ပါ။ အမှန်က 「義務」= ぎむ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぎも",
+        "romaji": "Gimo",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎも」လို့ မဖတ်ပါ။ အမှန်က 「義務」= ぎむ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぎむ",
+        "romaji": "Gimu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「義務」= ぎむ (တာဝန်ဝတ္တရား)။ 「義」= ぎ · 「務」= む。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 義務 = ぎむ · 「義」= ぎ · 「務」= む"
+  },
+  {
+    "id": 1797126829845,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「許可」の読み方は何ですか？",
+    "question_my": "「許可」(ခွင့်ပြုချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょか",
+        "romaji": "Kyoka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「許可」= きょか (ခွင့်ပြုချက်)။ 「許」= きょ · 「可」= か。"
+      },
+      {
+        "id": 2,
+        "text": "きょうか",
+        "romaji": "Kyouka",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうか」လို့ မဖတ်ပါ။ အမှန်က 「許可」= きょか ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "かきょ",
+        "romaji": "Kakyo",
+        "is_correct": false,
+        "explain_my": "❌ 「かきょ」လို့ မဖတ်ပါ။ အမှန်က 「許可」= きょか ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きょが",
+        "romaji": "Kyoga",
+        "is_correct": false,
+        "explain_my": "❌ 「きょが」လို့ မဖတ်ပါ။ အမှန်က 「許可」= きょか ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 許可 = きょか · 「許」= きょ · 「可」= か"
+  },
+  {
+    "id": 1797126829846,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「偶然」の読み方は何ですか？",
+    "question_my": "「偶然」(တိုက်ဆိုင်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぐぜん",
+        "romaji": "Guzen",
+        "is_correct": false,
+        "explain_my": "❌ 「ぐぜん」လို့ မဖတ်ပါ။ အမှန်က 「偶然」= ぐうぜん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぐうぜん",
+        "romaji": "Guuzen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「偶然」= ぐうぜん (တိုက်ဆိုင်မှု)။ 「偶」= ぐう · 「然」= ぜん。"
+      },
+      {
+        "id": 3,
+        "text": "ぜんぐう",
+        "romaji": "Zenguu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜんぐう」လို့ မဖတ်ပါ။ အမှန်က 「偶然」= ぐうぜん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぐうせん",
+        "romaji": "Guusen",
+        "is_correct": false,
+        "explain_my": "❌ 「ぐうせん」လို့ မဖတ်ပါ။ အမှန်က 「偶然」= ぐうぜん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 偶然 = ぐうぜん · 「偶」= ぐう · 「然」= ぜん"
+  },
+  {
+    "id": 1797126829847,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「権利」の読み方は何ですか？",
+    "question_my": "「権利」(အခွင့်အရေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんる",
+        "romaji": "Kenru",
+        "is_correct": false,
+        "explain_my": "❌ 「けんる」လို့ မဖတ်ပါ။ အမှန်က 「権利」= けんり ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "りけん",
+        "romaji": "Riken",
+        "is_correct": false,
+        "explain_my": "❌ 「りけん」လို့ မဖတ်ပါ။ အမှန်က 「権利」= けんり ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "けんり",
+        "romaji": "Kenri",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「権利」= けんり (အခွင့်အရေး)။ 「権」= けん · 「利」= り。"
+      },
+      {
+        "id": 4,
+        "text": "けんれい",
+        "romaji": "Kenrei",
+        "is_correct": false,
+        "explain_my": "❌ 「けんれい」လို့ မဖတ်ပါ။ အမှန်က 「権利」= けんり ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 権利 = けんり · 「権」= けん · 「利」= り"
+  },
+  {
+    "id": 1797126829848,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「構造」の読み方は何ですか？",
+    "question_my": "「構造」(ဖွဲ့စည်းပုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうそう",
+        "romaji": "Kousou",
+        "is_correct": false,
+        "explain_my": "❌ 「こうそう」လို့ မဖတ်ပါ။ အမှန်က 「構造」= こうぞう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぞうこう",
+        "romaji": "Zoukou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞうこう」လို့ မဖတ်ပါ။ အမှန်က 「構造」= こうぞう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こうぞ",
+        "romaji": "Kouzo",
+        "is_correct": false,
+        "explain_my": "❌ 「こうぞ」လို့ မဖတ်ပါ။ အမှန်က 「構造」= こうぞう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こうぞう",
+        "romaji": "Kouzou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「構造」= こうぞう (ဖွဲ့စည်းပုံ)။ 「構」= こう · 「造」= ぞう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 構造 = こうぞう · 「構」= こう · 「造」= ぞう"
+  },
+  {
+    "id": 1797126829849,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「混乱」の読み方は何ですか？",
+    "question_my": "「混乱」(ရှုပ်ထွေးမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんらん",
+        "romaji": "Konran",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「混乱」= こんらん (ရှုပ်ထွေးမှု)။ 「混」= こん · 「乱」= らん。"
+      },
+      {
+        "id": 2,
+        "text": "こんら",
+        "romaji": "Konra",
+        "is_correct": false,
+        "explain_my": "❌ 「こんら」လို့ မဖတ်ပါ။ အမှန်က 「混乱」= こんらん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "らんこん",
+        "romaji": "Rankon",
+        "is_correct": false,
+        "explain_my": "❌ 「らんこん」လို့ မဖတ်ပါ။ အမှန်က 「混乱」= こんらん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こんわん",
+        "romaji": "Konwan",
+        "is_correct": false,
+        "explain_my": "❌ 「こんわん」လို့ မဖတ်ပါ။ အမှန်က 「混乱」= こんらん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 混乱 = こんらん · 「混」= こん · 「乱」= らん"
+  },
+  {
+    "id": 1797126829850,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「姿勢」の読み方は何ですか？",
+    "question_my": "「姿勢」(ကိုယ်ဟန်အနေအထား/သဘောထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じせい",
+        "romaji": "Jisei",
+        "is_correct": false,
+        "explain_my": "❌ 「じせい」လို့ မဖတ်ပါ။ အမှန်က 「姿勢」= しせい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しせい",
+        "romaji": "Shisei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「姿勢」= しせい (ကိုယ်ဟန်အနေအထား/သဘောထား)။ 「姿」= し · 「勢」= せい。"
+      },
+      {
+        "id": 3,
+        "text": "せいし",
+        "romaji": "Seishi",
+        "is_correct": false,
+        "explain_my": "❌ 「せいし」လို့ မဖတ်ပါ။ အမှန်က 「姿勢」= しせい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しぜい",
+        "romaji": "Shizei",
+        "is_correct": false,
+        "explain_my": "❌ 「しぜい」လို့ မဖတ်ပါ။ အမှန်က 「姿勢」= しせい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 姿勢 = しせい · 「姿」= し · 「勢」= せい"
+  },
+  {
+    "id": 1797126829851,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「刺激」の読み方は何ですか？",
+    "question_my": "「刺激」(လှုံ့ဆော်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しけき",
+        "romaji": "Shikeki",
+        "is_correct": false,
+        "explain_my": "❌ 「しけき」လို့ မဖတ်ပါ။ အမှန်က 「刺激」= しげき ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "げきし",
+        "romaji": "Gekishi",
+        "is_correct": false,
+        "explain_my": "❌ 「げきし」လို့ မဖတ်ပါ။ အမှန်က 「刺激」= しげき ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しげき",
+        "romaji": "Shigeki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「刺激」= しげき (လှုံ့ဆော်မှု)။ 「刺」= し · 「激」= げき。"
+      },
+      {
+        "id": 4,
+        "text": "しげん",
+        "romaji": "Shigen",
+        "is_correct": false,
+        "explain_my": "❌ 「しげん」လို့ မဖတ်ပါ။ အမှန်က 「刺激」= しげき ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 刺激 = しげき · 「刺」= し · 「激」= げき"
+  },
+  {
+    "id": 1797126829852,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「事情」の読み方は何ですか？",
+    "question_my": "「事情」(အခြေအနေ/အကြောင်းရင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しじょう",
+        "romaji": "Shijou",
+        "is_correct": false,
+        "explain_my": "❌ 「しじょう」လို့ မဖတ်ပါ။ အမှန်က 「事情」= じじょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じょうじ",
+        "romaji": "Jouji",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうじ」လို့ မဖတ်ပါ။ အမှန်က 「事情」= じじょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じじょ",
+        "romaji": "Jijo",
+        "is_correct": false,
+        "explain_my": "❌ 「じじょ」လို့ မဖတ်ပါ။ အမှန်က 「事情」= じじょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じじょう",
+        "romaji": "Jijou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「事情」= じじょう (အခြေအနေ/အကြောင်းရင်း)။ 「事」= じ · 「情」= じょう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 事情 = じじょう · 「事」= じ · 「情」= じょう"
+  }
+]
