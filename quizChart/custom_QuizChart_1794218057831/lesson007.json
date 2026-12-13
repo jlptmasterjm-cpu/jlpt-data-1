@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153223896,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「憲法」の読み方は何ですか？",
+    "question_my": "「憲法」(ဖွဲ့စည်းပုံအခြေခံဥပဒေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんぽ",
+        "romaji": "Kenpo",
+        "is_correct": false,
+        "explain_my": "❌ 「けんぽ」လို့ မဖတ်ပါ။ အမှန်က 「憲法」= けんぽう (「憲」= けん · 「法」= ぽう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "けんぽうい",
+        "romaji": "Kenpoui",
+        "is_correct": false,
+        "explain_my": "❌ 「けんぽうい」လို့ မဖတ်ပါ။ အမှန်က 「憲法」= けんぽう (「憲」= けん · 「法」= ぽう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "けぽう",
+        "romaji": "Kepou",
+        "is_correct": false,
+        "explain_my": "❌ 「けぽう」လို့ မဖတ်ပါ။ အမှန်က 「憲法」= けんぽう (「憲」= けん · 「法」= ぽう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "けんぽう",
+        "romaji": "Kenpou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「憲法」= けんぽう (ဖွဲ့စည်းပုံအခြေခံဥပဒေ)။ 「憲」= けん · 「法」= ぽう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 憲法 = けんぽう · 「憲」= けん · 「法」= ぽう"
+  },
+  {
+    "id": 1797153223897,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「条約」の読み方は何ですか？",
+    "question_my": "「条約」(စာချုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じょうやく",
+        "romaji": "Jouyaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「条約」= じょうやく (စာချုပ်)။ 「条」= じょう · 「約」= やく。"
+      },
+      {
+        "id": 2,
+        "text": "しょうやく",
+        "romaji": "Shouyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうやく」လို့ မဖတ်ပါ။ အမှန်က 「条約」= じょうやく (「条」= じょう · 「約」= やく) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じょやく",
+        "romaji": "Joyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「じょやく」လို့ မဖတ်ပါ။ အမှန်က 「条約」= じょうやく (「条」= じょう · 「約」= やく) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じょうっやく",
+        "romaji": "Jouyyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうっやく」လို့ မဖတ်ပါ။ အမှန်က 「条約」= じょうやく (「条」= じょう · 「約」= やく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 条約 = じょうやく · 「条」= じょう · 「約」= やく"
+  },
+  {
+    "id": 1797153223898,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「裁判」の読み方は何ですか？",
+    "question_my": "「裁判」(တရားစီရင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さいば",
+        "romaji": "Saiba",
+        "is_correct": false,
+        "explain_my": "❌ 「さいば」လို့ မဖတ်ပါ။ အမှန်က 「裁判」= さいばん (「裁」= さい · 「判」= ばん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "さいばん",
+        "romaji": "Saiban",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「裁判」= さいばん (တရားစီရင်ခြင်း)။ 「裁」= さい · 「判」= ばん。"
+      },
+      {
+        "id": 3,
+        "text": "ばんさい",
+        "romaji": "Bansai",
+        "is_correct": false,
+        "explain_my": "❌ 「ばんさい」လို့ မဖတ်ပါ။ အမှန်က 「裁判」= さいばん (「裁」= さい · 「判」= ばん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "さいはん",
+        "romaji": "Saihan",
+        "is_correct": false,
+        "explain_my": "❌ 「さいはん」လို့ မဖတ်ပါ။ အမှန်က 「裁判」= さいばん (「裁」= さい · 「判」= ばん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 裁判 = さいばん · 「裁」= さい · 「判」= ばん"
+  },
+  {
+    "id": 1797153223899,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「訴訟」の読み方は何ですか？",
+    "question_my": "「訴訟」(တရားစွဲဆိုမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そしょ",
+        "romaji": "Sosho",
+        "is_correct": false,
+        "explain_my": "❌ 「そしょ」လို့ မဖတ်ပါ။ အမှန်က 「訴訟」= そしょう (「訴」= そ · 「訟」= しょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "そっしょう",
+        "romaji": "Sosshou",
+        "is_correct": false,
+        "explain_my": "❌ 「そっしょう」လို့ မဖတ်ပါ။ အမှန်က 「訴訟」= そしょう (「訴」= そ · 「訟」= しょう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "そしょう",
+        "romaji": "Soshou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「訴訟」= そしょう (တရားစွဲဆိုမှု)။ 「訴」= そ · 「訟」= しょう。"
+      },
+      {
+        "id": 4,
+        "text": "そしょうい",
+        "romaji": "Soshoui",
+        "is_correct": false,
+        "explain_my": "❌ 「そしょうい」လို့ မဖတ်ပါ။ အမှန်က 「訴訟」= そしょう (「訴」= そ · 「訟」= しょう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 訴訟 = そしょう · 「訴」= そ · 「訟」= しょう"
+  },
+  {
+    "id": 1797153223900,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「証拠」の読み方は何ですか？",
+    "question_my": "「証拠」(သက်သေအထောက်အထား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうっこ",
+        "romaji": "Shoukko",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうっこ」လို့ မဖတ်ပါ။ အမှန်က 「証拠」= しょうこ (「証」= しょう · 「拠」= こ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しょう",
+        "romaji": "Shou",
+        "is_correct": false,
+        "explain_my": "❌ 「しょう」လို့ မဖတ်ပါ။ အမှန်က 「証拠」= しょうこ (「証」= しょう · 「拠」= こ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しょうこう",
+        "romaji": "Shoukou",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうこう」လို့ မဖတ်ပါ။ အမှန်က 「証拠」= しょうこ (「証」= しょう · 「拠」= こ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうこ",
+        "romaji": "Shouko",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「証拠」= しょうこ (သက်သေအထောက်အထား)။ 「証」= しょう · 「拠」= こ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 証拠 = しょうこ · 「証」= しょう · 「拠」= こ"
+  },
+  {
+    "id": 1797153223901,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「尋問」の読み方は何ですか？",
+    "question_my": "「尋問」(စစ်ဆေးမေးမြန်းခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じんもん",
+        "romaji": "Jinmon",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「尋問」= じんもん (စစ်ဆေးမေးမြန်းခြင်း)။ 「尋」= じん · 「問」= もん。"
+      },
+      {
+        "id": 2,
+        "text": "しんもん",
+        "romaji": "Shinmon",
+        "is_correct": false,
+        "explain_my": "❌ 「しんもん」လို့ မဖတ်ပါ။ အမှန်က 「尋問」= じんもん (「尋」= じん · 「問」= もん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じんっもん",
+        "romaji": "Jinmmon",
+        "is_correct": false,
+        "explain_my": "❌ 「じんっもん」လို့ မဖတ်ပါ။ အမှန်က 「尋問」= じんもん (「尋」= じん · 「問」= もん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じんも",
+        "romaji": "Jinmo",
+        "is_correct": false,
+        "explain_my": "❌ 「じんも」လို့ မဖတ်ပါ။ အမှန်က 「尋問」= じんもん (「尋」= じん · 「問」= もん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 尋問 = じんもん · 「尋」= じん · 「問」= もん"
+  },
+  {
+    "id": 1797153223902,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「拘留」の読み方は何ですか？",
+    "question_my": "「拘留」(ချုပ်နှောင်ထားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうりゅうい",
+        "romaji": "Kouryuui",
+        "is_correct": false,
+        "explain_my": "❌ 「こうりゅうい」လို့ မဖတ်ပါ။ အမှန်က 「拘留」= こうりゅう (「拘」= こう · 「留」= りゅう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "こうりゅう",
+        "romaji": "Kouryuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「拘留」= こうりゅう (ချုပ်နှောင်ထားခြင်း)။ 「拘」= こう · 「留」= りゅう。"
+      },
+      {
+        "id": 3,
+        "text": "りゅうこう",
+        "romaji": "Ryuukou",
+        "is_correct": false,
+        "explain_my": "❌ 「りゅうこう」လို့ မဖတ်ပါ။ အမှန်က 「拘留」= こうりゅう (「拘」= こう · 「留」= りゅう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ごうりゅう",
+        "romaji": "Gouryuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ごうりゅう」လို့ မဖတ်ပါ။ အမှန်က 「拘留」= こうりゅう (「拘」= こう · 「留」= りゅう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 拘留 = こうりゅう · 「拘」= こう · 「留」= りゅう"
+  },
+  {
+    "id": 1797153223903,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「釈放」の読み方は何ですか？",
+    "question_my": "「釈放」(လွှတ်ပေးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほうしゃく",
+        "romaji": "Houshaku",
+        "is_correct": false,
+        "explain_my": "❌ 「ほうしゃく」လို့ မဖတ်ပါ။ အမှန်က 「釈放」= しゃくほう (「釈」= しゃく · 「放」= ほう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しゃくぼう",
+        "romaji": "Shakubou",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃくぼう」လို့ မဖတ်ပါ။ အမှန်က 「釈放」= しゃくほう (「釈」= しゃく · 「放」= ほう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゃくほう",
+        "romaji": "Shakuhou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「釈放」= しゃくほう (လွှတ်ပေးခြင်း)။ 「釈」= しゃく · 「放」= ほう。"
+      },
+      {
+        "id": 4,
+        "text": "じゃぐほう",
+        "romaji": "Jaguhou",
+        "is_correct": false,
+        "explain_my": "❌ 「じゃぐほう」လို့ မဖတ်ပါ။ အမှန်က 「釈放」= しゃくほう (「釈」= しゃく · 「放」= ほう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 釈放 = しゃくほう · 「釈」= しゃく · 「放」= ほう"
+  },
+  {
+    "id": 1797153223904,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「賠償」の読み方は何ですか？",
+    "question_my": "「賠償」(လျော်ကြေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ばいじょう",
+        "romaji": "Baijou",
+        "is_correct": false,
+        "explain_my": "❌ 「ばいじょう」လို့ မဖတ်ပါ။ အမှန်က 「賠償」= ばいしょう (「賠」= ばい · 「償」= しょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "はいしょう",
+        "romaji": "Haishou",
+        "is_correct": false,
+        "explain_my": "❌ 「はいしょう」လို့ မဖတ်ပါ။ အမှန်က 「賠償」= ばいしょう (「賠」= ばい · 「償」= しょう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ばいしょ",
+        "romaji": "Baisho",
+        "is_correct": false,
+        "explain_my": "❌ 「ばいしょ」လို့ မဖတ်ပါ။ အမှန်က 「賠償」= ばいしょう (「賠」= ばい · 「償」= しょう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ばいしょう",
+        "romaji": "Baishou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「賠償」= ばいしょう (လျော်ကြေး)။ 「賠」= ばい · 「償」= しょう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 賠償 = ばいしょう · 「賠」= ばい · 「償」= しょう"
+  },
+  {
+    "id": 1797153223905,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「刑罰」の読み方は何ですか？",
+    "question_my": "「刑罰」(ပြစ်ဒဏ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けいばつ",
+        "romaji": "Keibatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「刑罰」= けいばつ (ပြစ်ဒဏ်)။ 「刑」= けい · 「罰」= ばつ。"
+      },
+      {
+        "id": 2,
+        "text": "げいばつ",
+        "romaji": "Geibatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「げいばつ」လို့ မဖတ်ပါ။ အမှန်က 「刑罰」= けいばつ (「刑」= けい · 「罰」= ばつ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "けばつ",
+        "romaji": "Kebatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「けばつ」လို့ မဖတ်ပါ။ အမှန်က 「刑罰」= けいばつ (「刑」= けい · 「罰」= ばつ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "けいっばつ",
+        "romaji": "Keibbatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「けいっばつ」လို့ မဖတ်ပါ။ အမှန်က 「刑罰」= けいばつ (「刑」= けい · 「罰」= ばつ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 刑罰 = けいばつ · 「刑」= けい · 「罰」= ばつ"
+  },
+  {
+    "id": 1797153223906,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「逮捕」の読み方は何ですか？",
+    "question_my": "「逮捕」(ဖမ်းဆီးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たほ",
+        "romaji": "Taho",
+        "is_correct": false,
+        "explain_my": "❌ 「たほ」လို့ မဖတ်ပါ။ အမှန်က 「逮捕」= たいほ (「逮」= たい · 「捕」= ほ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "たいほ",
+        "romaji": "Taiho",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「逮捕」= たいほ (ဖမ်းဆီးခြင်း)။ 「逮」= たい · 「捕」= ほ。"
+      },
+      {
+        "id": 3,
+        "text": "たいっほ",
+        "romaji": "Taihho",
+        "is_correct": false,
+        "explain_my": "❌ 「たいっほ」လို့ မဖတ်ပါ။ အမှန်က 「逮捕」= たいほ (「逮」= たい · 「捕」= ほ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "たい",
+        "romaji": "Tai",
+        "is_correct": false,
+        "explain_my": "❌ 「たい」လို့ မဖတ်ပါ။ အမှန်က 「逮捕」= たいほ (「逮」= たい · 「捕」= ほ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 逮捕 = たいほ · 「逮」= たい · 「捕」= ほ"
+  }
+]
