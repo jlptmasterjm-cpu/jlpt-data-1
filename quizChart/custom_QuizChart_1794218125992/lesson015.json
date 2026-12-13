@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797127111072,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「進歩」の読み方は何ですか？",
+    "question_my": "「進歩」(တိုးတက်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんぼ",
+        "romaji": "Shinbo",
+        "is_correct": false,
+        "explain_my": "❌ 「しんぼ」လို့ မဖတ်ပါ။ အမှန်က 「進歩」= しんぽ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぽしん",
+        "romaji": "Poshin",
+        "is_correct": false,
+        "explain_my": "❌ 「ぽしん」လို့ မဖတ်ပါ။ အမှန်က 「進歩」= しんぽ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しんほ",
+        "romaji": "Shinho",
+        "is_correct": false,
+        "explain_my": "❌ 「しんほ」လို့ မဖတ်ပါ။ အမှန်က 「進歩」= しんぽ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しんぽ",
+        "romaji": "Shinpo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「進歩」= しんぽ (တိုးတက်မှု)။ 「進」= しん · 「歩」= ぽ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 進歩 = しんぽ · 「進」= しん · 「歩」= ぽ"
+  },
+  {
+    "id": 1797127111073,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「数値」の読み方は何ですか？",
+    "question_my": "「数値」(ကိန်းဂဏန်းတန်ဖိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "すうち",
+        "romaji": "Suuchi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「数値」= すうち (ကိန်းဂဏန်းတန်ဖိုး)။ 「数」= すう · 「値」= ち。"
+      },
+      {
+        "id": 2,
+        "text": "すち",
+        "romaji": "Suchi",
+        "is_correct": false,
+        "explain_my": "❌ 「すち」လို့ မဖတ်ပါ။ အမှန်က 「数値」= すうち ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ちすう",
+        "romaji": "Chisuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちすう」လို့ မဖတ်ပါ။ အမှန်က 「数値」= すうち ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "すうじ",
+        "romaji": "Suuji",
+        "is_correct": false,
+        "explain_my": "❌ 「すうじ」လို့ မဖတ်ပါ။ အမှန်က 「数値」= すうち ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 数値 = すうち · 「数」= すう · 「値」= ち"
+  },
+  {
+    "id": 1797127111074,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「正式」の読み方は何ですか？",
+    "question_my": "「正式」(တရားဝင်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せいじき",
+        "romaji": "Seijiki",
+        "is_correct": false,
+        "explain_my": "❌ 「せいじき」လို့ မဖတ်ပါ။ အမှန်က 「正式」= せいしき ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "せいしき",
+        "romaji": "Seishiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「正式」= せいしき (တရားဝင်သော)။ 「正」= せい · 「式」= しき。"
+      },
+      {
+        "id": 3,
+        "text": "しきせい",
+        "romaji": "Shikisei",
+        "is_correct": false,
+        "explain_my": "❌ 「しきせい」လို့ မဖတ်ပါ။ အမှန်က 「正式」= せいしき ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "せいし",
+        "romaji": "Seishi",
+        "is_correct": false,
+        "explain_my": "❌ 「せいし」လို့ မဖတ်ပါ။ အမှန်က 「正式」= せいしき ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 正式 = せいしき · 「正」= せい · 「式」= しき"
+  },
+  {
+    "id": 1797127111075,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「精神」の読み方は何ですか？",
+    "question_my": "「精神」(စိတ်ဓာတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せいじん",
+        "romaji": "Seijin",
+        "is_correct": false,
+        "explain_my": "❌ 「せいじん」လို့ မဖတ်ပါ။ အမှန်က 「精神」= せいしん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しんせい",
+        "romaji": "Shinsei",
+        "is_correct": false,
+        "explain_my": "❌ 「しんせい」လို့ မဖတ်ပါ။ အမှန်က 「精神」= せいしん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "せいしん",
+        "romaji": "Seishin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「精神」= せいしん (စိတ်ဓာတ်)။ 「精」= せい · 「神」= しん。"
+      },
+      {
+        "id": 4,
+        "text": "せいし",
+        "romaji": "Seishi",
+        "is_correct": false,
+        "explain_my": "❌ 「せいし」လို့ မဖတ်ပါ။ အမှန်က 「精神」= せいしん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 精神 = せいしん · 「精」= せい · 「神」= しん"
+  },
+  {
+    "id": 1797127111076,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「相談」の読み方は何ですか？",
+    "question_my": "「相談」(တိုင်ပင်ဆွေးနွေးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そうたん",
+        "romaji": "Soutan",
+        "is_correct": false,
+        "explain_my": "❌ 「そうたん」လို့ မဖတ်ပါ။ အမှန်က 「相談」= そうだん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "だんそう",
+        "romaji": "Dansou",
+        "is_correct": false,
+        "explain_my": "❌ 「だんそう」လို့ မဖတ်ပါ။ အမှန်က 「相談」= そうだん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "そうだ",
+        "romaji": "Souda",
+        "is_correct": false,
+        "explain_my": "❌ 「そうだ」လို့ မဖတ်ပါ။ အမှန်က 「相談」= そうだん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "そうだん",
+        "romaji": "Soudan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「相談」= そうだん (တိုင်ပင်ဆွေးနွေးခြင်း)။ 「相」= そう · 「談」= だん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 相談 = そうだん · 「相」= そう · 「談」= だん"
+  },
+  {
+    "id": 1797127111077,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「組織」の読み方は何ですか？",
+    "question_my": "「組織」(အဖွဲ့အစည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そしき",
+        "romaji": "Soshiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「組織」= そしき (အဖွဲ့အစည်း)။ 「組」= そ · 「織」= しき。"
+      },
+      {
+        "id": 2,
+        "text": "そじき",
+        "romaji": "Sojiki",
+        "is_correct": false,
+        "explain_my": "❌ 「そじき」လို့ မဖတ်ပါ။ အမှန်က 「組織」= そしき ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しきそ",
+        "romaji": "Shikiso",
+        "is_correct": false,
+        "explain_my": "❌ 「しきそ」လို့ မဖတ်ပါ။ အမှန်က 「組織」= そしき ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "そし",
+        "romaji": "Soshi",
+        "is_correct": false,
+        "explain_my": "❌ 「そし」လို့ မဖတ်ပါ။ အမှန်က 「組織」= そしき ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 組織 = そしき · 「組」= そ · 「織」= しき"
+  },
+  {
+    "id": 1797127111078,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「地域」の読み方は何ですか？",
+    "question_my": "「地域」(ဒေသ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちき",
+        "romaji": "Chiki",
+        "is_correct": false,
+        "explain_my": "❌ 「ちき」လို့ မဖတ်ပါ။ အမှန်က 「地域」= ちいき ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ちいき",
+        "romaji": "Chiiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「地域」= ちいき (ဒေသ)။ 「地」= ち · 「域」= いき。"
+      },
+      {
+        "id": 3,
+        "text": "いきち",
+        "romaji": "Ikichi",
+        "is_correct": false,
+        "explain_my": "❌ 「いきち」လို့ မဖတ်ပါ။ အမှန်က 「地域」= ちいき ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ちい",
+        "romaji": "Chii",
+        "is_correct": false,
+        "explain_my": "❌ 「ちい」လို့ မဖတ်ပါ။ အမှန်က 「地域」= ちいき ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 地域 = ちいき · 「地」= ち · 「域」= いき"
+  },
+  {
+    "id": 1797127111079,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「直接」の読み方は何ですか？",
+    "question_my": "「直接」(တိုက်ရိုက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちょくぜつ",
+        "romaji": "Chokuzetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょくぜつ」လို့ မဖတ်ပါ။ အမှန်က 「直接」= ちょくせつ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "せつちょく",
+        "romaji": "Setsuchoku",
+        "is_correct": false,
+        "explain_my": "❌ 「せつちょく」လို့ မဖတ်ပါ။ အမှန်က 「直接」= ちょくせつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ちょくせつ",
+        "romaji": "Chokusetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「直接」= ちょくせつ (တိုက်ရိုက်)။ 「直」= ちょく · 「接」= せつ。"
+      },
+      {
+        "id": 4,
+        "text": "ちょくせ",
+        "romaji": "Chokuse",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょくせ」လို့ မဖတ်ပါ။ အမှန်က 「直接」= ちょくせつ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 直接 = ちょくせつ · 「直」= ちょく · 「接」= せつ"
+  },
+  {
+    "id": 1797127111080,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「程度」の読み方は何ですか？",
+    "question_my": "「程度」(အတိုင်းအတာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ていと",
+        "romaji": "Teito",
+        "is_correct": false,
+        "explain_my": "❌ 「ていと」လို့ မဖတ်ပါ။ အမှန်က 「程度」= ていど ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "どてい",
+        "romaji": "Dotei",
+        "is_correct": false,
+        "explain_my": "❌ 「どてい」လို့ မဖတ်ပါ။ အမှန်က 「程度」= ていど ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ていどう",
+        "romaji": "Teidou",
+        "is_correct": false,
+        "explain_my": "❌ 「ていどう」လို့ မဖတ်ပါ။ အမှန်က 「程度」= ていど ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ていど",
+        "romaji": "Teido",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「程度」= ていど (အတိုင်းအတာ)။ 「程」= てい · 「度」= ど。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 程度 = ていど · 「程」= てい · 「度」= ど"
+  },
+  {
+    "id": 1797127111081,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「特徴」の読み方は何ですか？",
+    "question_my": "「特徴」(ထူးခြားချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とくちょう",
+        "romaji": "Tokuchou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「特徴」= とくちょう (ထူးခြားချက်)။ 「特」= とく · 「徴」= ちょう。"
+      },
+      {
+        "id": 2,
+        "text": "とくじょう",
+        "romaji": "Tokujou",
+        "is_correct": false,
+        "explain_my": "❌ 「とくじょう」လို့ မဖတ်ပါ။ အမှန်က 「特徴」= とくちょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ちょうとく",
+        "romaji": "Choutoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうとく」လို့ မဖတ်ပါ။ အမှန်က 「特徴」= とくちょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "とくちょ",
+        "romaji": "Tokucho",
+        "is_correct": false,
+        "explain_my": "❌ 「とくちょ」လို့ မဖတ်ပါ။ အမှန်က 「特徴」= とくちょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 特徴 = とくちょう · 「特」= とく · 「徴」= ちょう"
+  },
+  {
+    "id": 1797127111082,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「努力」の読み方は何ですか？",
+    "question_my": "「努力」(ကြိုးစားအားထုတ်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "どりょ",
+        "romaji": "Doryo",
+        "is_correct": false,
+        "explain_my": "❌ 「どりょ」လို့ မဖတ်ပါ။ အမှန်က 「努力」= どりょく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "どりょく",
+        "romaji": "Doryoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「努力」= どりょく (ကြိုးစားအားထုတ်မှု)။ 「努」= ど · 「力」= りょく。"
+      },
+      {
+        "id": 3,
+        "text": "りょくど",
+        "romaji": "Ryokudo",
+        "is_correct": false,
+        "explain_my": "❌ 「りょくど」လို့ မဖတ်ပါ။ အမှန်က 「努力」= どりょく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "どろう",
+        "romaji": "Dorou",
+        "is_correct": false,
+        "explain_my": "❌ 「どろう」လို့ မဖတ်ပါ။ အမှန်က 「努力」= どりょく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 努力 = どりょく · 「努」= ど · 「力」= りょく"
+  }
+]
