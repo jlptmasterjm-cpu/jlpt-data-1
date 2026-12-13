@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797127093622,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「支配」の読み方は何ですか？",
+    "question_my": "「支配」(လွှမ်းမိုးအုပ်ချုပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しばい",
+        "romaji": "Shibai",
+        "is_correct": false,
+        "explain_my": "❌ 「しばい」လို့ မဖတ်ပါ။ အမှန်က 「支配」= しはい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "はいし",
+        "romaji": "Haishi",
+        "is_correct": false,
+        "explain_my": "❌ 「はいし」လို့ မဖတ်ပါ။ အမှန်က 「支配」= しはい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しはい",
+        "romaji": "Shihai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「支配」= しはい (လွှမ်းမိုးအုပ်ချုပ်ခြင်း)။ 「支」= し · 「配」= はい。"
+      },
+      {
+        "id": 4,
+        "text": "しは",
+        "romaji": "Shiha",
+        "is_correct": false,
+        "explain_my": "❌ 「しは」လို့ မဖတ်ပါ။ အမှန်က 「支配」= しはい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 支配 = しはい · 「支」= し · 「配」= はい"
+  },
+  {
+    "id": 1797127093623,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「社会」の読み方は何ですか？",
+    "question_my": "「社会」(လူ့အဖွဲ့အစည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゃがい",
+        "romaji": "Shagai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃがい」လို့ မဖတ်ပါ။ အမှန်က 「社会」= しゃかい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かいしゃ",
+        "romaji": "Kaisha",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしゃ」လို့ မဖတ်ပါ။ အမှန်က 「社会」= しゃかい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゃか",
+        "romaji": "Shaka",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃか」လို့ မဖတ်ပါ။ အမှန်က 「社会」= しゃかい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゃかい",
+        "romaji": "Shakai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「社会」= しゃかい (လူ့အဖွဲ့အစည်း)။ 「社」= しゃ · 「会」= かい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 社会 = しゃかい · 「社」= しゃ · 「会」= かい"
+  },
+  {
+    "id": 1797127093624,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「借金」の読み方は何ですか？",
+    "question_my": "「借金」(အကြွေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゃっきん",
+        "romaji": "Shakkin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「借金」= しゃっきん (အကြွေး)။ 「借」= しゃっ · 「金」= きん。"
+      },
+      {
+        "id": 2,
+        "text": "しゃつきん",
+        "romaji": "Shatsukin",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃつきん」လို့ မဖတ်ပါ။ အမှန်က 「借金」= しゃっきん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "きんしゃっ",
+        "romaji": "Kinsha",
+        "is_correct": false,
+        "explain_my": "❌ 「きんしゃっ」လို့ မဖတ်ပါ။ အမှန်က 「借金」= しゃっきん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゃっぎん",
+        "romaji": "Shaggin",
+        "is_correct": false,
+        "explain_my": "❌ 「しゃっぎん」လို့ မဖတ်ပါ။ အမှန်က 「借金」= しゃっきん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 借金 = しゃっきん · 「借」= しゃっ · 「金」= きん"
+  },
+  {
+    "id": 1797127093625,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「就職」の読み方は何ですか？",
+    "question_my": "「就職」(အလုပ်ရခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅうじょく",
+        "romaji": "Shuujoku",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうじょく」လို့ မဖတ်ပါ။ အမှန်က 「就職」= しゅうしょく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅうしょく",
+        "romaji": "Shuushoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「就職」= しゅうしょく (အလုပ်ရခြင်း)။ 「就」= しゅう · 「職」= しょく。"
+      },
+      {
+        "id": 3,
+        "text": "しょくしゅう",
+        "romaji": "Shokushuu",
+        "is_correct": false,
+        "explain_my": "❌ 「しょくしゅう」လို့ မဖတ်ပါ။ အမှန်က 「就職」= しゅうしょく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅうしょ",
+        "romaji": "Shuusho",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうしょ」လို့ မဖတ်ပါ။ အမှန်က 「就職」= しゅうしょく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 就職 = しゅうしょく · 「就」= しゅう · 「職」= しょく"
+  },
+  {
+    "id": 1797127093626,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「主張」の読み方は何ですか？",
+    "question_my": "「主張」(အခိုင်အမာပြောဆိုချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅじょう",
+        "romaji": "Shujou",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅじょう」လို့ မဖတ်ပါ။ အမှန်က 「主張」= しゅちょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ちょうしゅ",
+        "romaji": "Choushu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうしゅ」လို့ မဖတ်ပါ။ အမှန်က 「主張」= しゅちょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅちょう",
+        "romaji": "Shuchou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「主張」= しゅちょう (အခိုင်အမာပြောဆိုချက်)။ 「主」= しゅ · 「張」= ちょう。"
+      },
+      {
+        "id": 4,
+        "text": "しゅちょ",
+        "romaji": "Shucho",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅちょ」လို့ မဖတ်ပါ။ အမှန်က 「主張」= しゅちょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 主張 = しゅちょう · 「主」= しゅ · 「張」= ちょう"
+  },
+  {
+    "id": 1797127093627,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「出席」の読み方は何ですか？",
+    "question_my": "「出席」(တက်ရောက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅつせき",
+        "romaji": "Shutsuseki",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅつせき」လို့ မဖတ်ပါ။ အမှန်က 「出席」= しゅっせき ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "せきしゅっ",
+        "romaji": "Sekishu",
+        "is_correct": false,
+        "explain_my": "❌ 「せきしゅっ」လို့ မဖတ်ပါ။ အမှန်က 「出席」= しゅっせき ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅっぜき",
+        "romaji": "Shuzzeki",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅっぜき」လို့ မဖတ်ပါ။ အမှန်က 「出席」= しゅっせき ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅっせき",
+        "romaji": "Shusseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「出席」= しゅっせき (တက်ရောက်ခြင်း)။ 「出」= しゅっ · 「席」= せき。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 出席 = しゅっせき · 「出」= しゅっ · 「席」= せき"
+  },
+  {
+    "id": 1797127093628,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「条件」の読み方は何ですか？",
+    "question_my": "「条件」(အခြေအနေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じょうけん",
+        "romaji": "Jouken",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「条件」= じょうけん (အခြေအနေ)။ 「条」= じょう · 「件」= けん。"
+      },
+      {
+        "id": 2,
+        "text": "じょうげん",
+        "romaji": "Jougen",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうげん」လို့ မဖတ်ပါ။ အမှန်က 「条件」= じょうけん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "けんじょう",
+        "romaji": "Kenjou",
+        "is_correct": false,
+        "explain_my": "❌ 「けんじょう」လို့ မဖတ်ပါ။ အမှန်က 「条件」= じょうけん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じょうけ",
+        "romaji": "Jouke",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうけ」လို့ မဖတ်ပါ။ အမှန်က 「条件」= じょうけん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 条件 = じょうけん · 「条」= じょう · 「件」= けん"
+  },
+  {
+    "id": 1797127093629,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「詳細」の読み方は何ですか？",
+    "question_my": "「詳細」(အသေးစိတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうざい",
+        "romaji": "Shouzai",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうざい」လို့ မဖတ်ပါ။ အမှန်က 「詳細」= しょうさい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しょうさい",
+        "romaji": "Shousai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「詳細」= しょうさい (အသေးစိတ်)။ 「詳」= しょう · 「細」= さい。"
+      },
+      {
+        "id": 3,
+        "text": "さいしょう",
+        "romaji": "Saishou",
+        "is_correct": false,
+        "explain_my": "❌ 「さいしょう」လို့ မဖတ်ပါ။ အမှန်က 「詳細」= しょうさい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうさ",
+        "romaji": "Shousa",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうさ」လို့ မဖတ်ပါ။ အမှန်က 「詳細」= しょうさい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 詳細 = しょうさい · 「詳」= しょう · 「細」= さい"
+  },
+  {
+    "id": 1797127093630,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「消費」の読み方は何ですか？",
+    "question_my": "「消費」(သုံးစွဲခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうび",
+        "romaji": "Shoubi",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうび」လို့ မဖတ်ပါ။ အမှန်က 「消費」= しょうひ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ひしょう",
+        "romaji": "Hishou",
+        "is_correct": false,
+        "explain_my": "❌ 「ひしょう」လို့ မဖတ်ပါ။ အမှန်က 「消費」= しょうひ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しょうひ",
+        "romaji": "Shouhi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「消費」= しょうひ (သုံးစွဲခြင်း)။ 「消」= しょう · 「費」= ひ。"
+      },
+      {
+        "id": 4,
+        "text": "しょうへい",
+        "romaji": "Shouhei",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうへい」လို့ မဖတ်ပါ။ အမှန်က 「消費」= しょうひ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 消費 = しょうひ · 「消」= しょう · 「費」= ひ"
+  },
+  {
+    "id": 1797127093631,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「証明」の読み方は何ですか？",
+    "question_my": "「証明」(သက်သေပြခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうべい",
+        "romaji": "Shoubei",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうべい」လို့ မဖတ်ပါ။ အမှန်က 「証明」= しょうめい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "めいしょう",
+        "romaji": "Meishou",
+        "is_correct": false,
+        "explain_my": "❌ 「めいしょう」လို့ မဖတ်ပါ။ အမှန်က 「証明」= しょうめい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しょうめ",
+        "romaji": "Shoume",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうめ」လို့ မဖတ်ပါ။ အမှန်က 「証明」= しょうめい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうめい",
+        "romaji": "Shoumei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「証明」= しょうめい (သက်သေပြခြင်း)။ 「証」= しょう · 「明」= めい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 証明 = しょうめい · 「証」= しょう · 「明」= めい"
+  },
+  {
+    "id": 1797127093632,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「所属」の読み方は何ですか？",
+    "question_my": "「所属」(ပါဝင်သက်ဆိုင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょぞく",
+        "romaji": "Shozoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「所属」= しょぞく (ပါဝင်သက်ဆိုင်ခြင်း)။ 「所」= しょ · 「属」= ぞく。"
+      },
+      {
+        "id": 2,
+        "text": "しょそく",
+        "romaji": "Shosoku",
+        "is_correct": false,
+        "explain_my": "❌ 「しょそく」လို့ မဖတ်ပါ။ အမှန်က 「所属」= しょぞく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぞくしょ",
+        "romaji": "Zokusho",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞくしょ」လို့ မဖတ်ပါ။ အမှန်က 「所属」= しょぞく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょぞ",
+        "romaji": "Shozo",
+        "is_correct": false,
+        "explain_my": "❌ 「しょぞ」လို့ မဖတ်ပါ။ အမှန်က 「所属」= しょぞく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 所属 = しょぞく · 「所」= しょ · 「属」= ぞく"
+  }
+]
