@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153516131,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「宗教」の読み方は何ですか？",
+    "question_my": "「宗教」(ဘာသာတရား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅうっきょう",
+        "romaji": "Shuukkyou",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうっきょう」လို့ မဖတ်ပါ။ အမှန်က 「宗教」= しゅうきょう (「宗」= しゅう · 「教」= きょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅうきょ",
+        "romaji": "Shuukyo",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうきょ」လို့ မဖတ်ပါ။ အမှန်က 「宗教」= しゅうきょう (「宗」= しゅう · 「教」= きょう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅうきょうい",
+        "romaji": "Shuukyoui",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうきょうい」လို့ မဖတ်ပါ။ အမှန်က 「宗教」= しゅうきょう (「宗」= しゅう · 「教」= きょう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅうきょう",
+        "romaji": "Shuukyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「宗教」= しゅうきょう (ဘာသာတရား)။ 「宗」= しゅう · 「教」= きょう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 宗教 = しゅうきょう · 「宗」= しゅう · 「教」= きょう"
+  },
+  {
+    "id": 1797153516132,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「哲学」の読み方は何ですか？",
+    "question_my": "「哲学」(ဒဿနိကဗေဒ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てつがく",
+        "romaji": "Tetsugaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「哲学」= てつがく (ဒဿနိကဗေဒ)။ 「哲」= てつ · 「学」= がく。"
+      },
+      {
+        "id": 2,
+        "text": "てつが",
+        "romaji": "Tetsuga",
+        "is_correct": false,
+        "explain_my": "❌ 「てつが」လို့ မဖတ်ပါ။ အမှန်က 「哲学」= てつがく (「哲」= てつ · 「学」= がく) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "てつがくう",
+        "romaji": "Tetsugakuu",
+        "is_correct": false,
+        "explain_my": "❌ 「てつがくう」လို့ မဖတ်ပါ။ အမှန်က 「哲学」= てつがく (「哲」= てつ · 「学」= がく) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "がくてつ",
+        "romaji": "Gakutetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「がくてつ」လို့ မဖတ်ပါ။ အမှန်က 「哲学」= てつがく (「哲」= てつ · 「学」= がく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 哲学 = てつがく · 「哲」= てつ · 「学」= がく"
+  },
+  {
+    "id": 1797153516133,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「道徳」の読み方は何ですか？",
+    "question_my": "「道徳」(ကိုယ်ကျင့်တရား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "どうとくう",
+        "romaji": "Doutokuu",
+        "is_correct": false,
+        "explain_my": "❌ 「どうとくう」လို့ မဖတ်ပါ။ အမှန်က 「道徳」= どうとく (「道」= どう · 「徳」= とく) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "どうとく",
+        "romaji": "Doutoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「道徳」= どうとく (ကိုယ်ကျင့်တရား)။ 「道」= どう · 「徳」= とく。"
+      },
+      {
+        "id": 3,
+        "text": "とくどう",
+        "romaji": "Tokudou",
+        "is_correct": false,
+        "explain_my": "❌ 「とくどう」လို့ မဖတ်ပါ။ အမှန်က 「道徳」= どうとく (「道」= どう · 「徳」= とく) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "どうどぐ",
+        "romaji": "Doudogu",
+        "is_correct": false,
+        "explain_my": "❌ 「どうどぐ」လို့ မဖတ်ပါ။ အမှန်က 「道徳」= どうとく (「道」= どう · 「徳」= とく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 道徳 = どうとく · 「道」= どう · 「徳」= とく"
+  },
+  {
+    "id": 1797153516134,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「品格」の読み方は何ですか？",
+    "question_my": "「品格」(အဆင့်အတန်းဂုဏ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かくひん",
+        "romaji": "Kakuhin",
+        "is_correct": false,
+        "explain_my": "❌ 「かくひん」လို့ မဖတ်ပါ။ အမှန်က 「品格」= ひんかく (「品」= ひん · 「格」= かく) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ひんがぐ",
+        "romaji": "Hingagu",
+        "is_correct": false,
+        "explain_my": "❌ 「ひんがぐ」လို့ မဖတ်ပါ။ အမှန်က 「品格」= ひんかく (「品」= ひん · 「格」= かく) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ひんかく",
+        "romaji": "Hinkaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「品格」= ひんかく (အဆင့်အတန်းဂုဏ်)။ 「品」= ひん · 「格」= かく。"
+      },
+      {
+        "id": 4,
+        "text": "びんかく",
+        "romaji": "Binkaku",
+        "is_correct": false,
+        "explain_my": "❌ 「びんかく」လို့ မဖတ်ပါ။ အမှန်က 「品格」= ひんかく (「品」= ひん · 「格」= かく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 品格 = ひんかく · 「品」= ひん · 「格」= かく"
+  },
+  {
+    "id": 1797153516135,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「力量」の読み方は何ですか？",
+    "question_my": "「力量」(စွမ်းအားအရည်အချင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りぎりょう",
+        "romaji": "Rigiryou",
+        "is_correct": false,
+        "explain_my": "❌ 「りぎりょう」လို့ မဖတ်ပါ။ အမှန်က 「力量」= りきりょう (「力」= りき · 「量」= りょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "りきりょ",
+        "romaji": "Rikiryo",
+        "is_correct": false,
+        "explain_my": "❌ 「りきりょ」လို့ မဖတ်ပါ။ အမှန်က 「力量」= りきりょう (「力」= りき · 「量」= りょう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "りきっりょう",
+        "romaji": "Rikirryou",
+        "is_correct": false,
+        "explain_my": "❌ 「りきっりょう」လို့ မဖတ်ပါ။ အမှန်က 「力量」= りきりょう (「力」= りき · 「量」= りょう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "りきりょう",
+        "romaji": "Rikiryou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「力量」= りきりょう (စွမ်းအားအရည်အချင်း)။ 「力」= りき · 「量」= りょう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 力量 = りきりょう · 「力」= りき · 「量」= りょう"
+  },
+  {
+    "id": 1797153516136,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「手腕」の読み方は何ですか？",
+    "question_my": "「手腕」(ကျွမ်းကျင်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅわん",
+        "romaji": "Shuwan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「手腕」= しゅわん (ကျွမ်းကျင်မှု)။ 「手」= しゅ · 「腕」= わん。"
+      },
+      {
+        "id": 2,
+        "text": "じゅわん",
+        "romaji": "Juwan",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅわん」လို့ မဖတ်ပါ။ အမှန်က 「手腕」= しゅわん (「手」= しゅ · 「腕」= わん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅっわん",
+        "romaji": "Shuwwan",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅっわん」လို့ မဖတ်ပါ။ အမှန်က 「手腕」= しゅわん (「手」= しゅ · 「腕」= わん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅわ",
+        "romaji": "Shuwa",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅわ」လို့ မဖတ်ပါ။ အမှန်က 「手腕」= しゅわん (「手」= しゅ · 「腕」= わん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 手腕 = しゅわん · 「手」= しゅ · 「腕」= わん"
+  },
+  {
+    "id": 1797153516137,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「柔軟」の読み方は何ですか？",
+    "question_my": "「柔軟」(ပျော့ပျောင်းလိုက်လျောသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅなん",
+        "romaji": "Junan",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅなん」လို့ မဖတ်ပါ။ အမှန်က 「柔軟」= じゅうなん (「柔」= じゅう · 「軟」= なん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅうなん",
+        "romaji": "Juunan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「柔軟」= じゅうなん (ပျော့ပျောင်းလိုက်လျောသော)။ 「柔」= じゅう · 「軟」= なん。"
+      },
+      {
+        "id": 3,
+        "text": "じゅうっなん",
+        "romaji": "Juunnan",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうっなん」လို့ မဖတ်ပါ။ အမှန်က 「柔軟」= じゅうなん (「柔」= じゅう · 「軟」= なん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じゅうな",
+        "romaji": "Juuna",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうな」လို့ မဖတ်ပါ။ အမှန်က 「柔軟」= じゅうなん (「柔」= じゅう · 「軟」= なん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 柔軟 = じゅうなん · 「柔」= じゅう · 「軟」= なん"
+  },
+  {
+    "id": 1797153516138,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「頑固」の読み方は何ですか？",
+    "question_my": "「頑固」(ခေါင်းမာသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がんっこ",
+        "romaji": "Gankko",
+        "is_correct": false,
+        "explain_my": "❌ 「がんっこ」လို့ မဖတ်ပါ။ အမှန်က 「頑固」= がんこ (「頑」= がん · 「固」= こ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "がん",
+        "romaji": "Gan",
+        "is_correct": false,
+        "explain_my": "❌ 「がん」လို့ မဖတ်ပါ။ အမှန်က 「頑固」= がんこ (「頑」= がん · 「固」= こ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "がんこ",
+        "romaji": "Ganko",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「頑固」= がんこ (ခေါင်းမာသော)။ 「頑」= がん · 「固」= こ。"
+      },
+      {
+        "id": 4,
+        "text": "がんこう",
+        "romaji": "Gankou",
+        "is_correct": false,
+        "explain_my": "❌ 「がんこう」လို့ မဖတ်ပါ။ အမှန်က 「頑固」= がんこ (「頑」= がん · 「固」= こ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 頑固 = がんこ · 「頑」= がん · 「固」= こ"
+  },
+  {
+    "id": 1797153516139,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「傲慢」の読み方は何ですか？",
+    "question_my": "「傲慢」(မာနထောင်လွှားသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ごうま",
+        "romaji": "Gouma",
+        "is_correct": false,
+        "explain_my": "❌ 「ごうま」လို့ မဖတ်ပါ။ အမှန်က 「傲慢」= ごうまん (「傲」= ごう · 「慢」= まん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ごうまんう",
+        "romaji": "Gouman'u",
+        "is_correct": false,
+        "explain_my": "❌ 「ごうまんう」လို့ မဖတ်ပါ။ အမှန်က 「傲慢」= ごうまん (「傲」= ごう · 「慢」= まん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "まんごう",
+        "romaji": "Mangou",
+        "is_correct": false,
+        "explain_my": "❌ 「まんごう」လို့ မဖတ်ပါ။ အမှန်က 「傲慢」= ごうまん (「傲」= ごう · 「慢」= まん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ごうまん",
+        "romaji": "Gouman",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「傲慢」= ごうまん (မာနထောင်လွှားသော)။ 「傲」= ごう · 「慢」= まん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 傲慢 = ごうまん · 「傲」= ごう · 「慢」= まん"
+  },
+  {
+    "id": 1797153516140,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「謙虚」の読み方は何ですか？",
+    "question_my": "「謙虚」(နှိမ့်ချသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんきょ",
+        "romaji": "Kenkyo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「謙虚」= けんきょ (နှိမ့်ချသော)။ 「謙」= けん · 「虚」= きょ。"
+      },
+      {
+        "id": 2,
+        "text": "けんきょう",
+        "romaji": "Kenkyou",
+        "is_correct": false,
+        "explain_my": "❌ 「けんきょう」လို့ မဖတ်ပါ။ အမှန်က 「謙虚」= けんきょ (「謙」= けん · 「虚」= きょ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "けきょ",
+        "romaji": "Kekyo",
+        "is_correct": false,
+        "explain_my": "❌ 「けきょ」လို့ မဖတ်ပါ။ အမှန်က 「謙虚」= けんきょ (「謙」= けん · 「虚」= きょ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きょけん",
+        "romaji": "Kyoken",
+        "is_correct": false,
+        "explain_my": "❌ 「きょけん」လို့ မဖတ်ပါ။ အမှန်က 「謙虚」= けんきょ (「謙」= けん · 「虚」= きょ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 謙虚 = けんきょ · 「謙」= けん · 「虚」= きょ"
+  },
+  {
+    "id": 1797153516141,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「臆病」の読み方は何ですか？",
+    "question_my": "「臆病」(ကြောက်တတ်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "びょうおく",
+        "romaji": "Byouoku",
+        "is_correct": false,
+        "explain_my": "❌ 「びょうおく」လို့ မဖတ်ပါ။ အမှန်က 「臆病」= おくびょう (「臆」= おく · 「病」= びょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "おくびょう",
+        "romaji": "Okubyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「臆病」= おくびょう (ကြောက်တတ်သော)။ 「臆」= おく · 「病」= びょう。"
+      },
+      {
+        "id": 3,
+        "text": "おくひょう",
+        "romaji": "Okuhyou",
+        "is_correct": false,
+        "explain_my": "❌ 「おくひょう」လို့ မဖတ်ပါ။ အမှန်က 「臆病」= おくびょう (「臆」= おく · 「病」= びょう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "おくびょ",
+        "romaji": "Okubyo",
+        "is_correct": false,
+        "explain_my": "❌ 「おくびょ」လို့ မဖတ်ပါ။ အမှန်က 「臆病」= おくびょう (「臆」= おく · 「病」= びょう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 臆病 = おくびょう · 「臆」= おく · 「病」= びょう"
+  }
+]
