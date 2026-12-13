@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153473703,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「群衆」の読み方は何ですか？",
+    "question_my": "「群衆」(လူအုပ်စု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぐしゅう",
+        "romaji": "Gushuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぐしゅう」လို့ မဖတ်ပါ။ အမှန်က 「群衆」= ぐんしゅう (「群」= ぐん · 「衆」= しゅう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぐんしゅう",
+        "romaji": "Gunshuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「群衆」= ぐんしゅう (လူအုပ်စု)။ 「群」= ぐん · 「衆」= しゅう。"
+      },
+      {
+        "id": 3,
+        "text": "しゅうぐん",
+        "romaji": "Shuugun",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうぐん」လို့ မဖတ်ပါ။ အမှန်က 「群衆」= ぐんしゅう (「群」= ぐん · 「衆」= しゅう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぐんじゅう",
+        "romaji": "Gunjuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぐんじゅう」လို့ မဖတ်ပါ။ အမှန်က 「群衆」= ぐんしゅう (「群」= ぐん · 「衆」= しゅう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 群衆 = ぐんしゅう · 「群」= ぐん · 「衆」= しゅう"
+  },
+  {
+    "id": 1797153473704,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「民族」の読み方は何ですか？",
+    "question_my": "「民族」(လူမျိုး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぞくみん",
+        "romaji": "Zokumin",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞくみん」လို့ မဖတ်ပါ။ အမှန်က 「民族」= みんぞく (「民」= みん · 「族」= ぞく) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "みんそぐ",
+        "romaji": "Minsogu",
+        "is_correct": false,
+        "explain_my": "❌ 「みんそぐ」လို့ မဖတ်ပါ။ အမှန်က 「民族」= みんぞく (「民」= みん · 「族」= ぞく) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "みんぞく",
+        "romaji": "Minzoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「民族」= みんぞく (လူမျိုး)။ 「民」= みん · 「族」= ぞく。"
+      },
+      {
+        "id": 4,
+        "text": "みんっぞく",
+        "romaji": "Minzzoku",
+        "is_correct": false,
+        "explain_my": "❌ 「みんっぞく」လို့ မဖတ်ပါ။ အမှန်က 「民族」= みんぞく (「民」= みん · 「族」= ぞく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 民族 = みんぞく · 「民」= みん · 「族」= ぞく"
+  },
+  {
+    "id": 1797153473705,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「人種」の読み方は何ですか？",
+    "question_my": "「人種」(လူမျိုးနွယ်စု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じんじゅ",
+        "romaji": "Jinju",
+        "is_correct": false,
+        "explain_my": "❌ 「じんじゅ」လို့ မဖတ်ပါ။ အမှန်က 「人種」= じんしゅ (「人」= じん · 「種」= しゅ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しんしゅ",
+        "romaji": "Shinshu",
+        "is_correct": false,
+        "explain_my": "❌ 「しんしゅ」လို့ မဖတ်ပါ။ အမှန်က 「人種」= じんしゅ (「人」= じん · 「種」= しゅ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じんっしゅ",
+        "romaji": "Jinsshu",
+        "is_correct": false,
+        "explain_my": "❌ 「じんっしゅ」လို့ မဖတ်ပါ။ အမှန်က 「人種」= じんしゅ (「人」= じん · 「種」= しゅ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じんしゅ",
+        "romaji": "Jinshu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「人種」= じんしゅ (လူမျိုးနွယ်စု)။ 「人」= じん · 「種」= しゅ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 人種 = じんしゅ · 「人」= じん · 「種」= しゅ"
+  },
+  {
+    "id": 1797153473706,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「国籍」の読み方は何ですか？",
+    "question_my": "「国籍」(နိုင်ငံသားဖြစ်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こくせき",
+        "romaji": "Kokuseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「国籍」= こくせき (နိုင်ငံသားဖြစ်မှု)။ 「国」= こく · 「籍」= せき。"
+      },
+      {
+        "id": 2,
+        "text": "こくせきう",
+        "romaji": "Kokusekiu",
+        "is_correct": false,
+        "explain_my": "❌ 「こくせきう」လို့ မဖတ်ပါ။ အမှန်က 「国籍」= こくせき (「国」= こく · 「籍」= せき) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "せきこく",
+        "romaji": "Sekikoku",
+        "is_correct": false,
+        "explain_my": "❌ 「せきこく」လို့ မဖတ်ပါ။ အမှန်က 「国籍」= こくせき (「国」= こく · 「籍」= せき) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こくぜぎ",
+        "romaji": "Kokuzegi",
+        "is_correct": false,
+        "explain_my": "❌ 「こくぜぎ」လို့ မဖတ်ပါ။ အမှန်က 「国籍」= こくせき (「国」= こく · 「籍」= せき) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 国籍 = こくせき · 「国」= こく · 「籍」= せき"
+  },
+  {
+    "id": 1797153473707,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「貧困」の読み方は何ですか？",
+    "question_my": "「貧困」(ဆင်းရဲမွဲတေမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひんっこん",
+        "romaji": "Hinkkon",
+        "is_correct": false,
+        "explain_my": "❌ 「ひんっこん」လို့ မဖတ်ပါ။ အမှန်က 「貧困」= ひんこん (「貧」= ひん · 「困」= こん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ひんこん",
+        "romaji": "Hinkon",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「貧困」= ひんこん (ဆင်းရဲမွဲတေမှု)။ 「貧」= ひん · 「困」= こん。"
+      },
+      {
+        "id": 3,
+        "text": "ひんこ",
+        "romaji": "Hinko",
+        "is_correct": false,
+        "explain_my": "❌ 「ひんこ」လို့ မဖတ်ပါ။ အမှန်က 「貧困」= ひんこん (「貧」= ひん · 「困」= こん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ひんこんう",
+        "romaji": "Hinkon'u",
+        "is_correct": false,
+        "explain_my": "❌ 「ひんこんう」လို့ မဖတ်ပါ။ အမှန်က 「貧困」= ひんこん (「貧」= ひん · 「困」= こん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 貧困 = ひんこん · 「貧」= ひん · 「困」= こん"
+  },
+  {
+    "id": 1797153473708,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「福祉」の読み方は何ですか？",
+    "question_my": "「福祉」(လူမှုဖူလုံရေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふくじ",
+        "romaji": "Fukuji",
+        "is_correct": false,
+        "explain_my": "❌ 「ふくじ」လို့ မဖတ်ပါ။ အမှန်က 「福祉」= ふくし (「福」= ふく · 「祉」= し) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぶぐし",
+        "romaji": "Bugushi",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶぐし」လို့ မဖတ်ပါ။ အမှန်က 「福祉」= ふくし (「福」= ふく · 「祉」= し) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ふくし",
+        "romaji": "Fukushi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「福祉」= ふくし (လူမှုဖူလုံရေး)။ 「福」= ふく · 「祉」= し。"
+      },
+      {
+        "id": 4,
+        "text": "ふくっし",
+        "romaji": "Fukusshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ふくっし」လို့ မဖတ်ပါ။ အမှန်က 「福祉」= ふくし (「福」= ふく · 「祉」= し) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 福祉 = ふくし · 「福」= ふく · 「祉」= し"
+  },
+  {
+    "id": 1797153473709,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「亡命」の読み方は何ですか？",
+    "question_my": "「亡命」(နိုင်ငံရေးခိုလှုံခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほうめい",
+        "romaji": "Houmei",
+        "is_correct": false,
+        "explain_my": "❌ 「ほうめい」လို့ မဖတ်ပါ။ အမှန်က 「亡命」= ぼうめい (「亡」= ぼう · 「命」= めい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぼめい",
+        "romaji": "Bomei",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼめい」လို့ မဖတ်ပါ။ အမှန်က 「亡命」= ぼうめい (「亡」= ぼう · 「命」= めい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぼうっめい",
+        "romaji": "Boummei",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうっめい」လို့ မဖတ်ပါ။ အမှန်က 「亡命」= ぼうめい (「亡」= ぼう · 「命」= めい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぼうめい",
+        "romaji": "Boumei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「亡命」= ぼうめい (နိုင်ငံရေးခိုလှုံခြင်း)။ 「亡」= ぼう · 「命」= めい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 亡命 = ぼうめい · 「亡」= ぼう · 「命」= めい"
+  },
+  {
+    "id": 1797153473710,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「帰化」の読み方は何ですか？",
+    "question_my": "「帰化」(နိုင်ငံသားအဖြစ် ခံယူခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きか",
+        "romaji": "Kika",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「帰化」= きか (နိုင်ငံသားအဖြစ် ခံယူခြင်း)။ 「帰」= き · 「化」= か。"
+      },
+      {
+        "id": 2,
+        "text": "きっか",
+        "romaji": "Kikka",
+        "is_correct": false,
+        "explain_my": "❌ 「きっか」လို့ မဖတ်ပါ။ အမှန်က 「帰化」= きか (「帰」= き · 「化」= か) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "きかう",
+        "romaji": "Kikau",
+        "is_correct": false,
+        "explain_my": "❌ 「きかう」လို့ မဖတ်ပါ။ အမှန်က 「帰化」= きか (「帰」= き · 「化」= か) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かき",
+        "romaji": "Kaki",
+        "is_correct": false,
+        "explain_my": "❌ 「かき」လို့ မဖတ်ပါ။ အမှန်က 「帰化」= きか (「帰」= き · 「化」= か) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 帰化 = きか · 「帰」= き · 「化」= か"
+  },
+  {
+    "id": 1797153473711,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「治療」の読み方は何ですか？",
+    "question_my": "「治療」(ဆေးကုသခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちっりょう",
+        "romaji": "Chirryou",
+        "is_correct": false,
+        "explain_my": "❌ 「ちっりょう」လို့ မဖတ်ပါ။ အမှန်က 「治療」= ちりょう (「治」= ち · 「療」= りょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ちりょう",
+        "romaji": "Chiryou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「治療」= ちりょう (ဆေးကုသခြင်း)။ 「治」= ち · 「療」= りょう。"
+      },
+      {
+        "id": 3,
+        "text": "ちりょ",
+        "romaji": "Chiryo",
+        "is_correct": false,
+        "explain_my": "❌ 「ちりょ」လို့ မဖတ်ပါ။ အမှန်က 「治療」= ちりょう (「治」= ち · 「療」= りょう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ちりょうい",
+        "romaji": "Chiryoui",
+        "is_correct": false,
+        "explain_my": "❌ 「ちりょうい」လို့ မဖတ်ပါ။ အမှန်က 「治療」= ちりょう (「治」= ち · 「療」= りょう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 治療 = ちりょう · 「治」= ち · 「療」= りょう"
+  },
+  {
+    "id": 1797153473712,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「診断」の読み方は何ですか？",
+    "question_my": "「診断」(ရောဂါရှာဖွေစစ်ဆေးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "だんしん",
+        "romaji": "Danshin",
+        "is_correct": false,
+        "explain_my": "❌ 「だんしん」လို့ မဖတ်ပါ။ အမှန်က 「診断」= しんだん (「診」= しん · 「断」= だん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しんたん",
+        "romaji": "Shintan",
+        "is_correct": false,
+        "explain_my": "❌ 「しんたん」လို့ မဖတ်ပါ။ အမှန်က 「診断」= しんだん (「診」= しん · 「断」= だん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しんだん",
+        "romaji": "Shindan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「診断」= しんだん (ရောဂါရှာဖွေစစ်ဆေးခြင်း)။ 「診」= しん · 「断」= だん。"
+      },
+      {
+        "id": 4,
+        "text": "じんだん",
+        "romaji": "Jindan",
+        "is_correct": false,
+        "explain_my": "❌ 「じんだん」လို့ မဖတ်ပါ။ အမှန်က 「診断」= しんだん (「診」= しん · 「断」= だん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 診断 = しんだん · 「診」= しん · 「断」= だん"
+  },
+  {
+    "id": 1797153473713,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「疾患」の読み方は何ですか？",
+    "question_my": "「疾患」(ရောဂါ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しっがん",
+        "romaji": "Shiggan",
+        "is_correct": false,
+        "explain_my": "❌ 「しっがん」လို့ မဖတ်ပါ။ အမှန်က 「疾患」= しっかん (「疾」= しっ · 「患」= かん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じっかん",
+        "romaji": "Jikkan",
+        "is_correct": false,
+        "explain_my": "❌ 「じっかん」လို့ မဖတ်ပါ။ အမှန်က 「疾患」= しっかん (「疾」= しっ · 「患」= かん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しかん",
+        "romaji": "Shikan",
+        "is_correct": false,
+        "explain_my": "❌ 「しかん」လို့ မဖတ်ပါ။ အမှန်က 「疾患」= しっかん (「疾」= しっ · 「患」= かん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しっかん",
+        "romaji": "Shikkan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「疾患」= しっかん (ရောဂါ)။ 「疾」= しっ · 「患」= かん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 疾患 = しっかん · 「疾」= しっ · 「患」= かん"
+  }
+]
