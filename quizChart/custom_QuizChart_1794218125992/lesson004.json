@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126810709,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「悪化」の読み方は何ですか？",
+    "question_my": "「悪化」(ဆိုးရွားလာခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あっか",
+        "romaji": "Akka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「悪化」= あっか (ဆိုးရွားလာခြင်း)။ 「悪」= あっ · 「化」= か。"
+      },
+      {
+        "id": 2,
+        "text": "あくか",
+        "romaji": "Akuka",
+        "is_correct": false,
+        "explain_my": "❌ 「あくか」လို့ မဖတ်ပါ။ အမှန်က 「悪化」= あっか ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "かあっ",
+        "romaji": "Kaa",
+        "is_correct": false,
+        "explain_my": "❌ 「かあっ」လို့ မဖတ်ပါ။ အမှန်က 「悪化」= あっか ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "あっけ",
+        "romaji": "Akke",
+        "is_correct": false,
+        "explain_my": "❌ 「あっけ」လို့ မဖတ်ပါ။ အမှန်က 「悪化」= あっか ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 悪化 = あっか · 「悪」= あっ · 「化」= か"
+  },
+  {
+    "id": 1797126810710,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「暗示」の読み方は何ですか？",
+    "question_my": "「暗示」(သွယ်ဝိုက်အရိပ်အမြွက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あんし",
+        "romaji": "Anshi",
+        "is_correct": false,
+        "explain_my": "❌ 「あんし」လို့ မဖတ်ပါ။ အမှန်က 「暗示」= あんじ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "あんじ",
+        "romaji": "Anji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「暗示」= あんじ (သွယ်ဝိုက်အရိပ်အမြွက်)။ 「暗」= あん · 「示」= じ。"
+      },
+      {
+        "id": 3,
+        "text": "じあん",
+        "romaji": "Jian",
+        "is_correct": false,
+        "explain_my": "❌ 「じあん」လို့ မဖတ်ပါ။ အမှန်က 「暗示」= あんじ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "あんじゅ",
+        "romaji": "Anju",
+        "is_correct": false,
+        "explain_my": "❌ 「あんじゅ」လို့ မဖတ်ပါ။ အမှန်က 「暗示」= あんじ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 暗示 = あんじ · 「暗」= あん · 「示」= じ"
+  },
+  {
+    "id": 1797126810711,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「一括」の読み方は何ですか？",
+    "question_my": "「一括」(တစ်ပေါင်းတည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いちかつ",
+        "romaji": "Ichikatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「いちかつ」လို့ မဖတ်ပါ။ အမှန်က 「一括」= いっかつ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かついっ",
+        "romaji": "Katsui",
+        "is_correct": false,
+        "explain_my": "❌ 「かついっ」လို့ မဖတ်ပါ။ အမှန်က 「一括」= いっかつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いっかつ",
+        "romaji": "Ikkatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「一括」= いっかつ (တစ်ပေါင်းတည်း)။ 「一」= いっ · 「括」= かつ。"
+      },
+      {
+        "id": 4,
+        "text": "いっかん",
+        "romaji": "Ikkan",
+        "is_correct": false,
+        "explain_my": "❌ 「いっかん」လို့ မဖတ်ပါ။ အမှန်က 「一括」= いっかつ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 一括 = いっかつ · 「一」= いっ · 「括」= かつ"
+  },
+  {
+    "id": 1797126810712,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「移転」の読み方は何ですか？",
+    "question_my": "「移転」(ပြောင်းရွှေ့ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いでん",
+        "romaji": "Iden",
+        "is_correct": false,
+        "explain_my": "❌ 「いでん」လို့ မဖတ်ပါ။ အမှန်က 「移転」= いてん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "てんい",
+        "romaji": "Ten'i",
+        "is_correct": false,
+        "explain_my": "❌ 「てんい」လို့ မဖတ်ပါ။ အမှန်က 「移転」= いてん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いちてん",
+        "romaji": "Ichiten",
+        "is_correct": false,
+        "explain_my": "❌ 「いちてん」လို့ မဖတ်ပါ။ အမှန်က 「移転」= いてん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いてん",
+        "romaji": "Iten",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「移転」= いてん (ပြောင်းရွှေ့ခြင်း)။ 「移」= い · 「転」= てん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 移転 = いてん · 「移」= い · 「転」= てん"
+  },
+  {
+    "id": 1797126810713,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「違反」の読み方は何ですか？",
+    "question_my": "「違反」(ချိုးဖောက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いはん",
+        "romaji": "Ihan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「違反」= いはん (ချိုးဖောက်ခြင်း)။ 「違」= い · 「反」= はん。"
+      },
+      {
+        "id": 2,
+        "text": "いばん",
+        "romaji": "Iban",
+        "is_correct": false,
+        "explain_my": "❌ 「いばん」လို့ မဖတ်ပါ။ အမှန်က 「違反」= いはん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "はんい",
+        "romaji": "Han'i",
+        "is_correct": false,
+        "explain_my": "❌ 「はんい」လို့ မဖတ်ပါ။ အမှန်က 「違反」= いはん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いへん",
+        "romaji": "Ihen",
+        "is_correct": false,
+        "explain_my": "❌ 「いへん」လို့ မဖတ်ပါ။ အမှန်က 「違反」= いはん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 違反 = いはん · 「違」= い · 「反」= はん"
+  },
+  {
+    "id": 1797126810714,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「依頼」の読み方は何ですか？",
+    "question_my": "「依頼」(တောင်းဆိုအပ်နှံခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いない",
+        "romaji": "Inai",
+        "is_correct": false,
+        "explain_my": "❌ 「いない」လို့ မဖတ်ပါ။ အမှန်က 「依頼」= いらい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "いらい",
+        "romaji": "Irai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「依頼」= いらい (တောင်းဆိုအပ်နှံခြင်း)။ 「依」= い · 「頼」= らい。"
+      },
+      {
+        "id": 3,
+        "text": "らいい",
+        "romaji": "Raii",
+        "is_correct": false,
+        "explain_my": "❌ 「らいい」လို့ မဖတ်ပါ။ အမှန်က 「依頼」= いらい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いれい",
+        "romaji": "Irei",
+        "is_correct": false,
+        "explain_my": "❌ 「いれい」လို့ မဖတ်ပါ။ အမှန်က 「依頼」= いらい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 依頼 = いらい · 「依」= い · 「頼」= らい"
+  },
+  {
+    "id": 1797126810715,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「印刷」の読み方は何ですか？",
+    "question_my": "「印刷」(ပုံနှိပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いんざつ",
+        "romaji": "Inzatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「いんざつ」လို့ မဖတ်ပါ။ အမှန်က 「印刷」= いんさつ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "さついん",
+        "romaji": "Satsuin",
+        "is_correct": false,
+        "explain_my": "❌ 「さついん」လို့ မဖတ်ပါ။ အမှန်က 「印刷」= いんさつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いんさつ",
+        "romaji": "Insatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「印刷」= いんさつ (ပုံနှိပ်ခြင်း)။ 「印」= いん · 「刷」= さつ。"
+      },
+      {
+        "id": 4,
+        "text": "いんさく",
+        "romaji": "Insaku",
+        "is_correct": false,
+        "explain_my": "❌ 「いんさく」လို့ မဖတ်ပါ။ အမှန်က 「印刷」= いんさつ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 印刷 = いんさつ · 「印」= いん · 「刷」= さつ"
+  },
+  {
+    "id": 1797126810716,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「運営」の読み方は何ですか？",
+    "question_my": "「運営」(လည်ပတ်စီမံခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うんけい",
+        "romaji": "Unkei",
+        "is_correct": false,
+        "explain_my": "❌ 「うんけい」လို့ မဖတ်ပါ။ အမှန်က 「運営」= うんえい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "えいうん",
+        "romaji": "Eiun",
+        "is_correct": false,
+        "explain_my": "❌ 「えいうん」လို့ မဖတ်ပါ။ အမှန်က 「運営」= うんえい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "うんえ",
+        "romaji": "Un'e",
+        "is_correct": false,
+        "explain_my": "❌ 「うんえ」လို့ မဖတ်ပါ။ အမှန်က 「運営」= うんえい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "うんえい",
+        "romaji": "Un'ei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「運営」= うんえい (လည်ပတ်စီမံခြင်း)။ 「運」= うん · 「営」= えい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 運営 = うんえい · 「運」= うん · 「営」= えい"
+  },
+  {
+    "id": 1797126810717,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「延長」の読み方は何ですか？",
+    "question_my": "「延長」(အချိန်တိုးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えんちょう",
+        "romaji": "Enchou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「延長」= えんちょう (အချိန်တိုးခြင်း)။ 「延」= えん · 「長」= ちょう。"
+      },
+      {
+        "id": 2,
+        "text": "えんじょう",
+        "romaji": "Enjou",
+        "is_correct": false,
+        "explain_my": "❌ 「えんじょう」လို့ မဖတ်ပါ။ အမှန်က 「延長」= えんちょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ちょうえん",
+        "romaji": "Chouen",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうえん」လို့ မဖတ်ပါ။ အမှန်က 「延長」= えんちょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "えんちょ",
+        "romaji": "Encho",
+        "is_correct": false,
+        "explain_my": "❌ 「えんちょ」လို့ မဖတ်ပါ။ အမှန်က 「延長」= えんちょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 延長 = えんちょう · 「延」= えん · 「長」= ちょう"
+  },
+  {
+    "id": 1797126810718,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「演説」の読み方は何ですか？",
+    "question_my": "「演説」(မိန့်ခွန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えんせつ",
+        "romaji": "Ensetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「えんせつ」လို့ မဖတ်ပါ။ အမှန်က 「演説」= えんぜつ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "えんぜつ",
+        "romaji": "Enzetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「演説」= えんぜつ (မိန့်ခွန်း)။ 「演」= えん · 「説」= ぜつ。"
+      },
+      {
+        "id": 3,
+        "text": "ぜつえん",
+        "romaji": "Zetsuen",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜつえん」လို့ မဖတ်ပါ။ အမှန်က 「演説」= えんぜつ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "えんぜん",
+        "romaji": "Enzen",
+        "is_correct": false,
+        "explain_my": "❌ 「えんぜん」လို့ မဖတ်ပါ။ အမှန်က 「演説」= えんぜつ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 演説 = えんぜつ · 「演」= えん · 「説」= ぜつ"
+  },
+  {
+    "id": 1797126810719,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「援助」の読み方は何ですか？",
+    "question_my": "「援助」(အကူအညီ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えんしょ",
+        "romaji": "Ensho",
+        "is_correct": false,
+        "explain_my": "❌ 「えんしょ」လို့ မဖတ်ပါ။ အမှန်က 「援助」= えんじょ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じょえん",
+        "romaji": "Joen",
+        "is_correct": false,
+        "explain_my": "❌ 「じょえん」လို့ မဖတ်ပါ။ အမှန်က 「援助」= えんじょ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "えんじょ",
+        "romaji": "Enjo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「援助」= えんじょ (အကူအညီ)။ 「援」= えん · 「助」= じょ。"
+      },
+      {
+        "id": 4,
+        "text": "えんじょう",
+        "romaji": "Enjou",
+        "is_correct": false,
+        "explain_my": "❌ 「えんじょう」လို့ မဖတ်ပါ။ အမှန်က 「援助」= えんじょ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 援助 = えんじょ · 「援」= えん · 「助」= じょ"
+  }
+]
