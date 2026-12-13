@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153434947,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「属性」の読み方は何ですか？",
+    "question_my": "「属性」(ဂုဏ်သတ္တိ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そぐせい",
+        "romaji": "Sogusei",
+        "is_correct": false,
+        "explain_my": "❌ 「そぐせい」လို့ မဖတ်ပါ။ အမှန်က 「属性」= ぞくせい (「属」= ぞく · 「性」= せい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぞくせ",
+        "romaji": "Zokuse",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞくせ」လို့ မဖတ်ပါ။ အမှန်က 「属性」= ぞくせい (「属」= ぞく · 「性」= せい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぞくっせい",
+        "romaji": "Zokussei",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞくっせい」လို့ မဖတ်ပါ။ အမှန်က 「属性」= ぞくせい (「属」= ぞく · 「性」= せい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぞくせい",
+        "romaji": "Zokusei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「属性」= ぞくせい (ဂုဏ်သတ္တိ)။ 「属」= ぞく · 「性」= せい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 属性 = ぞくせい · 「属」= ぞく · 「性」= せい"
+  },
+  {
+    "id": 1797153434948,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「動向」の読み方は何ですか？",
+    "question_my": "「動向」(လှုပ်ရှားမှုအခြေအနေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "どうこう",
+        "romaji": "Doukou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「動向」= どうこう (လှုပ်ရှားမှုအခြေအနေ)။ 「動」= どう · 「向」= こう。"
+      },
+      {
+        "id": 2,
+        "text": "どうこ",
+        "romaji": "Douko",
+        "is_correct": false,
+        "explain_my": "❌ 「どうこ」လို့ မဖတ်ပါ။ အမှန်က 「動向」= どうこう (「動」= どう · 「向」= こう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "どうっこう",
+        "romaji": "Doukkou",
+        "is_correct": false,
+        "explain_my": "❌ 「どうっこう」လို့ မဖတ်ပါ။ အမှန်က 「動向」= どうこう (「動」= どう · 「向」= こう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "どうこうい",
+        "romaji": "Doukoui",
+        "is_correct": false,
+        "explain_my": "❌ 「どうこうい」လို့ မဖတ်ပါ။ အမှန်က 「動向」= どうこう (「動」= どう · 「向」= こう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 動向 = どうこう · 「動」= どう · 「向」= こう"
+  },
+  {
+    "id": 1797153434949,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「推移」の読み方は何ですか？",
+    "question_my": "「推移」(ပြောင်းလဲတိုးတက်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "すいっい",
+        "romaji": "Suiii",
+        "is_correct": false,
+        "explain_my": "❌ 「すいっい」လို့ မဖတ်ပါ။ အမှန်က 「推移」= すいい (「推」= すい · 「移」= い) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "すいい",
+        "romaji": "Suii",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「推移」= すいい (ပြောင်းလဲတိုးတက်မှု)။ 「推」= すい · 「移」= い。"
+      },
+      {
+        "id": 3,
+        "text": "すい",
+        "romaji": "Sui",
+        "is_correct": false,
+        "explain_my": "❌ 「すい」လို့ မဖတ်ပါ။ အမှန်က 「推移」= すいい (「推」= すい · 「移」= い) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "すいいう",
+        "romaji": "Suiiu",
+        "is_correct": false,
+        "explain_my": "❌ 「すいいう」လို့ မဖတ်ပါ။ အမှန်က 「推移」= すいい (「推」= すい · 「移」= い) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 推移 = すいい · 「推」= すい · 「移」= い"
+  },
+  {
+    "id": 1797153434950,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「変遷」の読み方は何ですか？",
+    "question_my": "「変遷」(ပြောင်းလဲမှုဖြစ်စဉ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へんっせん",
+        "romaji": "Henssen",
+        "is_correct": false,
+        "explain_my": "❌ 「へんっせん」လို့ မဖတ်ပါ။ အမှန်က 「変遷」= へんせん (「変」= へん · 「遷」= せん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "へんせ",
+        "romaji": "Hense",
+        "is_correct": false,
+        "explain_my": "❌ 「へんせ」လို့ မဖတ်ပါ။ အမှန်က 「変遷」= へんせん (「変」= へん · 「遷」= せん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "へんせん",
+        "romaji": "Hensen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「変遷」= へんせん (ပြောင်းလဲမှုဖြစ်စဉ်)။ 「変」= へん · 「遷」= せん。"
+      },
+      {
+        "id": 4,
+        "text": "へんせんう",
+        "romaji": "Hensen'u",
+        "is_correct": false,
+        "explain_my": "❌ 「へんせんう」လို့ မဖတ်ပါ။ အမှန်က 「変遷」= へんせん (「変」= へん · 「遷」= せん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 変遷 = へんせん · 「変」= へん · 「遷」= せん"
+  },
+  {
+    "id": 1797153434951,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「過程」の読み方は何ですか？",
+    "question_my": "「過程」(ဖြစ်စဉ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かていう",
+        "romaji": "Kateiu",
+        "is_correct": false,
+        "explain_my": "❌ 「かていう」လို့ မဖတ်ပါ။ အမှန်က 「過程」= かてい (「過」= か · 「程」= てい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ていか",
+        "romaji": "Teika",
+        "is_correct": false,
+        "explain_my": "❌ 「ていか」လို့ မဖတ်ပါ။ အမှန်က 「過程」= かてい (「過」= か · 「程」= てい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "かでい",
+        "romaji": "Kadei",
+        "is_correct": false,
+        "explain_my": "❌ 「かでい」လို့ မဖတ်ပါ။ အမှန်က 「過程」= かてい (「過」= か · 「程」= てい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かてい",
+        "romaji": "Katei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「過程」= かてい (ဖြစ်စဉ်)။ 「過」= か · 「程」= てい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 過程 = かてい · 「過」= か · 「程」= てい"
+  },
+  {
+    "id": 1797153434952,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「段階」の読み方は何ですか？",
+    "question_my": "「段階」(အဆင့်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "だんかい",
+        "romaji": "Dankai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「段階」= だんかい (အဆင့်)။ 「段」= だん · 「階」= かい。"
+      },
+      {
+        "id": 2,
+        "text": "だんかいう",
+        "romaji": "Dankaiu",
+        "is_correct": false,
+        "explain_my": "❌ 「だんかいう」လို့ မဖတ်ပါ။ အမှန်က 「段階」= だんかい (「段」= だん · 「階」= かい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "だかい",
+        "romaji": "Dakai",
+        "is_correct": false,
+        "explain_my": "❌ 「だかい」လို့ မဖတ်ပါ။ အမှန်က 「段階」= だんかい (「段」= だん · 「階」= かい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かいだん",
+        "romaji": "Kaidan",
+        "is_correct": false,
+        "explain_my": "❌ 「かいだん」လို့ မဖတ်ပါ။ အမှန်က 「段階」= だんかい (「段」= だん · 「階」= かい) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 段階 = だんかい · 「段」= だん · 「階」= かい"
+  },
+  {
+    "id": 1797153434953,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「局面」の読み方は何ですか？",
+    "question_my": "「局面」(အခြေအနေအလှည့်အပြောင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょくめ",
+        "romaji": "Kyokume",
+        "is_correct": false,
+        "explain_my": "❌ 「きょくめ」လို့ မဖတ်ပါ။ အမှန်က 「局面」= きょくめん (「局」= きょく · 「面」= めん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "きょくめん",
+        "romaji": "Kyokumen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「局面」= きょくめん (အခြေအနေအလှည့်အပြောင်း)။ 「局」= きょく · 「面」= めん。"
+      },
+      {
+        "id": 3,
+        "text": "めんきょく",
+        "romaji": "Menkyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「めんきょく」လို့ မဖတ်ပါ။ အမှန်က 「局面」= きょくめん (「局」= きょく · 「面」= めん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぎょぐめん",
+        "romaji": "Gyogumen",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎょぐめん」လို့ မဖတ်ပါ။ အမှန်က 「局面」= きょくめん (「局」= きょく · 「面」= めん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 局面 = きょくめん · 「局」= きょく · 「面」= めん"
+  },
+  {
+    "id": 1797153434954,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「事態」の読み方は何ですか？",
+    "question_my": "「事態」(အခြေအနေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "したい",
+        "romaji": "Shitai",
+        "is_correct": false,
+        "explain_my": "❌ 「したい」လို့ မဖတ်ပါ။ အမှန်က 「事態」= じたい (「事」= じ · 「態」= たい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じた",
+        "romaji": "Jita",
+        "is_correct": false,
+        "explain_my": "❌ 「じた」လို့ မဖတ်ပါ။ အမှန်က 「事態」= じたい (「事」= じ · 「態」= たい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じたい",
+        "romaji": "Jitai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「事態」= じたい (အခြေအနေ)။ 「事」= じ · 「態」= たい。"
+      },
+      {
+        "id": 4,
+        "text": "じったい",
+        "romaji": "Jittai",
+        "is_correct": false,
+        "explain_my": "❌ 「じったい」လို့ မဖတ်ပါ။ အမှန်က 「事態」= じたい (「事」= じ · 「態」= たい) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 事態 = じたい · 「事」= じ · 「態」= たい"
+  },
+  {
+    "id": 1797153434955,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「様相」の読み方は何ですか？",
+    "question_my": "「様相」(အသွင်အပြင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ようそ",
+        "romaji": "Youso",
+        "is_correct": false,
+        "explain_my": "❌ 「ようそ」လို့ မဖတ်ပါ။ အမှန်က 「様相」= ようそう (「様」= よう · 「相」= そう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ようっそう",
+        "romaji": "Youssou",
+        "is_correct": false,
+        "explain_my": "❌ 「ようっそう」လို့ မဖတ်ပါ။ အမှန်က 「様相」= ようそう (「様」= よう · 「相」= そう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ようそうい",
+        "romaji": "Yousoui",
+        "is_correct": false,
+        "explain_my": "❌ 「ようそうい」လို့ မဖတ်ပါ။ အမှန်က 「様相」= ようそう (「様」= よう · 「相」= そう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ようそう",
+        "romaji": "Yousou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「様相」= ようそう (အသွင်အပြင်)။ 「様」= よう · 「相」= そう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 様相 = ようそう · 「様」= よう · 「相」= そう"
+  },
+  {
+    "id": 1797153434956,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「機能」の読み方は何ですか？",
+    "question_my": "「機能」(လုပ်ဆောင်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きのう",
+        "romaji": "Kinou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「機能」= きのう (လုပ်ဆောင်ချက်)။ 「機」= き · 「能」= のう。"
+      },
+      {
+        "id": 2,
+        "text": "きっのう",
+        "romaji": "Kinnou",
+        "is_correct": false,
+        "explain_my": "❌ 「きっのう」လို့ မဖတ်ပါ။ အမှန်က 「機能」= きのう (「機」= き · 「能」= のう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "きの",
+        "romaji": "Kino",
+        "is_correct": false,
+        "explain_my": "❌ 「きの」လို့ မဖတ်ပါ။ အမှန်က 「機能」= きのう (「機」= き · 「能」= のう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きのうい",
+        "romaji": "Kinoui",
+        "is_correct": false,
+        "explain_my": "❌ 「きのうい」လို့ မဖတ်ပါ။ အမှန်က 「機能」= きのう (「機」= き · 「能」= のう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 機能 = きのう · 「機」= き · 「能」= のう"
+  },
+  {
+    "id": 1797153434957,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「目的」の読み方は何ですか？",
+    "question_my": "「目的」(ရည်ရွယ်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "もくて",
+        "romaji": "Mokute",
+        "is_correct": false,
+        "explain_my": "❌ 「もくて」လို့ မဖတ်ပါ။ အမှန်က 「目的」= もくてき (「目」= もく · 「的」= てき) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "もくてき",
+        "romaji": "Mokuteki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「目的」= もくてき (ရည်ရွယ်ချက်)။ 「目」= もく · 「的」= てき。"
+      },
+      {
+        "id": 3,
+        "text": "もくてきう",
+        "romaji": "Mokutekiu",
+        "is_correct": false,
+        "explain_my": "❌ 「もくてきう」လို့ မဖတ်ပါ။ အမှန်က 「目的」= もくてき (「目」= もく · 「的」= てき) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "てきもく",
+        "romaji": "Tekimoku",
+        "is_correct": false,
+        "explain_my": "❌ 「てきもく」လို့ မဖတ်ပါ။ အမှန်က 「目的」= もくてき (「目」= もく · 「的」= てき) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 目的 = もくてき · 「目」= もく · 「的」= てき"
+  }
+]
