@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126867289,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「通知」の読み方は何ですか？",
+    "question_my": "「通知」(အသိပေးချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "つち",
+        "romaji": "Tsuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「つち」လို့ မဖတ်ပါ။ အမှန်က 「通知」= つうち ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ちつう",
+        "romaji": "Chitsuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちつう」လို့ မဖတ်ပါ။ အမှန်က 「通知」= つうち ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "つうじ",
+        "romaji": "Tsuuji",
+        "is_correct": false,
+        "explain_my": "❌ 「つうじ」လို့ မဖတ်ပါ။ အမှန်က 「通知」= つうち ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "つうち",
+        "romaji": "Tsuuchi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「通知」= つうち (အသိပေးချက်)။ 「通」= つう · 「知」= ち。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 通知 = つうち · 「通」= つう · 「知」= ち"
+  },
+  {
+    "id": 1797126867290,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「適切」の読み方は何ですか？",
+    "question_my": "「適切」(သင့်လျော်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てきせつ",
+        "romaji": "Tekisetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「適切」= てきせつ (သင့်လျော်သော)။ 「適」= てき · 「切」= せつ。"
+      },
+      {
+        "id": 2,
+        "text": "てきぜつ",
+        "romaji": "Tekizetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「てきぜつ」လို့ မဖတ်ပါ။ အမှန်က 「適切」= てきせつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "せつてき",
+        "romaji": "Setsuteki",
+        "is_correct": false,
+        "explain_my": "❌ 「せつてき」လို့ မဖတ်ပါ။ အမှန်က 「適切」= てきせつ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "てきせ",
+        "romaji": "Tekise",
+        "is_correct": false,
+        "explain_my": "❌ 「てきせ」လို့ မဖတ်ပါ။ အမှန်က 「適切」= てきせつ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 適切 = てきせつ · 「適」= てき · 「切」= せつ"
+  },
+  {
+    "id": 1797126867291,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「展開」の読み方は何ですか？",
+    "question_my": "「展開」(ဖြန့်ကျက်/ဖွံ့ဖြိုးလာခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てんがい",
+        "romaji": "Tengai",
+        "is_correct": false,
+        "explain_my": "❌ 「てんがい」လို့ မဖတ်ပါ။ အမှန်က 「展開」= てんかい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "てんかい",
+        "romaji": "Tenkai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「展開」= てんかい (ဖြန့်ကျက်/ဖွံ့ဖြိုးလာခြင်း)။ 「展」= てん · 「開」= かい。"
+      },
+      {
+        "id": 3,
+        "text": "かいてん",
+        "romaji": "Kaiten",
+        "is_correct": false,
+        "explain_my": "❌ 「かいてん」လို့ မဖတ်ပါ။ အမှန်က 「展開」= てんかい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "てんか",
+        "romaji": "Tenka",
+        "is_correct": false,
+        "explain_my": "❌ 「てんか」လို့ မဖတ်ပါ။ အမှန်က 「展開」= てんかい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 展開 = てんかい · 「展」= てん · 「開」= かい"
+  },
+  {
+    "id": 1797126867292,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「投資」の読み方は何ですか？",
+    "question_my": "「投資」(ရင်းနှီးမြှုပ်နှံမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とし",
+        "romaji": "Toshi",
+        "is_correct": false,
+        "explain_my": "❌ 「とし」လို့ မဖတ်ပါ။ အမှန်က 「投資」= とうし ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しとう",
+        "romaji": "Shitou",
+        "is_correct": false,
+        "explain_my": "❌ 「しとう」လို့ မဖတ်ပါ။ အမှန်က 「投資」= とうし ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "とうし",
+        "romaji": "Toushi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「投資」= とうし (ရင်းနှီးမြှုပ်နှံမှု)။ 「投」= とう · 「資」= し。"
+      },
+      {
+        "id": 4,
+        "text": "とうじ",
+        "romaji": "Touji",
+        "is_correct": false,
+        "explain_my": "❌ 「とうじ」လို့ မဖတ်ပါ။ အမှန်က 「投資」= とうし ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 投資 = とうし · 「投」= とう · 「資」= し"
+  },
+  {
+    "id": 1797126867293,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「登録」の読み方は何ですか？",
+    "question_my": "「登録」(မှတ်ပုံတင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とうろ",
+        "romaji": "Touro",
+        "is_correct": false,
+        "explain_my": "❌ 「とうろ」လို့ မဖတ်ပါ။ အမှန်က 「登録」= とうろく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ろくとう",
+        "romaji": "Rokutou",
+        "is_correct": false,
+        "explain_my": "❌ 「ろくとう」လို့ မဖတ်ပါ။ အမှန်က 「登録」= とうろく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "とうらく",
+        "romaji": "Touraku",
+        "is_correct": false,
+        "explain_my": "❌ 「とうらく」လို့ မဖတ်ပါ။ အမှန်က 「登録」= とうろく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "とうろく",
+        "romaji": "Touroku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「登録」= とうろく (မှတ်ပုံတင်ခြင်း)။ 「登」= とう · 「録」= ろく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 登録 = とうろく · 「登」= とう · 「録」= ろく"
+  },
+  {
+    "id": 1797126867294,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「独立」の読み方は何ですか？",
+    "question_my": "「独立」(လွတ်လပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "どくりつ",
+        "romaji": "Dokuritsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「独立」= どくりつ (လွတ်လပ်ခြင်း)။ 「独」= どく · 「立」= りつ。"
+      },
+      {
+        "id": 2,
+        "text": "どくり",
+        "romaji": "Dokuri",
+        "is_correct": false,
+        "explain_my": "❌ 「どくり」လို့ မဖတ်ပါ။ အမှန်က 「独立」= どくりつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "りつどく",
+        "romaji": "Ritsudoku",
+        "is_correct": false,
+        "explain_my": "❌ 「りつどく」လို့ မဖတ်ပါ။ အမှန်က 「独立」= どくりつ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "どくれつ",
+        "romaji": "Dokuretsu",
+        "is_correct": false,
+        "explain_my": "❌ 「どくれつ」လို့ မဖတ်ပါ။ အမှန်က 「独立」= どくりつ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 独立 = どくりつ · 「独」= どく · 「立」= りつ"
+  },
+  {
+    "id": 1797126867295,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「内容」の読み方は何ですか？",
+    "question_my": "「内容」(အကြောင်းအရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ないよ",
+        "romaji": "Naiyo",
+        "is_correct": false,
+        "explain_my": "❌ 「ないよ」လို့ မဖတ်ပါ။ အမှန်က 「内容」= ないよう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ないよう",
+        "romaji": "Naiyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「内容」= ないよう (အကြောင်းအရာ)။ 「内」= ない · 「容」= よう。"
+      },
+      {
+        "id": 3,
+        "text": "ようない",
+        "romaji": "Younai",
+        "is_correct": false,
+        "explain_my": "❌ 「ようない」လို့ မဖတ်ပါ။ အမှန်က 「内容」= ないよう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ないゆう",
+        "romaji": "Naiyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ないゆう」လို့ မဖတ်ပါ။ အမှန်က 「内容」= ないよう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 内容 = ないよう · 「内」= ない · 「容」= よう"
+  },
+  {
+    "id": 1797126867296,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「熱心」の読み方は何ですか？",
+    "question_my": "「熱心」(စိတ်အားထက်သန်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ねつしん",
+        "romaji": "Netsushin",
+        "is_correct": false,
+        "explain_my": "❌ 「ねつしん」လို့ မဖတ်ပါ။ အမှန်က 「熱心」= ねっしん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しんねっ",
+        "romaji": "Shinne",
+        "is_correct": false,
+        "explain_my": "❌ 「しんねっ」လို့ မဖတ်ပါ။ အမှန်က 「熱心」= ねっしん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ねっしん",
+        "romaji": "Nesshin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「熱心」= ねっしん (စိတ်အားထက်သန်သော)။ 「熱」= ねっ · 「心」= しん。"
+      },
+      {
+        "id": 4,
+        "text": "ねっじん",
+        "romaji": "Nejjin",
+        "is_correct": false,
+        "explain_my": "❌ 「ねっじん」လို့ မဖတ်ပါ။ အမှန်က 「熱心」= ねっしん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 熱心 = ねっしん · 「熱」= ねっ · 「心」= しん"
+  },
+  {
+    "id": 1797126867297,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「派手」の読み方は何ですか？",
+    "question_my": "「派手」(ထင်ရှားတောက်ပသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はて",
+        "romaji": "Hate",
+        "is_correct": false,
+        "explain_my": "❌ 「はて」လို့ မဖတ်ပါ။ အမှန်က 「派手」= はで ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "では",
+        "romaji": "Deha",
+        "is_correct": false,
+        "explain_my": "❌ 「では」လို့ မဖတ်ပါ။ အမှန်က 「派手」= はで ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "はでい",
+        "romaji": "Hadei",
+        "is_correct": false,
+        "explain_my": "❌ 「はでい」လို့ မဖတ်ပါ။ အမှန်က 「派手」= はで ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "はで",
+        "romaji": "Hade",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「派手」= はで (ထင်ရှားတောက်ပသော)။ 「派」= は · 「手」= で。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 派手 = はで · 「派」= は · 「手」= で"
+  },
+  {
+    "id": 1797126867298,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「範囲」の読み方は何ですか？",
+    "question_my": "「範囲」(အတိုင်းအတာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はんい",
+        "romaji": "Han'i",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「範囲」= はんい (အတိုင်းအတာ)။ 「範」= はん · 「囲」= い。"
+      },
+      {
+        "id": 2,
+        "text": "はんえ",
+        "romaji": "Han'e",
+        "is_correct": false,
+        "explain_my": "❌ 「はんえ」လို့ မဖတ်ပါ။ အမှန်က 「範囲」= はんい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いはん",
+        "romaji": "Ihan",
+        "is_correct": false,
+        "explain_my": "❌ 「いはん」လို့ မဖတ်ပါ။ အမှန်က 「範囲」= はんい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "はんに",
+        "romaji": "Hanni",
+        "is_correct": false,
+        "explain_my": "❌ 「はんに」လို့ မဖတ်ပါ။ အမှန်က 「範囲」= はんい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 範囲 = はんい · 「範」= はん · 「囲」= い"
+  },
+  {
+    "id": 1797126867299,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「比較」の読み方は何ですか？",
+    "question_my": "「比較」(နှိုင်းယှဉ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひがく",
+        "romaji": "Higaku",
+        "is_correct": false,
+        "explain_my": "❌ 「ひがく」လို့ မဖတ်ပါ။ အမှန်က 「比較」= ひかく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ひかく",
+        "romaji": "Hikaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「比較」= ひかく (နှိုင်းယှဉ်ခြင်း)။ 「比」= ひ · 「較」= かく。"
+      },
+      {
+        "id": 3,
+        "text": "かくひ",
+        "romaji": "Kakuhi",
+        "is_correct": false,
+        "explain_my": "❌ 「かくひ」လို့ မဖတ်ပါ။ အမှန်က 「比較」= ひかく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ひかん",
+        "romaji": "Hikan",
+        "is_correct": false,
+        "explain_my": "❌ 「ひかん」လို့ မဖတ်ပါ။ အမှန်က 「比較」= ひかく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 比較 = ひかく · 「比」= ひ · 「較」= かく"
+  }
+]
