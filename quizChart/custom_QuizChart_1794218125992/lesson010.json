@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126925774,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「交流」の読み方は何ですか？",
+    "question_my": "「交流」(ဖလှယ်ဆက်ဆံမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうりゅ",
+        "romaji": "Kouryu",
+        "is_correct": false,
+        "explain_my": "❌ 「こうりゅ」လို့ မဖတ်ပါ။ အမှန်က 「交流」= こうりゅう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "りゅうこう",
+        "romaji": "Ryuukou",
+        "is_correct": false,
+        "explain_my": "❌ 「りゅうこう」လို့ မဖတ်ပါ။ အမှန်က 「交流」= こうりゅう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こうりゅう",
+        "romaji": "Kouryuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「交流」= こうりゅう (ဖလှယ်ဆက်ဆံမှု)။ 「交」= こう · 「流」= りゅう。"
+      },
+      {
+        "id": 4,
+        "text": "こうるう",
+        "romaji": "Kouruu",
+        "is_correct": false,
+        "explain_my": "❌ 「こうるう」လို့ မဖတ်ပါ။ အမှန်က 「交流」= こうりゅう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 交流 = こうりゅう · 「交」= こう · 「流」= りゅう"
+  },
+  {
+    "id": 1797126925775,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「参加」の読み方は何ですか？",
+    "question_my": "「参加」(ပါဝင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ざんか",
+        "romaji": "Zanka",
+        "is_correct": false,
+        "explain_my": "❌ 「ざんか」လို့ မဖတ်ပါ။ အမှန်က 「参加」= さんか ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かさん",
+        "romaji": "Kasan",
+        "is_correct": false,
+        "explain_my": "❌ 「かさん」လို့ မဖတ်ပါ။ အမှန်က 「参加」= さんか ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "さんけ",
+        "romaji": "Sanke",
+        "is_correct": false,
+        "explain_my": "❌ 「さんけ」လို့ မဖတ်ပါ။ အမှန်က 「参加」= さんか ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "さんか",
+        "romaji": "Sanka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「参加」= さんか (ပါဝင်ခြင်း)။ 「参」= さん · 「加」= か。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 参加 = さんか · 「参」= さん · 「加」= か"
+  },
+  {
+    "id": 1797126925776,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「産業」の読み方は何ですか？",
+    "question_my": "「産業」(စက်မှုလုပ်ငန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さんぎょう",
+        "romaji": "Sangyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「産業」= さんぎょう (စက်မှုလုပ်ငန်း)။ 「産」= さん · 「業」= ぎょう。"
+      },
+      {
+        "id": 2,
+        "text": "さんきょう",
+        "romaji": "Sankyou",
+        "is_correct": false,
+        "explain_my": "❌ 「さんきょう」လို့ မဖတ်ပါ။ အမှန်က 「産業」= さんぎょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぎょうさん",
+        "romaji": "Gyousan",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎょうさん」လို့ မဖတ်ပါ။ အမှန်က 「産業」= さんぎょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "さんぎょ",
+        "romaji": "Sangyo",
+        "is_correct": false,
+        "explain_my": "❌ 「さんぎょ」လို့ မဖတ်ပါ။ အမှန်က 「産業」= さんぎょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 産業 = さんぎょう · 「産」= さん · 「業」= ぎょう"
+  },
+  {
+    "id": 1797126925777,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「自信」の読み方は何ですか？",
+    "question_my": "「自信」(မိမိကိုယ်ကို ယုံကြည်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ししん",
+        "romaji": "Shishin",
+        "is_correct": false,
+        "explain_my": "❌ 「ししん」လို့ မဖတ်ပါ။ အမှန်က 「自信」= じしん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じしん",
+        "romaji": "Jishin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「自信」= じしん (မိမိကိုယ်ကို ယုံကြည်မှု)။ 「自」= じ · 「信」= しん。"
+      },
+      {
+        "id": 3,
+        "text": "しんじ",
+        "romaji": "Shinji",
+        "is_correct": false,
+        "explain_my": "❌ 「しんじ」လို့ မဖတ်ပါ။ အမှန်က 「自信」= じしん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じじん",
+        "romaji": "Jijin",
+        "is_correct": false,
+        "explain_my": "❌ 「じじん」လို့ မဖတ်ပါ။ အမှန်က 「自信」= じしん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 自信 = じしん · 「自」= じ · 「信」= しん"
+  },
+  {
+    "id": 1797126925778,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「失敗」の読み方は何ですか？",
+    "question_my": "「失敗」(ကျရှုံးမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しつぱい",
+        "romaji": "Shitsupai",
+        "is_correct": false,
+        "explain_my": "❌ 「しつぱい」လို့ မဖတ်ပါ။ အမှန်က 「失敗」= しっぱい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぱいしっ",
+        "romaji": "Paishi",
+        "is_correct": false,
+        "explain_my": "❌ 「ぱいしっ」လို့ မဖတ်ပါ။ အမှန်က 「失敗」= しっぱい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しっぱい",
+        "romaji": "Shippai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「失敗」= しっぱい (ကျရှုံးမှု)။ 「失」= しっ · 「敗」= ぱい。"
+      },
+      {
+        "id": 4,
+        "text": "しっぱ",
+        "romaji": "Shippa",
+        "is_correct": false,
+        "explain_my": "❌ 「しっぱ」လို့ မဖတ်ပါ။ အမှန်က 「失敗」= しっぱい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 失敗 = しっぱい · 「失」= しっ · 「敗」= ぱい"
+  },
+  {
+    "id": 1797126925779,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「準備」の読み方は何ですか？",
+    "question_my": "「準備」(ပြင်ဆင်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅんぴ",
+        "romaji": "Junpi",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅんぴ」လို့ မဖတ်ပါ။ အမှန်က 「準備」= じゅんび ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "びじゅん",
+        "romaji": "Bijun",
+        "is_correct": false,
+        "explain_my": "❌ 「びじゅん」လို့ မဖတ်ပါ။ အမှန်က 「準備」= じゅんび ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅんひ",
+        "romaji": "Junhi",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅんひ」လို့ မဖတ်ပါ။ အမှန်က 「準備」= じゅんび ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じゅんび",
+        "romaji": "Junbi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「準備」= じゅんび (ပြင်ဆင်မှု)။ 「準」= じゅん · 「備」= び。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 準備 = じゅんび · 「準」= じゅん · 「備」= び"
+  },
+  {
+    "id": 1797126925780,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「紹介」の読み方は何ですか？",
+    "question_my": "「紹介」(မိတ်ဆက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうかい",
+        "romaji": "Shoukai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「紹介」= しょうかい (မိတ်ဆက်ခြင်း)။ 「紹」= しょう · 「介」= かい。"
+      },
+      {
+        "id": 2,
+        "text": "しょうがい",
+        "romaji": "Shougai",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうがい」လို့ မဖတ်ပါ။ အမှန်က 「紹介」= しょうかい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "かいしょう",
+        "romaji": "Kaishou",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしょう」လို့ မဖတ်ပါ။ အမှန်က 「紹介」= しょうかい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうか",
+        "romaji": "Shouka",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうか」လို့ မဖတ်ပါ။ အမှန်က 「紹介」= しょうかい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 紹介 = しょうかい · 「紹」= しょう · 「介」= かい"
+  },
+  {
+    "id": 1797126925781,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「将来」の読み方は何ですか？",
+    "question_my": "「将来」(အနာဂတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうない",
+        "romaji": "Shounai",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうない」လို့ မဖတ်ပါ။ အမှန်က 「将来」= しょうらい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しょうらい",
+        "romaji": "Shourai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「将来」= しょうらい (အနာဂတ်)။ 「将」= しょう · 「来」= らい。"
+      },
+      {
+        "id": 3,
+        "text": "らいしょう",
+        "romaji": "Raishou",
+        "is_correct": false,
+        "explain_my": "❌ 「らいしょう」လို့ မဖတ်ပါ။ အမှန်က 「将来」= しょうらい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうれい",
+        "romaji": "Shourei",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうれい」လို့ မဖတ်ပါ။ အမှန်က 「将来」= しょうらい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 将来 = しょうらい · 「将」= しょう · 「来」= らい"
+  },
+  {
+    "id": 1797126925782,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「商品」の読み方は何ですか？",
+    "question_my": "「商品」(ကုန်ပစ္စည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうびん",
+        "romaji": "Shoubin",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうびん」လို့ မဖတ်ပါ။ အမှန်က 「商品」= しょうひん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ひんしょう",
+        "romaji": "Hinshou",
+        "is_correct": false,
+        "explain_my": "❌ 「ひんしょう」လို့ မဖတ်ပါ။ အမှန်က 「商品」= しょうひん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しょうひん",
+        "romaji": "Shouhin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「商品」= しょうひん (ကုန်ပစ္စည်း)။ 「商」= しょう · 「品」= ひん。"
+      },
+      {
+        "id": 4,
+        "text": "しょうひ",
+        "romaji": "Shouhi",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうひ」လို့ မဖတ်ပါ။ အမှန်က 「商品」= しょうひん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 商品 = しょうひん · 「商」= しょう · 「品」= ひん"
+  },
+  {
+    "id": 1797126925783,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「人口」の読み方は何ですか？",
+    "question_my": "「人口」(လူဦးရေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じんごう",
+        "romaji": "Jingou",
+        "is_correct": false,
+        "explain_my": "❌ 「じんごう」လို့ မဖတ်ပါ။ အမှန်က 「人口」= じんこう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "こうじん",
+        "romaji": "Koujin",
+        "is_correct": false,
+        "explain_my": "❌ 「こうじん」လို့ မဖတ်ပါ။ အမှန်က 「人口」= じんこう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じんこ",
+        "romaji": "Jinko",
+        "is_correct": false,
+        "explain_my": "❌ 「じんこ」လို့ မဖတ်ပါ။ အမှန်က 「人口」= じんこう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じんこう",
+        "romaji": "Jinkou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「人口」= じんこう (လူဦးရေ)။ 「人」= じん · 「口」= こう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 人口 = じんこう · 「人」= じん · 「口」= こう"
+  },
+  {
+    "id": 1797126925784,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「政治」の読み方は何ですか？",
+    "question_my": "「政治」(နိုင်ငံရေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せいじ",
+        "romaji": "Seiji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「政治」= せいじ (နိုင်ငံရေး)။ 「政」= せい · 「治」= じ。"
+      },
+      {
+        "id": 2,
+        "text": "せいし",
+        "romaji": "Seishi",
+        "is_correct": false,
+        "explain_my": "❌ 「せいし」လို့ မဖတ်ပါ။ အမှန်က 「政治」= せいじ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じせい",
+        "romaji": "Jisei",
+        "is_correct": false,
+        "explain_my": "❌ 「じせい」လို့ မဖတ်ပါ။ အမှန်က 「政治」= せいじ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "せいち",
+        "romaji": "Seichi",
+        "is_correct": false,
+        "explain_my": "❌ 「せいち」လို့ မဖတ်ပါ။ အမှန်က 「政治」= せいじ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 政治 = せいじ · 「政」= せい · 「治」= じ"
+  }
+]
