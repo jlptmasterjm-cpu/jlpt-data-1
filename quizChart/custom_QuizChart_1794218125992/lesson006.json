@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126848709,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「渋滞」の読み方は何ですか？",
+    "question_my": "「渋滞」(ယာဉ်ကြောပိတ်ဆို့မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じゅうだい",
+        "romaji": "Juudai",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうだい」လို့ မဖတ်ပါ။ အမှန်က 「渋滞」= じゅうたい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "たいじゅう",
+        "romaji": "Taijuu",
+        "is_correct": false,
+        "explain_my": "❌ 「たいじゅう」လို့ မဖတ်ပါ။ အမှန်က 「渋滞」= じゅうたい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅうたい",
+        "romaji": "Juutai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「渋滞」= じゅうたい (ယာဉ်ကြောပိတ်ဆို့မှု)။ 「渋」= じゅう · 「滞」= たい。"
+      },
+      {
+        "id": 4,
+        "text": "じゅうた",
+        "romaji": "Juuta",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうた」လို့ မဖတ်ပါ။ အမှန်က 「渋滞」= じゅうたい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 渋滞 = じゅうたい · 「渋」= じゅう · 「滞」= たい"
+  },
+  {
+    "id": 1797126848710,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「状況」の読み方は何ですか？",
+    "question_my": "「状況」(အခြေအနေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じょうけい",
+        "romaji": "Joukei",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうけい」လို့ မဖတ်ပါ။ အမှန်က 「状況」= じょうきょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "きょうじょう",
+        "romaji": "Kyoujou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうじょう」လို့ မဖတ်ပါ။ အမှန်က 「状況」= じょうきょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じょうきょ",
+        "romaji": "Joukyo",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうきょ」လို့ မဖတ်ပါ။ အမှန်က 「状況」= じょうきょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じょうきょう",
+        "romaji": "Joukyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「状況」= じょうきょう (အခြေအနေ)။ 「状」= じょう · 「況」= きょう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 状況 = じょうきょう · 「状」= じょう · 「況」= きょう"
+  },
+  {
+    "id": 1797126848711,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「承認」の読み方は何ですか？",
+    "question_my": "「承認」(အတည်ပြုချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうにん",
+        "romaji": "Shounin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「承認」= しょうにん (အတည်ပြုချက်)။ 「承」= しょう · 「認」= にん。"
+      },
+      {
+        "id": 2,
+        "text": "しょうじん",
+        "romaji": "Shoujin",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうじん」လို့ မဖတ်ပါ။ အမှန်က 「承認」= しょうにん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "にんしょう",
+        "romaji": "Ninshou",
+        "is_correct": false,
+        "explain_my": "❌ 「にんしょう」လို့ မဖတ်ပါ။ အမှန်က 「承認」= しょうにん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうに",
+        "romaji": "Shouni",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうに」လို့ မဖတ်ပါ။ အမှန်က 「承認」= しょうにん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 承認 = しょうにん · 「承」= しょう · 「認」= にん"
+  },
+  {
+    "id": 1797126848712,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「処理」の読み方は何ですか？",
+    "question_my": "「処理」(ကိုင်တွယ်ဆောင်ရွက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じょり",
+        "romaji": "Jori",
+        "is_correct": false,
+        "explain_my": "❌ 「じょり」လို့ မဖတ်ပါ။ အမှန်က 「処理」= しょり ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しょり",
+        "romaji": "Shori",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「処理」= しょり (ကိုင်တွယ်ဆောင်ရွက်ခြင်း)။ 「処」= しょ · 「理」= り。"
+      },
+      {
+        "id": 3,
+        "text": "りしょ",
+        "romaji": "Risho",
+        "is_correct": false,
+        "explain_my": "❌ 「りしょ」လို့ မဖတ်ပါ။ အမှန်က 「処理」= しょり ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょれい",
+        "romaji": "Shorei",
+        "is_correct": false,
+        "explain_my": "❌ 「しょれい」လို့ မဖတ်ပါ။ အမှန်က 「処理」= しょり ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 処理 = しょり · 「処」= しょ · 「理」= り"
+  },
+  {
+    "id": 1797126848713,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「申請」の読み方は何ですか？",
+    "question_my": "「申請」(လျှောက်ထားချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんせ",
+        "romaji": "Shinse",
+        "is_correct": false,
+        "explain_my": "❌ 「しんせ」လို့ မဖတ်ပါ။ အမှန်က 「申請」= しんせい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "せいしん",
+        "romaji": "Seishin",
+        "is_correct": false,
+        "explain_my": "❌ 「せいしん」လို့ မဖတ်ပါ။ အမှန်က 「申請」= しんせい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しんせい",
+        "romaji": "Shinsei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「申請」= しんせい (လျှောက်ထားချက်)။ 「申」= しん · 「請」= せい。"
+      },
+      {
+        "id": 4,
+        "text": "しんぜい",
+        "romaji": "Shinzei",
+        "is_correct": false,
+        "explain_my": "❌ 「しんぜい」လို့ မဖတ်ပါ။ အမှန်က 「申請」= しんせい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 申請 = しんせい · 「申」= しん · 「請」= せい"
+  },
+  {
+    "id": 1797126848714,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「推測」の読み方は何ですか？",
+    "question_my": "「推測」(ခန့်မှန်းချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "すいぞく",
+        "romaji": "Suizoku",
+        "is_correct": false,
+        "explain_my": "❌ 「すいぞく」လို့ မဖတ်ပါ။ အမှန်က 「推測」= すいそく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "そくすい",
+        "romaji": "Sokusui",
+        "is_correct": false,
+        "explain_my": "❌ 「そくすい」လို့ မဖတ်ပါ။ အမှန်က 「推測」= すいそく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "すいそ",
+        "romaji": "Suiso",
+        "is_correct": false,
+        "explain_my": "❌ 「すいそ」လို့ မဖတ်ပါ။ အမှန်က 「推測」= すいそく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "すいそく",
+        "romaji": "Suisoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「推測」= すいそく (ခန့်မှန်းချက်)။ 「推」= すい · 「測」= そく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 推測 = すいそく · 「推」= すい · 「測」= そく"
+  },
+  {
+    "id": 1797126848715,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「制限」の読み方は何ですか？",
+    "question_my": "「制限」(ကန့်သတ်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せいげん",
+        "romaji": "Seigen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「制限」= せいげん (ကန့်သတ်ချက်)။ 「制」= せい · 「限」= げん。"
+      },
+      {
+        "id": 2,
+        "text": "せいけん",
+        "romaji": "Seiken",
+        "is_correct": false,
+        "explain_my": "❌ 「せいけん」လို့ မဖတ်ပါ။ အမှန်က 「制限」= せいげん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "げんせい",
+        "romaji": "Gensei",
+        "is_correct": false,
+        "explain_my": "❌ 「げんせい」လို့ မဖတ်ပါ။ အမှန်က 「制限」= せいげん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "せいげ",
+        "romaji": "Seige",
+        "is_correct": false,
+        "explain_my": "❌ 「せいげ」လို့ မဖတ်ပါ။ အမှန်က 「制限」= せいげん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 制限 = せいげん · 「制」= せい · 「限」= げん"
+  },
+  {
+    "id": 1797126848716,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「責任」の読み方は何ですか？",
+    "question_my": "「責任」(တာဝန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せきじん",
+        "romaji": "Sekijin",
+        "is_correct": false,
+        "explain_my": "❌ 「せきじん」လို့ မဖတ်ပါ။ အမှန်က 「責任」= せきにん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "せきにん",
+        "romaji": "Sekinin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「責任」= せきにん (တာဝန်)။ 「責」= せき · 「任」= にん。"
+      },
+      {
+        "id": 3,
+        "text": "にんせき",
+        "romaji": "Ninseki",
+        "is_correct": false,
+        "explain_my": "❌ 「にんせき」လို့ မဖတ်ပါ။ အမှန်က 「責任」= せきにん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "せきに",
+        "romaji": "Sekini",
+        "is_correct": false,
+        "explain_my": "❌ 「せきに」လို့ မဖတ်ပါ။ အမှန်က 「責任」= せきにん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 責任 = せきにん · 「責」= せき · 「任」= にん"
+  },
+  {
+    "id": 1797126848717,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「選択」の読み方は何ですか？",
+    "question_my": "「選択」(ရွေးချယ်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せんた",
+        "romaji": "Senta",
+        "is_correct": false,
+        "explain_my": "❌ 「せんた」လို့ မဖတ်ပါ။ အမှန်က 「選択」= せんたく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "たくせん",
+        "romaji": "Takusen",
+        "is_correct": false,
+        "explain_my": "❌ 「たくせん」လို့ မဖတ်ပါ။ အမှန်က 「選択」= せんたく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "せんたく",
+        "romaji": "Sentaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「選択」= せんたく (ရွေးချယ်မှု)။ 「選」= せん · 「択」= たく。"
+      },
+      {
+        "id": 4,
+        "text": "せんだく",
+        "romaji": "Sendaku",
+        "is_correct": false,
+        "explain_my": "❌ 「せんだく」လို့ မဖတ်ပါ။ အမှန်က 「選択」= せんたく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 選択 = せんたく · 「選」= せん · 「択」= たく"
+  },
+  {
+    "id": 1797126848718,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「操作」の読み方は何ですか？",
+    "question_my": "「操作」(လည်ပတ်အသုံးပြုခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そうざ",
+        "romaji": "Souza",
+        "is_correct": false,
+        "explain_my": "❌ 「そうざ」လို့ မဖတ်ပါ။ အမှန်က 「操作」= そうさ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "さそう",
+        "romaji": "Sasou",
+        "is_correct": false,
+        "explain_my": "❌ 「さそう」လို့ မဖတ်ပါ။ အမှန်က 「操作」= そうさ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "そうし",
+        "romaji": "Soushi",
+        "is_correct": false,
+        "explain_my": "❌ 「そうし」လို့ မဖတ်ပါ။ အမှန်က 「操作」= そうさ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "そうさ",
+        "romaji": "Sousa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「操作」= そうさ (လည်ပတ်အသုံးပြုခြင်း)။ 「操」= そう · 「作」= さ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 操作 = そうさ · 「操」= そう · 「作」= さ"
+  },
+  {
+    "id": 1797126848719,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「存在」の読み方は何ですか？",
+    "question_my": "「存在」(တည်ရှိမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そんざい",
+        "romaji": "Sonzai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「存在」= そんざい (တည်ရှိမှု)။ 「存」= そん · 「在」= ざい。"
+      },
+      {
+        "id": 2,
+        "text": "そんさい",
+        "romaji": "Sonsai",
+        "is_correct": false,
+        "explain_my": "❌ 「そんさい」လို့ မဖတ်ပါ။ အမှန်က 「存在」= そんざい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ざいそん",
+        "romaji": "Zaison",
+        "is_correct": false,
+        "explain_my": "❌ 「ざいそん」လို့ မဖတ်ပါ။ အမှန်က 「存在」= そんざい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "そんざ",
+        "romaji": "Sonza",
+        "is_correct": false,
+        "explain_my": "❌ 「そんざ」လို့ မဖတ်ပါ။ အမှန်က 「存在」= そんざい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 存在 = そんざい · 「存」= そん · 「在」= ざい"
+  }
+]
