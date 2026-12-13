@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153376166,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「予算」の読み方は何ですか？",
+    "question_my": "「予算」(ဘတ်ဂျက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "よさんう",
+        "romaji": "Yosan'u",
+        "is_correct": false,
+        "explain_my": "❌ 「よさんう」လို့ မဖတ်ပါ။ အမှန်က 「予算」= よさん (「予」= よ · 「算」= さん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "よさ",
+        "romaji": "Yosa",
+        "is_correct": false,
+        "explain_my": "❌ 「よさ」လို့ မဖတ်ပါ။ အမှန်က 「予算」= よさん (「予」= よ · 「算」= さん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "よさん",
+        "romaji": "Yosan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「予算」= よさん (ဘတ်ဂျက်)။ 「予」= よ · 「算」= さん。"
+      },
+      {
+        "id": 4,
+        "text": "さんよ",
+        "romaji": "San'yo",
+        "is_correct": false,
+        "explain_my": "❌ 「さんよ」လို့ မဖတ်ပါ။ အမှန်က 「予算」= よさん (「予」= よ · 「算」= さん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 予算 = よさん · 「予」= よ · 「算」= さん"
+  },
+  {
+    "id": 1797153376167,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「財政」の読み方は何ですか？",
+    "question_my": "「財政」(ဘဏ္ဍာရေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ざいせいう",
+        "romaji": "Zaiseiu",
+        "is_correct": false,
+        "explain_my": "❌ 「ざいせいう」လို့ မဖတ်ပါ။ အမှန်က 「財政」= ざいせい (「財」= ざい · 「政」= せい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "せいざい",
+        "romaji": "Seizai",
+        "is_correct": false,
+        "explain_my": "❌ 「せいざい」လို့ မဖတ်ပါ။ အမှန်က 「財政」= ざいせい (「財」= ざい · 「政」= せい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ざいぜい",
+        "romaji": "Zaizei",
+        "is_correct": false,
+        "explain_my": "❌ 「ざいぜい」လို့ မဖတ်ပါ။ အမှန်က 「財政」= ざいせい (「財」= ざい · 「政」= せい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ざいせい",
+        "romaji": "Zaisei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「財政」= ざいせい (ဘဏ္ဍာရေး)။ 「財」= ざい · 「政」= せい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 財政 = ざいせい · 「財」= ざい · 「政」= せい"
+  },
+  {
+    "id": 1797153376168,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「納税」の読み方は何ですか？",
+    "question_my": "「納税」(အခွန်ဆောင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "のうぜい",
+        "romaji": "Nouzei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「納税」= のうぜい (အခွန်ဆောင်ခြင်း)။ 「納」= のう · 「税」= ぜい。"
+      },
+      {
+        "id": 2,
+        "text": "ぜいのう",
+        "romaji": "Zeinou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜいのう」လို့ မဖတ်ပါ။ အမှန်က 「納税」= のうぜい (「納」= のう · 「税」= ぜい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "のうせい",
+        "romaji": "Nousei",
+        "is_correct": false,
+        "explain_my": "❌ 「のうせい」လို့ မဖတ်ပါ။ အမှန်က 「納税」= のうぜい (「納」= のう · 「税」= ぜい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "のうっぜい",
+        "romaji": "Nouzzei",
+        "is_correct": false,
+        "explain_my": "❌ 「のうっぜい」လို့ မဖတ်ပါ။ အမှန်က 「納税」= のうぜい (「納」= のう · 「税」= ぜい) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 納税 = のうぜい · 「納」= のう · 「税」= ぜい"
+  },
+  {
+    "id": 1797153376169,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「補助」の読み方は何ですか？",
+    "question_my": "「補助」(ထောက်ပံ့ငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほしょ",
+        "romaji": "Hosho",
+        "is_correct": false,
+        "explain_my": "❌ 「ほしょ」လို့ မဖတ်ပါ။ အမှန်က 「補助」= ほじょ (「補」= ほ · 「助」= じょ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ほじょ",
+        "romaji": "Hojo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「補助」= ほじょ (ထောက်ပံ့ငွေ)။ 「補」= ほ · 「助」= じょ。"
+      },
+      {
+        "id": 3,
+        "text": "ぼじょ",
+        "romaji": "Bojo",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼじょ」လို့ မဖတ်ပါ။ အမှန်က 「補助」= ほじょ (「補」= ほ · 「助」= じょ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ほっじょ",
+        "romaji": "Hojjo",
+        "is_correct": false,
+        "explain_my": "❌ 「ほっじょ」လို့ မဖတ်ပါ။ အမှန်က 「補助」= ほじょ (「補」= ほ · 「助」= じょ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 補助 = ほじょ · 「補」= ほ · 「助」= じょ"
+  },
+  {
+    "id": 1797153376170,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「貸付」の読み方は何ですか？",
+    "question_my": "「貸付」(ချေးငွေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がじつけ",
+        "romaji": "Gajitsuke",
+        "is_correct": false,
+        "explain_my": "❌ 「がじつけ」လို့ မဖတ်ပါ။ အမှန်က 「貸付」= かしつけ (「貸」= かし · 「付」= つけ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かしっつけ",
+        "romaji": "Kashittsuke",
+        "is_correct": false,
+        "explain_my": "❌ 「かしっつけ」လို့ မဖတ်ပါ။ အမှန်က 「貸付」= かしつけ (「貸」= かし · 「付」= つけ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "かしつけ",
+        "romaji": "Kashitsuke",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「貸付」= かしつけ (ချေးငွေ)။ 「貸」= かし · 「付」= つけ。"
+      },
+      {
+        "id": 4,
+        "text": "かしつ",
+        "romaji": "Kashitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「かしつ」လို့ မဖတ်ပါ။ အမှန်က 「貸付」= かしつけ (「貸」= かし · 「付」= つけ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 貸付 = かしつけ · 「貸」= かし · 「付」= つけ"
+  },
+  {
+    "id": 1797153376171,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「返済」の読み方は何ですか？",
+    "question_my": "「返済」(ပြန်ဆပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へんさ",
+        "romaji": "Hensa",
+        "is_correct": false,
+        "explain_my": "❌ 「へんさ」လို့ မဖတ်ပါ။ အမှန်က 「返済」= へんさい (「返」= へん · 「済」= さい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "へんっさい",
+        "romaji": "Henssai",
+        "is_correct": false,
+        "explain_my": "❌ 「へんっさい」လို့ မဖတ်ပါ။ အမှန်က 「返済」= へんさい (「返」= へん · 「済」= さい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "へんさいう",
+        "romaji": "Hensaiu",
+        "is_correct": false,
+        "explain_my": "❌ 「へんさいう」လို့ မဖတ်ပါ။ အမှန်က 「返済」= へんさい (「返」= へん · 「済」= さい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "へんさい",
+        "romaji": "Hensai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「返済」= へんさい (ပြန်ဆပ်ခြင်း)။ 「返」= へん · 「済」= さい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 返済 = へんさい · 「返」= へん · 「済」= さい"
+  },
+  {
+    "id": 1797153376172,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「督促」の読み方は何ですか？",
+    "question_my": "「督促」(တောင်းခံသတိပေးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とくそく",
+        "romaji": "Tokusoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「督促」= とくそく (တောင်းခံသတိပေးခြင်း)။ 「督」= とく · 「促」= そく。"
+      },
+      {
+        "id": 2,
+        "text": "とくっそく",
+        "romaji": "Tokussoku",
+        "is_correct": false,
+        "explain_my": "❌ 「とくっそく」လို့ မဖတ်ပါ။ အမှန်က 「督促」= とくそく (「督」= とく · 「促」= そく) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "とくそ",
+        "romaji": "Tokuso",
+        "is_correct": false,
+        "explain_my": "❌ 「とくそ」လို့ မဖတ်ပါ။ အမှန်က 「督促」= とくそく (「督」= とく · 「促」= そく) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "とくそくう",
+        "romaji": "Tokusokuu",
+        "is_correct": false,
+        "explain_my": "❌ 「とくそくう」လို့ မဖတ်ပါ။ အမှန်က 「督促」= とくそく (「督」= とく · 「促」= そく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 督促 = とくそく · 「督」= とく · 「促」= そく"
+  },
+  {
+    "id": 1797153376173,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「担保」の読み方は何ですか？",
+    "question_my": "「担保」(အာမခံပစ္စည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たん",
+        "romaji": "Tan",
+        "is_correct": false,
+        "explain_my": "❌ 「たん」လို့ မဖတ်ပါ။ အမှန်က 「担保」= たんぽ (「担」= たん · 「保」= ぽ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "たんぽ",
+        "romaji": "Tanpo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「担保」= たんぽ (အာမခံပစ္စည်း)။ 「担」= たん · 「保」= ぽ。"
+      },
+      {
+        "id": 3,
+        "text": "たんぽう",
+        "romaji": "Tanpou",
+        "is_correct": false,
+        "explain_my": "❌ 「たんぽう」လို့ မဖတ်ပါ။ အမှန်က 「担保」= たんぽ (「担」= たん · 「保」= ぽ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "たぽ",
+        "romaji": "Tapo",
+        "is_correct": false,
+        "explain_my": "❌ 「たぽ」လို့ မဖတ်ပါ။ အမှန်က 「担保」= たんぽ (「担」= たん · 「保」= ぽ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 担保 = たんぽ · 「担」= たん · 「保」= ぽ"
+  },
+  {
+    "id": 1797153376174,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「質屋」の読み方は何ですか？",
+    "question_my": "「質屋」(အပေါင်ဆိုင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しちやう",
+        "romaji": "Shichiyau",
+        "is_correct": false,
+        "explain_my": "❌ 「しちやう」လို့ မဖတ်ပါ။ အမှန်က 「質屋」= しちや (「質」= しち · 「屋」= や) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "やしち",
+        "romaji": "Yashichi",
+        "is_correct": false,
+        "explain_my": "❌ 「やしち」လို့ မဖတ်ပါ။ အမှန်က 「質屋」= しちや (「質」= しち · 「屋」= や) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しちや",
+        "romaji": "Shichiya",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「質屋」= しちや (အပေါင်ဆိုင်)။ 「質」= しち · 「屋」= や。"
+      },
+      {
+        "id": 4,
+        "text": "じぢや",
+        "romaji": "Jijiya",
+        "is_correct": false,
+        "explain_my": "❌ 「じぢや」လို့ မဖတ်ပါ။ အမှန်က 「質屋」= しちや (「質」= しち · 「屋」= や) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 質屋 = しちや · 「質」= しち · 「屋」= や"
+  },
+  {
+    "id": 1797153376175,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「競売」の読み方は何ですか？",
+    "question_my": "「競売」(လေလံတင်ရောင်းချခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ばいきょう",
+        "romaji": "Baikyou",
+        "is_correct": false,
+        "explain_my": "❌ 「ばいきょう」လို့ မဖတ်ပါ။ အမှန်က 「競売」= きょうばい (「競」= きょう · 「売」= ばい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "きょうはい",
+        "romaji": "Kyouhai",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうはい」လို့ မဖတ်ပါ။ အမှန်က 「競売」= きょうばい (「競」= きょう · 「売」= ばい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぎょうばい",
+        "romaji": "Gyoubai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎょうばい」လို့ မဖတ်ပါ။ အမှန်က 「競売」= きょうばい (「競」= きょう · 「売」= ばい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きょうばい",
+        "romaji": "Kyoubai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「競売」= きょうばい (လေလံတင်ရောင်းချခြင်း)။ 「競」= きょう · 「売」= ばい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 競売 = きょうばい · 「競」= きょう · 「売」= ばい"
+  },
+  {
+    "id": 1797153376176,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「入札」の読み方は何ですか？",
+    "question_my": "「入札」(တင်ဒါလျှောက်ထားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "にゅうさつ",
+        "romaji": "Nyuusatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「入札」= にゅうさつ (တင်ဒါလျှောက်ထားခြင်း)။ 「入」= にゅう · 「札」= さつ。"
+      },
+      {
+        "id": 2,
+        "text": "にゅうざづ",
+        "romaji": "Nyuuzazu",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうざづ」လို့ မဖတ်ပါ။ အမှန်က 「入札」= にゅうさつ (「入」= にゅう · 「札」= さつ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "にゅさつ",
+        "romaji": "Nyusatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅさつ」လို့ မဖတ်ပါ။ အမှန်က 「入札」= にゅうさつ (「入」= にゅう · 「札」= さつ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "にゅうっさつ",
+        "romaji": "Nyuussatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうっさつ」လို့ မဖတ်ပါ။ အမှန်က 「入札」= にゅうさつ (「入」= にゅう · 「札」= さつ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 入札 = にゅうさつ · 「入」= にゅう · 「札」= さつ"
+  }
+]
