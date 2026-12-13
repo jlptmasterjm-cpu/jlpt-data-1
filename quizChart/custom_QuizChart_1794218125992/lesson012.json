@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797127058153,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「仮定」の読み方は何ですか？",
+    "question_my": "「仮定」(ယူဆချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かてい",
+        "romaji": "Katei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「仮定」= かてい (ယူဆချက်)။ 「仮」= か · 「定」= てい。"
+      },
+      {
+        "id": 2,
+        "text": "かでい",
+        "romaji": "Kadei",
+        "is_correct": false,
+        "explain_my": "❌ 「かでい」လို့ မဖတ်ပါ။ အမှန်က 「仮定」= かてい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ていか",
+        "romaji": "Teika",
+        "is_correct": false,
+        "explain_my": "❌ 「ていか」လို့ မဖတ်ပါ။ အမှန်က 「仮定」= かてい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かて",
+        "romaji": "Kate",
+        "is_correct": false,
+        "explain_my": "❌ 「かて」လို့ မဖတ်ပါ။ အမှန်က 「仮定」= かてい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 仮定 = かてい · 「仮」= か · 「定」= てい"
+  },
+  {
+    "id": 1797127058154,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「完了」の読み方は何ですか？",
+    "question_my": "「完了」(ပြီးဆုံးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かんりょ",
+        "romaji": "Kanryo",
+        "is_correct": false,
+        "explain_my": "❌ 「かんりょ」လို့ မဖတ်ပါ။ အမှန်က 「完了」= かんりょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かんりょう",
+        "romaji": "Kanryou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「完了」= かんりょう (ပြီးဆုံးခြင်း)။ 「完」= かん · 「了」= りょう。"
+      },
+      {
+        "id": 3,
+        "text": "りょうかん",
+        "romaji": "Ryoukan",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうかん」လို့ မဖတ်ပါ။ အမှန်က 「完了」= かんりょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かんろう",
+        "romaji": "Kanrou",
+        "is_correct": false,
+        "explain_my": "❌ 「かんろう」လို့ မဖတ်ပါ။ အမှန်က 「完了」= かんりょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 完了 = かんりょう · 「完」= かん · 「了」= りょう"
+  },
+  {
+    "id": 1797127058155,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「疑問」の読み方は何ですか？",
+    "question_my": "「疑問」(သံသယ/မေးခွန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぎぼん",
+        "romaji": "Gibon",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎぼん」လို့ မဖတ်ပါ။ အမှန်က 「疑問」= ぎもん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "もんぎ",
+        "romaji": "Mongi",
+        "is_correct": false,
+        "explain_my": "❌ 「もんぎ」လို့ မဖတ်ပါ။ အမှန်က 「疑問」= ぎもん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぎもん",
+        "romaji": "Gimon",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「疑問」= ぎもん (သံသယ/မေးခွန်း)။ 「疑」= ぎ · 「問」= もん。"
+      },
+      {
+        "id": 4,
+        "text": "ぎも",
+        "romaji": "Gimo",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎも」လို့ မဖတ်ပါ။ အမှန်က 「疑問」= ぎもん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 疑問 = ぎもん · 「疑」= ぎ · 「問」= もん"
+  },
+  {
+    "id": 1797127058156,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「共感」の読み方は何ですか？",
+    "question_my": "「共感」(စာနာခံစားမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょうがん",
+        "romaji": "Kyougan",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうがん」လို့ မဖတ်ပါ။ အမှန်က 「共感」= きょうかん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かんきょう",
+        "romaji": "Kankyou",
+        "is_correct": false,
+        "explain_my": "❌ 「かんきょう」လို့ မဖတ်ပါ။ အမှန်က 「共感」= きょうかん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "きょうか",
+        "romaji": "Kyouka",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうか」လို့ မဖတ်ပါ။ အမှန်က 「共感」= きょうかん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きょうかん",
+        "romaji": "Kyoukan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「共感」= きょうかん (စာနာခံစားမှု)။ 「共」= きょう · 「感」= かん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 共感 = きょうかん · 「共」= きょう · 「感」= かん"
+  },
+  {
+    "id": 1797127058157,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「恐怖」の読み方は何ですか？",
+    "question_my": "「恐怖」(ကြောက်ရွံ့မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょうふ",
+        "romaji": "Kyoufu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「恐怖」= きょうふ (ကြောက်ရွံ့မှု)။ 「恐」= きょう · 「怖」= ふ。"
+      },
+      {
+        "id": 2,
+        "text": "きょうぶ",
+        "romaji": "Kyoubu",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうぶ」လို့ မဖတ်ပါ။ အမှန်က 「恐怖」= きょうふ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ふきょう",
+        "romaji": "Fukyou",
+        "is_correct": false,
+        "explain_my": "❌ 「ふきょう」လို့ မဖတ်ပါ။ အမှန်က 「恐怖」= きょうふ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きょうほ",
+        "romaji": "Kyouho",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうほ」လို့ မဖတ်ပါ။ အမှန်က 「恐怖」= きょうふ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 恐怖 = きょうふ · 「恐」= きょう · 「怖」= ふ"
+  },
+  {
+    "id": 1797127058158,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「具体」の読み方は何ですか？",
+    "question_my": "「具体」(တိကျသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぐだい",
+        "romaji": "Gudai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぐだい」လို့ မဖတ်ပါ။ အမှန်က 「具体」= ぐたい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぐたい",
+        "romaji": "Gutai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「具体」= ぐたい (တိကျသော)။ 「具」= ぐ · 「体」= たい。"
+      },
+      {
+        "id": 3,
+        "text": "たいぐ",
+        "romaji": "Taigu",
+        "is_correct": false,
+        "explain_my": "❌ 「たいぐ」လို့ မဖတ်ပါ။ အမှန်က 「具体」= ぐたい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぐて",
+        "romaji": "Gute",
+        "is_correct": false,
+        "explain_my": "❌ 「ぐて」လို့ မဖတ်ပါ။ အမှန်က 「具体」= ぐたい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 具体 = ぐたい · 「具」= ぐ · 「体」= たい"
+  },
+  {
+    "id": 1797127058159,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「区別」の読み方は何ですか？",
+    "question_my": "「区別」(ခွဲခြားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くへつ",
+        "romaji": "Kuhetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「くへつ」လို့ မဖတ်ပါ။ အမှန်က 「区別」= くべつ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "べつく",
+        "romaji": "Betsuku",
+        "is_correct": false,
+        "explain_my": "❌ 「べつく」လို့ မဖတ်ပါ။ အမှန်က 「区別」= くべつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "くべつ",
+        "romaji": "Kubetsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「区別」= くべつ (ခွဲခြားခြင်း)။ 「区」= く · 「別」= べつ。"
+      },
+      {
+        "id": 4,
+        "text": "くべ",
+        "romaji": "Kube",
+        "is_correct": false,
+        "explain_my": "❌ 「くべ」လို့ မဖတ်ပါ။ အမှန်က 「区別」= くべつ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 区別 = くべつ · 「区」= く · 「別」= べつ"
+  },
+  {
+    "id": 1797127058160,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「訓練」の読み方は何ですか？",
+    "question_my": "「訓練」(လေ့ကျင့်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "くんねん",
+        "romaji": "Kunnen",
+        "is_correct": false,
+        "explain_my": "❌ 「くんねん」လို့ မဖတ်ပါ။ အမှန်က 「訓練」= くんれん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "れんくん",
+        "romaji": "Renkun",
+        "is_correct": false,
+        "explain_my": "❌ 「れんくん」လို့ မဖတ်ပါ။ အမှန်က 「訓練」= くんれん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "くんれ",
+        "romaji": "Kunre",
+        "is_correct": false,
+        "explain_my": "❌ 「くんれ」လို့ မဖတ်ပါ။ အမှန်က 「訓練」= くんれん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "くんれん",
+        "romaji": "Kunren",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「訓練」= くんれん (လေ့ကျင့်ခြင်း)။ 「訓」= くん · 「練」= れん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 訓練 = くんれん · 「訓」= くん · 「練」= れん"
+  },
+  {
+    "id": 1797127058161,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「計算」の読み方は何ですか？",
+    "question_my": "「計算」(တွက်ချက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けいさん",
+        "romaji": "Keisan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「計算」= けいさん (တွက်ချက်ခြင်း)။ 「計」= けい · 「算」= さん。"
+      },
+      {
+        "id": 2,
+        "text": "けいざん",
+        "romaji": "Keizan",
+        "is_correct": false,
+        "explain_my": "❌ 「けいざん」လို့ မဖတ်ပါ။ အမှန်က 「計算」= けいさん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "さんけい",
+        "romaji": "Sankei",
+        "is_correct": false,
+        "explain_my": "❌ 「さんけい」လို့ မဖတ်ပါ။ အမှန်က 「計算」= けいさん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "けいさ",
+        "romaji": "Keisa",
+        "is_correct": false,
+        "explain_my": "❌ 「けいさ」လို့ မဖတ်ပါ။ အမှန်က 「計算」= けいさん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 計算 = けいさん · 「計」= けい · 「算」= さん"
+  },
+  {
+    "id": 1797127058162,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「継続」の読み方は何ですか？",
+    "question_my": "「継続」(ဆက်လက်လုပ်ဆောင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けいそく",
+        "romaji": "Keisoku",
+        "is_correct": false,
+        "explain_my": "❌ 「けいそく」လို့ မဖတ်ပါ။ အမှန်က 「継続」= けいぞく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "けいぞく",
+        "romaji": "Keizoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「継続」= けいぞく (ဆက်လက်လုပ်ဆောင်ခြင်း)။ 「継」= けい · 「続」= ぞく。"
+      },
+      {
+        "id": 3,
+        "text": "ぞくけい",
+        "romaji": "Zokukei",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞくけい」လို့ မဖတ်ပါ။ အမှန်က 「継続」= けいぞく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "けいぞ",
+        "romaji": "Keizo",
+        "is_correct": false,
+        "explain_my": "❌ 「けいぞ」လို့ မဖတ်ပါ။ အမှန်က 「継続」= けいぞく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 継続 = けいぞく · 「継」= けい · 「続」= ぞく"
+  },
+  {
+    "id": 1797127058163,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「契約」の読み方は何ですか？",
+    "question_my": "「契約」(စာချုပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けいや",
+        "romaji": "Keiya",
+        "is_correct": false,
+        "explain_my": "❌ 「けいや」လို့ မဖတ်ပါ။ အမှန်က 「契約」= けいやく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "やくけい",
+        "romaji": "Yakukei",
+        "is_correct": false,
+        "explain_my": "❌ 「やくけい」လို့ မဖတ်ပါ။ အမှန်က 「契約」= けいやく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "けいやく",
+        "romaji": "Keiyaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「契約」= けいやく (စာချုပ်)။ 「契」= けい · 「約」= やく。"
+      },
+      {
+        "id": 4,
+        "text": "けいらく",
+        "romaji": "Keiraku",
+        "is_correct": false,
+        "explain_my": "❌ 「けいらく」လို့ မဖတ်ပါ။ အမှန်က 「契約」= けいやく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 契約 = けいやく · 「契」= けい · 「約」= やく"
+  }
+]
