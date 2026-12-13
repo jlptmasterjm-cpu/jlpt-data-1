@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153270819,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「景気」の読み方は何ですか？",
+    "question_my": "「景気」(စီးပွားရေးအခြေအနေ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けいぎ",
+        "romaji": "Keigi",
+        "is_correct": false,
+        "explain_my": "❌ 「けいぎ」လို့ မဖတ်ပါ။ အမှန်က 「景気」= けいき (「景」= けい · 「気」= き) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "けいき",
+        "romaji": "Keiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「景気」= けいき (စီးပွားရေးအခြေအနေ)။ 「景」= けい · 「気」= き。"
+      },
+      {
+        "id": 3,
+        "text": "げいき",
+        "romaji": "Geiki",
+        "is_correct": false,
+        "explain_my": "❌ 「げいき」လို့ မဖတ်ပါ။ အမှန်က 「景気」= けいき (「景」= けい · 「気」= き) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "けき",
+        "romaji": "Keki",
+        "is_correct": false,
+        "explain_my": "❌ 「けき」လို့ မဖတ်ပါ။ အမှန်က 「景気」= けいき (「景」= けい · 「気」= き) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 景気 = けいき · 「景」= けい · 「気」= き"
+  },
+  {
+    "id": 1797153270820,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「不況」の読み方は何ですか？",
+    "question_my": "「不況」(စီးပွားရေးကျဆင်းမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぶきょう",
+        "romaji": "Bukyou",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶきょう」လို့ မဖတ်ပါ။ အမှန်က 「不況」= ふきょう (「不」= ふ · 「況」= きょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ふきょ",
+        "romaji": "Fukyo",
+        "is_correct": false,
+        "explain_my": "❌ 「ふきょ」လို့ မဖတ်ပါ။ အမှန်က 「不況」= ふきょう (「不」= ふ · 「況」= きょう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ふきょう",
+        "romaji": "Fukyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「不況」= ふきょう (စီးပွားရေးကျဆင်းမှု)။ 「不」= ふ · 「況」= きょう。"
+      },
+      {
+        "id": 4,
+        "text": "ふっきょう",
+        "romaji": "Fukkyou",
+        "is_correct": false,
+        "explain_my": "❌ 「ふっきょう」လို့ မဖတ်ပါ။ အမှန်က 「不況」= ふきょう (「不」= ふ · 「況」= きょう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 不況 = ふきょう · 「不」= ふ · 「況」= きょう"
+  },
+  {
+    "id": 1797153270821,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「恐慌」の読み方は何ですか？",
+    "question_my": "「恐慌」(စီးပွားရေးအကျပ်အတည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょこう",
+        "romaji": "Kyokou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょこう」လို့ မဖတ်ပါ။ အမှန်က 「恐慌」= きょうこう (「恐」= きょう · 「慌」= こう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "きょうっこう",
+        "romaji": "Kyoukkou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうっこう」လို့ မဖတ်ပါ။ အမှန်က 「恐慌」= きょうこう (「恐」= きょう · 「慌」= こう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "きょうこ",
+        "romaji": "Kyouko",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうこ」လို့ မဖတ်ပါ။ အမှန်က 「恐慌」= きょうこう (「恐」= きょう · 「慌」= こう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きょうこう",
+        "romaji": "Kyoukou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「恐慌」= きょうこう (စီးပွားရေးအကျပ်အတည်း)။ 「恐」= きょう · 「慌」= こう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 恐慌 = きょうこう · 「恐」= きょう · 「慌」= こう"
+  },
+  {
+    "id": 1797153270822,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「物価」の読み方は何ですか？",
+    "question_my": "「物価」(ကုန်ဈေးနှုန်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぶっか",
+        "romaji": "Bukka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「物価」= ぶっか (ကုန်ဈေးနှုန်း)။ 「物」= ぶっ · 「価」= か。"
+      },
+      {
+        "id": 2,
+        "text": "ぶか",
+        "romaji": "Buka",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶか」လို့ မဖတ်ပါ။ အမှန်က 「物価」= ぶっか (「物」= ぶっ · 「価」= か) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぶっ",
+        "romaji": "Bu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶっ」လို့ မဖတ်ပါ။ အမှန်က 「物価」= ぶっか (「物」= ぶっ · 「価」= か) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぶっかう",
+        "romaji": "Bukkau",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶっかう」လို့ မဖတ်ပါ။ အမှန်က 「物価」= ぶっか (「物」= ぶっ · 「価」= か) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 物価 = ぶっか · 「物」= ぶっ · 「価」= か"
+  },
+  {
+    "id": 1797153270823,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「賃金」の読み方は何ですか？",
+    "question_my": "「賃金」(လုပ်ခလစာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちぎん",
+        "romaji": "Chigin",
+        "is_correct": false,
+        "explain_my": "❌ 「ちぎん」လို့ မဖတ်ပါ။ အမှန်က 「賃金」= ちんぎん (「賃」= ちん · 「金」= ぎん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ちんぎん",
+        "romaji": "Chingin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「賃金」= ちんぎん (လုပ်ခလစာ)။ 「賃」= ちん · 「金」= ぎん。"
+      },
+      {
+        "id": 3,
+        "text": "ぎんちん",
+        "romaji": "Ginchin",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎんちん」လို့ မဖတ်ပါ။ အမှန်က 「賃金」= ちんぎん (「賃」= ちん · 「金」= ぎん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ちんきん",
+        "romaji": "Chinkin",
+        "is_correct": false,
+        "explain_my": "❌ 「ちんきん」လို့ မဖတ်ပါ။ အမှန်က 「賃金」= ちんぎん (「賃」= ちん · 「金」= ぎん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 賃金 = ちんぎん · 「賃」= ちん · 「金」= ぎん"
+  },
+  {
+    "id": 1797153270824,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「失業」の読み方は何ですか？",
+    "question_my": "「失業」(အလုပ်လက်မဲ့ဖြစ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しつぎょうい",
+        "romaji": "Shitsugyoui",
+        "is_correct": false,
+        "explain_my": "❌ 「しつぎょうい」လို့ မဖတ်ပါ။ အမှန်က 「失業」= しつぎょう (「失」= しつ · 「業」= ぎょう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぎょうしつ",
+        "romaji": "Gyoushitsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぎょうしつ」လို့ မဖတ်ပါ။ အမှန်က 「失業」= しつぎょう (「失」= しつ · 「業」= ぎょう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しつぎょう",
+        "romaji": "Shitsugyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「失業」= しつぎょう (အလုပ်လက်မဲ့ဖြစ်ခြင်း)။ 「失」= しつ · 「業」= ぎょう。"
+      },
+      {
+        "id": 4,
+        "text": "しつきょう",
+        "romaji": "Shitsukyou",
+        "is_correct": false,
+        "explain_my": "❌ 「しつきょう」လို့ မဖတ်ပါ။ အမှန်က 「失業」= しつぎょう (「失」= しつ · 「業」= ぎょう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 失業 = しつぎょう · 「失」= しつ · 「業」= ぎょう"
+  },
+  {
+    "id": 1797153270825,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「倒産」の読み方は何ですか？",
+    "question_my": "「倒産」(စီးပွားရေးပျက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "とうざん",
+        "romaji": "Touzan",
+        "is_correct": false,
+        "explain_my": "❌ 「とうざん」လို့ မဖတ်ပါ။ အမှန်က 「倒産」= とうさん (「倒」= とう · 「産」= さん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "どうさん",
+        "romaji": "Dousan",
+        "is_correct": false,
+        "explain_my": "❌ 「どうさん」လို့ မဖတ်ပါ။ အမှန်က 「倒産」= とうさん (「倒」= とう · 「産」= さん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "とさん",
+        "romaji": "Tosan",
+        "is_correct": false,
+        "explain_my": "❌ 「とさん」လို့ မဖတ်ပါ။ အမှန်က 「倒産」= とうさん (「倒」= とう · 「産」= さん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "とうさん",
+        "romaji": "Tousan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「倒産」= とうさん (စီးပွားရေးပျက်ခြင်း)။ 「倒」= とう · 「産」= さん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 倒産 = とうさん · 「倒」= とう · 「産」= さん"
+  },
+  {
+    "id": 1797153270826,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「負債」の読み方は何ですか？",
+    "question_my": "「負債」(အကြွေး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふさい",
+        "romaji": "Fusai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「負債」= ふさい (အကြွေး)။ 「負」= ふ · 「債」= さい。"
+      },
+      {
+        "id": 2,
+        "text": "ふざい",
+        "romaji": "Fuzai",
+        "is_correct": false,
+        "explain_my": "❌ 「ふざい」လို့ မဖတ်ပါ။ အမှန်က 「負債」= ふさい (「負」= ふ · 「債」= さい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぶさい",
+        "romaji": "Busai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶさい」လို့ မဖတ်ပါ။ အမှန်က 「負債」= ふさい (「負」= ふ · 「債」= さい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ふさ",
+        "romaji": "Fusa",
+        "is_correct": false,
+        "explain_my": "❌ 「ふさ」လို့ မဖတ်ပါ။ အမှန်က 「負債」= ふさい (「負」= ふ · 「債」= さい) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 負債 = ふさい · 「負」= ふ · 「債」= さい"
+  },
+  {
+    "id": 1797153270827,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「株式」の読み方は何ですか？",
+    "question_my": "「株式」(ရှယ်ယာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "がふしき",
+        "romaji": "Gafushiki",
+        "is_correct": false,
+        "explain_my": "❌ 「がふしき」လို့ မဖတ်ပါ။ အမှန်က 「株式」= かぶしき (「株」= かぶ · 「式」= しき) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かぶしき",
+        "romaji": "Kabushiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「株式」= かぶしき (ရှယ်ယာ)။ 「株」= かぶ · 「式」= しき。"
+      },
+      {
+        "id": 3,
+        "text": "かぶっしき",
+        "romaji": "Kabusshiki",
+        "is_correct": false,
+        "explain_my": "❌ 「かぶっしき」လို့ မဖတ်ပါ။ အမှန်က 「株式」= かぶしき (「株」= かぶ · 「式」= しき) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かぶし",
+        "romaji": "Kabushi",
+        "is_correct": false,
+        "explain_my": "❌ 「かぶし」လို့ မဖတ်ပါ။ အမှန်က 「株式」= かぶしき (「株」= かぶ · 「式」= しき) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 株式 = かぶしき · 「株」= かぶ · 「式」= しき"
+  },
+  {
+    "id": 1797153270828,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「赤字」の読み方は何ですか？",
+    "question_my": "「赤字」(အရှုံးပေါ်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あかっじ",
+        "romaji": "Akajji",
+        "is_correct": false,
+        "explain_my": "❌ 「あかっじ」လို့ မဖတ်ပါ။ အမှန်က 「赤字」= あかじ (「赤」= あか · 「字」= じ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "あか",
+        "romaji": "Aka",
+        "is_correct": false,
+        "explain_my": "❌ 「あか」လို့ မဖတ်ပါ။ အမှန်က 「赤字」= あかじ (「赤」= あか · 「字」= じ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "あかじ",
+        "romaji": "Akaji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「赤字」= あかじ (အရှုံးပေါ်မှု)။ 「赤」= あか · 「字」= じ。"
+      },
+      {
+        "id": 4,
+        "text": "あかじう",
+        "romaji": "Akajiu",
+        "is_correct": false,
+        "explain_my": "❌ 「あかじう」လို့ မဖတ်ပါ။ အမှန်က 「赤字」= あかじ (「赤」= あか · 「字」= じ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 赤字 = あかじ · 「赤」= あか · 「字」= じ"
+  },
+  {
+    "id": 1797153270829,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「収益」の読み方は何ですか？",
+    "question_my": "「収益」(ဝင်ငွေအကျိုးအမြတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅうっえき",
+        "romaji": "Shuueeki",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうっえき」လို့ မဖတ်ပါ။ အမှန်က 「収益」= しゅうえき (「収」= しゅう · 「益」= えき) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅうえ",
+        "romaji": "Shuue",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうえ」လို့ မဖတ်ပါ။ အမှန်က 「収益」= しゅうえき (「収」= しゅう · 「益」= えき) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅうえきう",
+        "romaji": "Shuuekiu",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうえきう」လို့ မဖတ်ပါ။ အမှန်က 「収益」= しゅうえき (「収」= しゅう · 「益」= えき) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅうえき",
+        "romaji": "Shuueki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「収益」= しゅうえき (ဝင်ငွေအကျိုးအမြတ်)။ 「収」= しゅう · 「益」= えき。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 収益 = しゅうえき · 「収」= しゅう · 「益」= えき"
+  }
+]
