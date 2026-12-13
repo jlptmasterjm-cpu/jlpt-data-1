@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797127075207,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「欠陥」の読み方は何ですか？",
+    "question_my": "「欠陥」(ချို့ယွင်းချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けつかん",
+        "romaji": "Ketsukan",
+        "is_correct": false,
+        "explain_my": "❌ 「けつかん」လို့ မဖတ်ပါ။ အမှန်က 「欠陥」= けっかん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "けっかん",
+        "romaji": "Kekkan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「欠陥」= けっかん (ချို့ယွင်းချက်)။ 「欠」= けっ · 「陥」= かん。"
+      },
+      {
+        "id": 3,
+        "text": "かんけっ",
+        "romaji": "Kanke",
+        "is_correct": false,
+        "explain_my": "❌ 「かんけっ」လို့ မဖတ်ပါ။ အမှန်က 「欠陥」= けっかん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "けっがん",
+        "romaji": "Keggan",
+        "is_correct": false,
+        "explain_my": "❌ 「けっがん」လို့ မဖတ်ပါ။ အမှန်က 「欠陥」= けっかん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 欠陥 = けっかん · 「欠」= けっ · 「陥」= かん"
+  },
+  {
+    "id": 1797127075208,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「減少」の読み方は何ですか？",
+    "question_my": "「減少」(လျော့နည်းလာခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "げんじょう",
+        "romaji": "Genjou",
+        "is_correct": false,
+        "explain_my": "❌ 「げんじょう」လို့ မဖတ်ပါ။ အမှန်က 「減少」= げんしょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しょうげん",
+        "romaji": "Shougen",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうげん」လို့ မဖတ်ပါ။ အမှန်က 「減少」= げんしょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "げんしょう",
+        "romaji": "Genshou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「減少」= げんしょう (လျော့နည်းလာခြင်း)။ 「減」= げん · 「少」= しょう。"
+      },
+      {
+        "id": 4,
+        "text": "げんしょ",
+        "romaji": "Gensho",
+        "is_correct": false,
+        "explain_my": "❌ 「げんしょ」လို့ မဖတ်ပါ။ အမှန်က 「減少」= げんしょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 減少 = げんしょう · 「減」= げん · 「少」= しょう"
+  },
+  {
+    "id": 1797127075209,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「後悔」の読み方は何ですか？",
+    "question_my": "「後悔」(နောင်တရခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうがい",
+        "romaji": "Kougai",
+        "is_correct": false,
+        "explain_my": "❌ 「こうがい」လို့ မဖတ်ပါ။ အမှန်က 「後悔」= こうかい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かいこう",
+        "romaji": "Kaikou",
+        "is_correct": false,
+        "explain_my": "❌ 「かいこう」လို့ မဖတ်ပါ။ အမှန်က 「後悔」= こうかい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こうか",
+        "romaji": "Kouka",
+        "is_correct": false,
+        "explain_my": "❌ 「こうか」လို့ မဖတ်ပါ။ အမှန်က 「後悔」= こうかい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こうかい",
+        "romaji": "Koukai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「後悔」= こうかい (နောင်တရခြင်း)။ 「後」= こう · 「悔」= かい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 後悔 = こうかい · 「後」= こう · 「悔」= かい"
+  },
+  {
+    "id": 1797127075210,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「行動」の読み方は何ですか？",
+    "question_my": "「行動」(လုပ်ဆောင်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうどう",
+        "romaji": "Koudou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「行動」= こうどう (လုပ်ဆောင်ချက်)။ 「行」= こう · 「動」= どう。"
+      },
+      {
+        "id": 2,
+        "text": "こうとう",
+        "romaji": "Koutou",
+        "is_correct": false,
+        "explain_my": "❌ 「こうとう」လို့ မဖတ်ပါ။ အမှန်က 「行動」= こうどう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "どうこう",
+        "romaji": "Doukou",
+        "is_correct": false,
+        "explain_my": "❌ 「どうこう」လို့ မဖတ်ပါ။ အမှန်က 「行動」= こうどう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こうど",
+        "romaji": "Koudo",
+        "is_correct": false,
+        "explain_my": "❌ 「こうど」လို့ မဖတ်ပါ။ အမှန်က 「行動」= こうどう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 行動 = こうどう · 「行」= こう · 「動」= どう"
+  },
+  {
+    "id": 1797127075211,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「公平」の読み方は何ですか？",
+    "question_my": "「公平」(တရားမျှတသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうべい",
+        "romaji": "Koubei",
+        "is_correct": false,
+        "explain_my": "❌ 「こうべい」လို့ မဖတ်ပါ။ အမှန်က 「公平」= こうへい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "こうへい",
+        "romaji": "Kouhei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「公平」= こうへい (တရားမျှတသော)။ 「公」= こう · 「平」= へい。"
+      },
+      {
+        "id": 3,
+        "text": "へいこう",
+        "romaji": "Heikou",
+        "is_correct": false,
+        "explain_my": "❌ 「へいこう」လို့ မဖတ်ပါ။ အမှန်က 「公平」= こうへい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こうへ",
+        "romaji": "Kouhe",
+        "is_correct": false,
+        "explain_my": "❌ 「こうへ」လို့ မဖတ်ပါ။ အမှန်က 「公平」= こうへい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 公平 = こうへい · 「公」= こう · 「平」= へい"
+  },
+  {
+    "id": 1797127075212,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「克服」の読み方は何ですか？",
+    "question_my": "「克服」(ကျော်လွှားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こくぶく",
+        "romaji": "Kokubuku",
+        "is_correct": false,
+        "explain_my": "❌ 「こくぶく」လို့ မဖတ်ပါ။ အမှန်က 「克服」= こくふく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ふくこく",
+        "romaji": "Fukukoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ふくこく」လို့ မဖတ်ပါ။ အမှန်က 「克服」= こくふく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こくふく",
+        "romaji": "Kokufuku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「克服」= こくふく (ကျော်လွှားခြင်း)။ 「克」= こく · 「服」= ふく。"
+      },
+      {
+        "id": 4,
+        "text": "こくふ",
+        "romaji": "Kokufu",
+        "is_correct": false,
+        "explain_my": "❌ 「こくふ」လို့ မဖတ်ပါ။ အမှန်က 「克服」= こくふく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 克服 = こくふく · 「克」= こく · 「服」= ふく"
+  },
+  {
+    "id": 1797127075213,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「故障」の読み方は何ですか？",
+    "question_my": "「故障」(ပျက်စီးချို့ယွင်းမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こじょう",
+        "romaji": "Kojou",
+        "is_correct": false,
+        "explain_my": "❌ 「こじょう」လို့ မဖတ်ပါ။ အမှန်က 「故障」= こしょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しょうこ",
+        "romaji": "Shouko",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうこ」လို့ မဖတ်ပါ။ အမှန်က 「故障」= こしょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こしょ",
+        "romaji": "Kosho",
+        "is_correct": false,
+        "explain_my": "❌ 「こしょ」လို့ မဖတ်ပါ။ အမှန်က 「故障」= こしょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こしょう",
+        "romaji": "Koshou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「故障」= こしょう (ပျက်စီးချို့ယွင်းမှု)။ 「故」= こ · 「障」= しょう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 故障 = こしょう · 「故」= こ · 「障」= しょう"
+  },
+  {
+    "id": 1797127075214,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「困難」の読み方は何ですか？",
+    "question_my": "「困難」(အခက်အခဲ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こんなん",
+        "romaji": "Konnan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「困難」= こんなん (အခက်အခဲ)။ 「困」= こん · 「難」= なん。"
+      },
+      {
+        "id": 2,
+        "text": "こんな",
+        "romaji": "Konna",
+        "is_correct": false,
+        "explain_my": "❌ 「こんな」လို့ မဖတ်ပါ။ အမှန်က 「困難」= こんなん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "なんこん",
+        "romaji": "Nankon",
+        "is_correct": false,
+        "explain_my": "❌ 「なんこん」လို့ မဖတ်ပါ။ အမှန်က 「困難」= こんなん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こんわん",
+        "romaji": "Konwan",
+        "is_correct": false,
+        "explain_my": "❌ 「こんわん」လို့ မဖတ်ပါ။ အမှန်က 「困難」= こんなん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 困難 = こんなん · 「困」= こん · 「難」= なん"
+  },
+  {
+    "id": 1797127075215,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「残念」の読み方は何ですか？",
+    "question_my": "「残念」(ဝမ်းနည်းစရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さんねん",
+        "romaji": "Sannen",
+        "is_correct": false,
+        "explain_my": "❌ 「さんねん」လို့ မဖတ်ပါ။ အမှန်က 「残念」= ざんねん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ざんねん",
+        "romaji": "Zannen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「残念」= ざんねん (ဝမ်းနည်းစရာ)။ 「残」= ざん · 「念」= ねん。"
+      },
+      {
+        "id": 3,
+        "text": "ねんざん",
+        "romaji": "Nenzan",
+        "is_correct": false,
+        "explain_my": "❌ 「ねんざん」လို့ မဖတ်ပါ။ အမှန်က 「残念」= ざんねん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ざんね",
+        "romaji": "Zanne",
+        "is_correct": false,
+        "explain_my": "❌ 「ざんね」လို့ မဖတ်ပါ။ အမှန်က 「残念」= ざんねん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 残念 = ざんねん · 「残」= ざん · 「念」= ねん"
+  },
+  {
+    "id": 1797127075216,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「市場」の読み方は何ですか？",
+    "question_my": "「市場」(ဈေးကွက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ししょう",
+        "romaji": "Shishou",
+        "is_correct": false,
+        "explain_my": "❌ 「ししょう」လို့ မဖတ်ပါ။ အမှန်က 「市場」= しじょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じょうし",
+        "romaji": "Joushi",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうし」လို့ မဖတ်ပါ။ အမှန်က 「市場」= しじょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しじょう",
+        "romaji": "Shijou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「市場」= しじょう (ဈေးကွက်)။ 「市」= し · 「場」= じょう。"
+      },
+      {
+        "id": 4,
+        "text": "しじょ",
+        "romaji": "Shijo",
+        "is_correct": false,
+        "explain_my": "❌ 「しじょ」လို့ မဖတ်ပါ။ အမှန်က 「市場」= しじょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 市場 = しじょう · 「市」= し · 「場」= じょう"
+  },
+  {
+    "id": 1797127075217,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「指摘」の読み方は何ですか？",
+    "question_my": "「指摘」(ထောက်ပြခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じでき",
+        "romaji": "Jideki",
+        "is_correct": false,
+        "explain_my": "❌ 「じでき」လို့ မဖတ်ပါ။ အမှန်က 「指摘」= してき ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "てきし",
+        "romaji": "Tekishi",
+        "is_correct": false,
+        "explain_my": "❌ 「てきし」လို့ မဖတ်ပါ။ အမှန်က 「指摘」= してき ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "して",
+        "romaji": "Shite",
+        "is_correct": false,
+        "explain_my": "❌ 「して」လို့ မဖတ်ပါ။ အမှန်က 「指摘」= してき ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "してき",
+        "romaji": "Shiteki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「指摘」= してき (ထောက်ပြခြင်း)။ 「指」= し · 「摘」= てき。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 指摘 = してき · 「指」= し · 「摘」= てき"
+  }
+]
