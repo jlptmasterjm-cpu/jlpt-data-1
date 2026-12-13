@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126784206,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「徹底」の読み方は何ですか？",
+    "question_my": "「徹底」(အသေအချာ လုံးဝပြည့်စုံသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てつてい",
+        "romaji": "Tetsutei",
+        "is_correct": false,
+        "explain_my": "❌ 「てつてい」လို့ မဖတ်ပါ။ အမှန်က 「徹底」= てってい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "てっきり",
+        "romaji": "Tekkiri",
+        "is_correct": false,
+        "explain_my": "❌ 「てっきり」လို့ မဖတ်ပါ။ အမှန်က 「徹底」= てってい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ていてつ",
+        "romaji": "Teitetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ていてつ」လို့ မဖတ်ပါ။ အမှန်က 「徹底」= てってい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "てってい",
+        "romaji": "Tettei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「徹底」= てってい (အသေအချာ လုံးဝပြည့်စုံသော)။ 「徹」= てっ · 「底」= てい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 徹底 = てってい · 「徹」= てっ · 「底」= てい"
+  },
+  {
+    "id": 1797126784207,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「導入」の読み方は何ですか？",
+    "question_my": "「導入」(စတင်ထည့်သွင်း အသုံးပြုခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "どうにゅう",
+        "romaji": "Dounyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「導入」= どうにゅう (စတင်ထည့်သွင်း အသုံးပြုခြင်း)။ 「導」= どう · 「入」= にゅう。"
+      },
+      {
+        "id": 2,
+        "text": "しどう",
+        "romaji": "Shidou",
+        "is_correct": false,
+        "explain_my": "❌ 「しどう」လို့ မဖတ်ပါ။ အမှန်က 「導入」= どうにゅう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "にゅうどう",
+        "romaji": "Nyuudou",
+        "is_correct": false,
+        "explain_my": "❌ 「にゅうどう」လို့ မဖတ်ပါ။ အမှန်က 「導入」= どうにゅう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "どうにゅ",
+        "romaji": "Dounyu",
+        "is_correct": false,
+        "explain_my": "❌ 「どうにゅ」လို့ မဖတ်ပါ။ အမှန်က 「導入」= どうにゅう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 導入 = どうにゅう · 「導」= どう · 「入」= にゅう"
+  },
+  {
+    "id": 1797126784208,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「判断」の読み方は何ですか？",
+    "question_my": "「判断」(ဆုံးဖြတ်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はんてい",
+        "romaji": "Hantei",
+        "is_correct": false,
+        "explain_my": "❌ 「はんてい」လို့ မဖတ်ပါ။ အမှန်က 「判断」= はんだん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "はんだん",
+        "romaji": "Handan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「判断」= はんだん (ဆုံးဖြတ်ချက်)။ 「判」= はん · 「断」= だん。"
+      },
+      {
+        "id": 3,
+        "text": "ことわる",
+        "romaji": "Kotowaru",
+        "is_correct": false,
+        "explain_my": "❌ 「ことわる」လို့ မဖတ်ပါ။ အမှန်က 「判断」= はんだん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "だんはん",
+        "romaji": "Danhan",
+        "is_correct": false,
+        "explain_my": "❌ 「だんはん」လို့ မဖတ်ပါ။ အမှန်က 「判断」= はんだん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 判断 = はんだん · 「判」= はん · 「断」= だん"
+  },
+  {
+    "id": 1797126784209,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「評価」の読み方は何ですか？",
+    "question_my": "「評価」(အကဲဖြတ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひょうげん",
+        "romaji": "Hyougen",
+        "is_correct": false,
+        "explain_my": "❌ 「ひょうげん」လို့ မဖတ်ပါ။ အမှန်က 「評価」= ひょうか ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かかく",
+        "romaji": "Kakaku",
+        "is_correct": false,
+        "explain_my": "❌ 「かかく」လို့ မဖတ်ပါ။ အမှန်က 「評価」= ひょうか ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ひょうか",
+        "romaji": "Hyouka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「評価」= ひょうか (အကဲဖြတ်ခြင်း)။ 「評」= ひょう · 「価」= か。"
+      },
+      {
+        "id": 4,
+        "text": "かひょう",
+        "romaji": "Kahyou",
+        "is_correct": false,
+        "explain_my": "❌ 「かひょう」လို့ မဖတ်ပါ။ အမှန်က 「評価」= ひょうか ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 評価 = ひょうか · 「評」= ひょう · 「価」= か"
+  },
+  {
+    "id": 1797126784210,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「負担」の読み方は何ですか？",
+    "question_my": "「負担」(ဝန်ထုပ်ဝန်ပိုး/တာဝန်ယူရမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふとん",
+        "romaji": "Futon",
+        "is_correct": false,
+        "explain_my": "❌ 「ふとん」လို့ မဖတ်ပါ။ အမှန်က 「負担」= ふたん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "たんとう",
+        "romaji": "Tantou",
+        "is_correct": false,
+        "explain_my": "❌ 「たんとう」လို့ မဖတ်ပါ။ အမှန်က 「負担」= ふたん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "たんふ",
+        "romaji": "Tanfu",
+        "is_correct": false,
+        "explain_my": "❌ 「たんふ」လို့ မဖတ်ပါ။ အမှန်က 「負担」= ふたん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ふたん",
+        "romaji": "Futan",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「負担」= ふたん (ဝန်ထုပ်ဝန်ပိုး/တာဝန်ယူရမှု)။ 「負」= ふ · 「担」= たん。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 負担 = ふたん · 「負」= ふ · 「担」= たん"
+  },
+  {
+    "id": 1797126784211,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「分析」の読み方は何ですか？",
+    "question_my": "「分析」(ခွဲခြမ်းစိတ်ဖြာခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぶんせき",
+        "romaji": "Bunseki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「分析」= ぶんせき (ခွဲခြမ်းစိတ်ဖြာခြင်း)။ 「分」= ぶん · 「析」= せき。"
+      },
+      {
+        "id": 2,
+        "text": "ぶんかい",
+        "romaji": "Bunkai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶんかい」လို့ မဖတ်ပါ။ အမှန်က 「分析」= ぶんせき ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "せきぶん",
+        "romaji": "Sekibun",
+        "is_correct": false,
+        "explain_my": "❌ 「せきぶん」လို့ မဖတ်ပါ။ အမှန်က 「分析」= ぶんせき ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぶんせつ",
+        "romaji": "Bunsetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶんせつ」လို့ မဖတ်ပါ။ အမှန်က 「分析」= ぶんせき ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 分析 = ぶんせき · 「分」= ぶん · 「析」= せき"
+  },
+  {
+    "id": 1797126784212,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「防止」の読み方は何ですか？",
+    "question_my": "「防止」(ကာကွယ်တားဆီးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぼうさい",
+        "romaji": "Bousai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうさい」လို့ မဖတ်ပါ။ အမှန်က 「防止」= ぼうし ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぼうし",
+        "romaji": "Boushi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「防止」= ぼうし (ကာကွယ်တားဆီးခြင်း)။ 「防」= ぼう · 「止」= し。"
+      },
+      {
+        "id": 3,
+        "text": "ぼうえい",
+        "romaji": "Bouei",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼうえい」လို့ မဖတ်ပါ။ အမှန်က 「防止」= ぼうし ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しぼう",
+        "romaji": "Shibou",
+        "is_correct": false,
+        "explain_my": "❌ 「しぼう」လို့ မဖတ်ပါ။ အမှန်က 「防止」= ぼうし ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 防止 = ぼうし · 「防」= ぼう · 「止」= し"
+  },
+  {
+    "id": 1797126784213,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「優先」の読み方は何ですか？",
+    "question_my": "「優先」(ဦးစားပေးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ゆうしょう",
+        "romaji": "Yuushou",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうしょう」လို့ မဖတ်ပါ။ အမှန်က 「優先」= ゆうせん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "さきに",
+        "romaji": "Sakini",
+        "is_correct": false,
+        "explain_my": "❌ 「さきに」လို့ မဖတ်ပါ။ အမှန်က 「優先」= ゆうせん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ゆうせん",
+        "romaji": "Yuusen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「優先」= ゆうせん (ဦးစားပေးခြင်း)။ 「優」= ゆう · 「先」= せん。"
+      },
+      {
+        "id": 4,
+        "text": "せんゆう",
+        "romaji": "Sen'yuu",
+        "is_correct": false,
+        "explain_my": "❌ 「せんゆう」လို့ မဖတ်ပါ။ အမှန်က 「優先」= ゆうせん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 優先 = ゆうせん · 「優」= ゆう · 「先」= せん"
+  },
+  {
+    "id": 1797126784214,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「余裕」の読み方は何ですか？",
+    "question_my": "「余裕」(အချိန်/ငွေ ပိုလျှံမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "よゆ",
+        "romaji": "Yoyu",
+        "is_correct": false,
+        "explain_my": "❌ 「よゆ」လို့ မဖတ်ပါ။ အမှန်က 「余裕」= よゆう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ゆうよ",
+        "romaji": "Yuuyo",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうよ」လို့ မဖတ်ပါ။ အမှန်က 「余裕」= よゆう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "よきん",
+        "romaji": "Yokin",
+        "is_correct": false,
+        "explain_my": "❌ 「よきん」လို့ မဖတ်ပါ။ အမှန်က 「余裕」= よゆう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "よゆう",
+        "romaji": "Yoyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「余裕」= よゆう (အချိန်/ငွေ ပိုလျှံမှု)။ 「余」= よ · 「裕」= ゆう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 余裕 = よゆう · 「余」= よ · 「裕」= ゆう"
+  },
+  {
+    "id": 1797126784215,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「圧倒」の読み方は何ですか？",
+    "question_my": "「圧倒」(လွှမ်းမိုးအနိုင်ယူသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あっとう",
+        "romaji": "Attou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「圧倒」= あっとう (လွှမ်းမိုးအနိုင်ယူသော)။ 「圧」= あっ · 「倒」= とう。"
+      },
+      {
+        "id": 2,
+        "text": "あつとう",
+        "romaji": "Atsutou",
+        "is_correct": false,
+        "explain_my": "❌ 「あつとう」လို့ မဖတ်ပါ။ အမှန်က 「圧倒」= あっとう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "とうあっ",
+        "romaji": "Toua",
+        "is_correct": false,
+        "explain_my": "❌ 「とうあっ」လို့ မဖတ်ပါ။ အမှန်က 「圧倒」= あっとう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "あっと",
+        "romaji": "Atto",
+        "is_correct": false,
+        "explain_my": "❌ 「あっと」လို့ မဖတ်ပါ။ အမှန်က 「圧倒」= あっとう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 圧倒 = あっとう · 「圧」= あっ · 「倒」= とう"
+  },
+  {
+    "id": 1797126784216,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「曖昧」の読み方は何ですか？",
+    "question_my": "「曖昧」(မှုန်ဝါးမရှင်းလင်းသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あいばい",
+        "romaji": "Aibai",
+        "is_correct": false,
+        "explain_my": "❌ 「あいばい」လို့ မဖတ်ပါ။ အမှန်က 「曖昧」= あいまい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "あいまい",
+        "romaji": "Aimai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「曖昧」= あいまい (မှုန်ဝါးမရှင်းလင်းသော)။ 「曖」= あい · 「昧」= まい。"
+      },
+      {
+        "id": 3,
+        "text": "まいあい",
+        "romaji": "Maiai",
+        "is_correct": false,
+        "explain_my": "❌ 「まいあい」လို့ မဖတ်ပါ။ အမှန်က 「曖昧」= あいまい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "あいま",
+        "romaji": "Aima",
+        "is_correct": false,
+        "explain_my": "❌ 「あいま」လို့ မဖတ်ပါ။ အမှန်က 「曖昧」= あいまい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 曖昧 = あいまい · 「曖」= あい · 「昧」= まい"
+  }
+]
