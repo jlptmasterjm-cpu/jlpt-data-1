@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797152874284,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「概念」の読み方は何ですか？",
+    "question_my": "「概念」(သဘောတရား) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいねん",
+        "romaji": "Kainen",
+        "is_correct": false,
+        "explain_my": "❌ 「概」ရဲ့ ဖတ်ပုံက 「がい」ဖြစ်တဲ့အတွက် 「かいねん」မှား။"
+      },
+      {
+        "id": 2,
+        "text": "がいねん",
+        "romaji": "Gainen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「概念」= がいねん (သဘောတရား)။ 「概」= がい · 「念」= ねん။"
+      },
+      {
+        "id": 3,
+        "text": "がいれん",
+        "romaji": "Gairen",
+        "is_correct": false,
+        "explain_my": "❌ 「念」ရဲ့ ဖတ်ပုံက 「ねん」ဖြစ်တဲ့အတွက် 「がいれん」မှား။"
+      },
+      {
+        "id": 4,
+        "text": "かんねん",
+        "romaji": "Kannen",
+        "is_correct": false,
+        "explain_my": "❌ 「かんねん」= 「観念」(အတွေးအခေါ်)။ 「概念」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 概念 = がいねん · 「概」= がい · 「念」= ねん"
+  },
+  {
+    "id": 1797152874285,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「偏見」の読み方は何ですか？",
+    "question_my": "「偏見」(ဘက်လိုက်အမြင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へんけん",
+        "romaji": "Henken",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「偏見」= へんけん (ဘက်လိုက်အမြင်)။ 「偏」= へん · 「見」= けん။"
+      },
+      {
+        "id": 2,
+        "text": "へんげん",
+        "romaji": "Hengen",
+        "is_correct": false,
+        "explain_my": "❌ 「見」ရဲ့ ဖတ်ပုံက 「けん」ဖြစ်တဲ့အတွက် 「へんげん」မှား။"
+      },
+      {
+        "id": 3,
+        "text": "へんかん",
+        "romaji": "Henkan",
+        "is_correct": false,
+        "explain_my": "❌ 「へんかん」= 「返還」(ပြန်အပ်)။ 「偏見」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "べんけん",
+        "romaji": "Benken",
+        "is_correct": false,
+        "explain_my": "❌ 「偏」ရဲ့ ဖတ်ပုံက 「へん」ဖြစ်တဲ့အတွက် 「べんけん」မှား။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 偏見 = へんけん · 「偏」= へん · 「見」= けん"
+  },
+  {
+    "id": 1797152874286,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「潜在」の読み方は何ですか？",
+    "question_my": "「潜在」(ပုန်းကွယ်နေသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "せんさい",
+        "romaji": "Sensai",
+        "is_correct": false,
+        "explain_my": "❌ 「在」ရဲ့ ဖတ်ပုံက 「ざい」ဖြစ်တဲ့အတွက် 「せんさい」မှား။"
+      },
+      {
+        "id": 2,
+        "text": "ぜんざい",
+        "romaji": "Zenzai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜんざい」= 「善哉」(ပဲချိုဟင်း)။ 「潜在」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "せんた",
+        "romaji": "Senta",
+        "is_correct": false,
+        "explain_my": "❌ 「せんた」မှား။ 「潜在」= せんざい။"
+      },
+      {
+        "id": 4,
+        "text": "せんざい",
+        "romaji": "Senzai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「潜在」= せんざい (ပုန်းကွယ်နေသော)။ 「潜」= せん · 「在」= ざい။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 潜在 = せんざい · 「潜」= せん · 「在」= ざい"
+  },
+  {
+    "id": 1797152874287,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「抽象」の読み方は何ですか？",
+    "question_my": "「抽象」(ဒြပ်မဲ့/စိတ္တဇသဘော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちゅうしょ",
+        "romaji": "Chuusho",
+        "is_correct": false,
+        "explain_my": "❌ 「象」ရဲ့ ဖတ်ပုံက 「しょう」ဖြစ်တဲ့အတွက် 「ちゅうしょ」မှား။"
+      },
+      {
+        "id": 2,
+        "text": "しゅうしょう",
+        "romaji": "Shuushou",
+        "is_correct": false,
+        "explain_my": "❌ 「抽」ရဲ့ ဖတ်ပုံက 「ちゅう」ဖြစ်တဲ့အတွက် 「しゅうしょう」မှား။"
+      },
+      {
+        "id": 3,
+        "text": "ちゅうしょう",
+        "romaji": "Chuushou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「抽象」= ちゅうしょう (ဒြပ်မဲ့/စိတ္တဇသဘော)။ 「抽」= ちゅう · 「象」= しょう။"
+      },
+      {
+        "id": 4,
+        "text": "ちゅうじょう",
+        "romaji": "Chuujou",
+        "is_correct": false,
+        "explain_my": "❌ 「象」ရဲ့ ဖတ်ပုံက 「しょう」ဖြစ်တဲ့အတွက် 「ちゅうじょう」မှား။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 抽象 = ちゅうしょう · 「抽」= ちゅう · 「象」= しょう"
+  },
+  {
+    "id": 1797152874288,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「抑制」の読み方は何ですか？",
+    "question_my": "「抑制」(ထိန်းချုပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "よくせい",
+        "romaji": "Yokusei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「抑制」= よくせい (ထိန်းချုပ်ခြင်း)။ 「抑」= よく · 「制」= せい။"
+      },
+      {
+        "id": 2,
+        "text": "よくてい",
+        "romaji": "Yokutei",
+        "is_correct": false,
+        "explain_my": "❌ 「制」ရဲ့ ဖတ်ပုံက 「せい」ဖြစ်တဲ့အတွက် 「よくてい」မှား။"
+      },
+      {
+        "id": 3,
+        "text": "おくせい",
+        "romaji": "Okusei",
+        "is_correct": false,
+        "explain_my": "❌ 「抑」ရဲ့ ဖတ်ပုံက 「よく」ဖြစ်တဲ့အတွက် 「おくせい」မှား။"
+      },
+      {
+        "id": 4,
+        "text": "よくさい",
+        "romaji": "Yokusai",
+        "is_correct": false,
+        "explain_my": "❌ 「制」ရဲ့ ဖတ်ပုံက 「せい」ဖြစ်တဲ့အတွက် 「よくさい」မှား။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 抑制 = よくせい · 「抑」= よく · 「制」= せい"
+  },
+  {
+    "id": 1797152874289,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「奨励」の読み方は何ですか？",
+    "question_my": "「奨励」(အားပေးတိုက်တွန်းခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じょうれい",
+        "romaji": "Jourei",
+        "is_correct": false,
+        "explain_my": "❌ 「奨」ရဲ့ ဖတ်ပုံက 「しょう」ဖြစ်တဲ့အတွက် 「じょうれい」မှား။"
+      },
+      {
+        "id": 2,
+        "text": "しょうり",
+        "romaji": "Shouri",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうり」= 「勝利」(အောင်ပွဲ)။ 「奨励」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "しょうれ",
+        "romaji": "Shoure",
+        "is_correct": false,
+        "explain_my": "❌ 「励」ရဲ့ ဖတ်ပုံက 「れい」ဖြစ်တဲ့အတွက် 「しょうれ」မှား။"
+      },
+      {
+        "id": 4,
+        "text": "しょうれい",
+        "romaji": "Shourei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「奨励」= しょうれい (အားပေးတိုက်တွန်းခြင်း)။ 「奨」= しょう · 「励」= れい။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 奨励 = しょうれい · 「奨」= しょう · 「励」= れい"
+  },
+  {
+    "id": 1797152874290,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「妨げる」の読み方は何ですか？",
+    "question_my": "「妨げる」(အနှောင့်အယှက်ပေးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さまたける",
+        "romaji": "Samatakeru",
+        "is_correct": false,
+        "explain_my": "❌ 「妨げる」= さまたげる။ 「さまたける」မှား။"
+      },
+      {
+        "id": 2,
+        "text": "さまたげる",
+        "romaji": "Samatageru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「妨げる」= さまたげる (အနှောင့်အယှက်ပေးသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "ぼうげる",
+        "romaji": "Bougeru",
+        "is_correct": false,
+        "explain_my": "❌ 「妨」ရဲ့ ခန်ဂျိဖတ်ပုံက 「ぼう」ဖြစ်ပေမဲ့ 「妨げる」ဖတ်ပုံက 「さまたげる」။"
+      },
+      {
+        "id": 4,
+        "text": "またがる",
+        "romaji": "Matagaru",
+        "is_correct": false,
+        "explain_my": "❌ 「またがる」= 「跨がる」(ခွသည်)။ 「妨げる」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 妨げる = さまたげる · 跨がる = またがる"
+  },
+  {
+    "id": 1797152874291,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「滞る」の読み方は何ですか？",
+    "question_my": "「滞る」(ရပ်တန့်နှောင့်နှေးသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たいる",
+        "romaji": "Tairu",
+        "is_correct": false,
+        "explain_my": "❌ 「滞」ရဲ့ ခန်ဂျိဖတ်ပုံက 「たい」ဖြစ်ပေမဲ့ 「滞る」ဖတ်ပုံက 「とどこおる」။"
+      },
+      {
+        "id": 2,
+        "text": "とどまる",
+        "romaji": "Todomaru",
+        "is_correct": false,
+        "explain_my": "❌ 「とどまる」= 「留まる」(ရပ်နေ)။ 「滞る」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "とどこおる",
+        "romaji": "Todokooru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「滞る」= とどこおる (ရပ်တန့်နှောင့်နှေးသည်)။"
+      },
+      {
+        "id": 4,
+        "text": "とどこる",
+        "romaji": "Todokoru",
+        "is_correct": false,
+        "explain_my": "❌ 「滞る」= とどこおる။ 「とどこる」မှာ 「お」တစ်လုံး လိုနေတယ်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 滞る = とどこおる · 留まる = とどまる"
+  },
+  {
+    "id": 1797152874292,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「衰える」の読み方は何ですか？",
+    "question_my": "「衰える」(ဆုတ်ယုတ်အားနည်းလာသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おとろえる",
+        "romaji": "Otoroeru",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「衰える」= おとろえる (ဆုတ်ယုတ်အားနည်းလာသည်)။"
+      },
+      {
+        "id": 2,
+        "text": "すいえる",
+        "romaji": "Suieru",
+        "is_correct": false,
+        "explain_my": "❌ 「衰」ရဲ့ ခန်ဂျိဖတ်ပုံက 「すい」ဖြစ်ပေမဲ့ 「衰える」ဖတ်ပုံက 「おとろえる」။"
+      },
+      {
+        "id": 3,
+        "text": "おとるえる",
+        "romaji": "Otorueru",
+        "is_correct": false,
+        "explain_my": "❌ 「衰える」= おとろえる။ 「おとるえる」မှား။"
+      },
+      {
+        "id": 4,
+        "text": "さかえる",
+        "romaji": "Sakaeru",
+        "is_correct": false,
+        "explain_my": "❌ 「さかえる」= 「栄える」(စည်ပင်)။ 「衰える」နဲ့ ဆန့်ကျင်ဘက်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 衰える = おとろえる · 栄える = さかえる"
+  },
+  {
+    "id": 1797152874293,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「培う」の読み方は何ですか？",
+    "question_my": "「培う」(ပျိုးထောင်မွေးမြူသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ばいう",
+        "romaji": "Baiu",
+        "is_correct": false,
+        "explain_my": "❌ 「培」ရဲ့ ခန်ဂျိဖတ်ပုံက 「ばい」ဖြစ်ပေမဲ့ 「培う」ဖတ်ပုံက 「つちかう」။"
+      },
+      {
+        "id": 2,
+        "text": "つちこう",
+        "romaji": "Tsuchikou",
+        "is_correct": false,
+        "explain_my": "❌ 「培う」= つちかう။ 「つちこう」မှား။"
+      },
+      {
+        "id": 3,
+        "text": "たがやす",
+        "romaji": "Tagayasu",
+        "is_correct": false,
+        "explain_my": "❌ 「たがやす」= 「耕す」(ထွန်ယက်)။ 「培う」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "つちかう",
+        "romaji": "Tsuchikau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「培う」= つちかう (ပျိုးထောင်မွေးမြူသည်)။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 培う = つちかう · 耕す = たがやす"
+  },
+  {
+    "id": 1797152874294,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「賄う」の読み方は何ですか？",
+    "question_my": "「賄う」(ကုန်ကျစရိတ်ကျခံသည်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "わいう",
+        "romaji": "Waiu",
+        "is_correct": false,
+        "explain_my": "❌ 「賄」ရဲ့ ခန်ဂျိဖတ်ပုံက 「わい」ဖြစ်ပေမဲ့ 「賄う」ဖတ်ပုံက 「まかなう」။"
+      },
+      {
+        "id": 2,
+        "text": "まかなう",
+        "romaji": "Makanau",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「賄う」= まかなう (ကုန်ကျစရိတ်ကျခံသည်)။"
+      },
+      {
+        "id": 3,
+        "text": "まかう",
+        "romaji": "Makau",
+        "is_correct": false,
+        "explain_my": "❌ 「賄う」= まかなう။ 「まかう」မှာ 「な」တစ်လုံး လိုနေတယ်။"
+      },
+      {
+        "id": 4,
+        "text": "になう",
+        "romaji": "Ninau",
+        "is_correct": false,
+        "explain_my": "❌ 「になう」= 「担う」(တာဝန်ယူ)။ 「賄う」နဲ့ မတူ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 賄う = まかなう · 担う = になう"
+  }
+]
