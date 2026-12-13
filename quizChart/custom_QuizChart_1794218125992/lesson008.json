@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126886858,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「非常」の読み方は何ですか？",
+    "question_my": "「非常」(အရေးပေါ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひじょう",
+        "romaji": "Hijou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「非常」= ひじょう (အရေးပေါ်)။ 「非」= ひ · 「常」= じょう。"
+      },
+      {
+        "id": 2,
+        "text": "ひしょう",
+        "romaji": "Hishou",
+        "is_correct": false,
+        "explain_my": "❌ 「ひしょう」လို့ မဖတ်ပါ။ အမှန်က 「非常」= ひじょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "じょうひ",
+        "romaji": "Jouhi",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうひ」လို့ မဖတ်ပါ။ အမှန်က 「非常」= ひじょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ひじょ",
+        "romaji": "Hijo",
+        "is_correct": false,
+        "explain_my": "❌ 「ひじょ」လို့ မဖတ်ပါ။ အမှန်က 「非常」= ひじょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 非常 = ひじょう · 「非」= ひ · 「常」= じょう"
+  },
+  {
+    "id": 1797126886859,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「表面」の読み方は何ですか？",
+    "question_my": "「表面」(မျက်နှာပြင်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ひょうべん",
+        "romaji": "Hyouben",
+        "is_correct": false,
+        "explain_my": "❌ 「ひょうべん」လို့ မဖတ်ပါ။ အမှန်က 「表面」= ひょうめん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ひょうめん",
+        "romaji": "Hyoumen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「表面」= ひょうめん (မျက်နှာပြင်)။ 「表」= ひょう · 「面」= めん。"
+      },
+      {
+        "id": 3,
+        "text": "めんひょう",
+        "romaji": "Menhyou",
+        "is_correct": false,
+        "explain_my": "❌ 「めんひょう」လို့ မဖတ်ပါ။ အမှန်က 「表面」= ひょうめん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ひょうめ",
+        "romaji": "Hyoume",
+        "is_correct": false,
+        "explain_my": "❌ 「ひょうめ」လို့ မဖတ်ပါ။ အမှန်က 「表面」= ひょうめん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 表面 = ひょうめん · 「表」= ひょう · 「面」= めん"
+  },
+  {
+    "id": 1797126886860,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「不足」の読み方は何ですか？",
+    "question_my": "「不足」(မလုံလောက်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふぞく",
+        "romaji": "Fuzoku",
+        "is_correct": false,
+        "explain_my": "❌ 「ふぞく」လို့ မဖတ်ပါ။ အမှန်က 「不足」= ふそく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "そくふ",
+        "romaji": "Sokufu",
+        "is_correct": false,
+        "explain_my": "❌ 「そくふ」လို့ မဖတ်ပါ။ အမှန်က 「不足」= ふそく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ふそく",
+        "romaji": "Fusoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「不足」= ふそく (မလုံလောက်မှု)။ 「不」= ふ · 「足」= そく。"
+      },
+      {
+        "id": 4,
+        "text": "ふそ",
+        "romaji": "Fuso",
+        "is_correct": false,
+        "explain_my": "❌ 「ふそ」လို့ မဖတ်ပါ။ အမှန်က 「不足」= ふそく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 不足 = ふそく · 「不」= ふ · 「足」= そく"
+  },
+  {
+    "id": 1797126886861,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「編集」の読み方は何ですか？",
+    "question_my": "「編集」(တည်းဖြတ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "へんじゅう",
+        "romaji": "Henjuu",
+        "is_correct": false,
+        "explain_my": "❌ 「へんじゅう」လို့ မဖတ်ပါ။ အမှန်က 「編集」= へんしゅう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅうへん",
+        "romaji": "Shuuhen",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうへん」လို့ မဖတ်ပါ။ အမှန်က 「編集」= へんしゅう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "へんしゅ",
+        "romaji": "Henshu",
+        "is_correct": false,
+        "explain_my": "❌ 「へんしゅ」လို့ မဖတ်ပါ။ အမှန်က 「編集」= へんしゅう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "へんしゅう",
+        "romaji": "Henshuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「編集」= へんしゅう (တည်းဖြတ်ခြင်း)။ 「編」= へん · 「集」= しゅう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 編集 = へんしゅう · 「編」= へん · 「集」= しゅう"
+  },
+  {
+    "id": 1797126886862,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「保留」の読み方は何ですか？",
+    "question_my": "「保留」(ဆိုင်းငံ့ထားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほりゅう",
+        "romaji": "Horyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「保留」= ほりゅう (ဆိုင်းငံ့ထားခြင်း)။ 「保」= ほ · 「留」= りゅう。"
+      },
+      {
+        "id": 2,
+        "text": "ほりゅ",
+        "romaji": "Horyu",
+        "is_correct": false,
+        "explain_my": "❌ 「ほりゅ」လို့ မဖတ်ပါ။ အမှန်က 「保留」= ほりゅう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "りゅうほ",
+        "romaji": "Ryuuho",
+        "is_correct": false,
+        "explain_my": "❌ 「りゅうほ」လို့ မဖတ်ပါ။ အမှန်က 「保留」= ほりゅう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ほるう",
+        "romaji": "Horuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ほるう」လို့ မဖတ်ပါ။ အမှန်က 「保留」= ほりゅう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 保留 = ほりゅう · 「保」= ほ · 「留」= りゅう"
+  },
+  {
+    "id": 1797126886863,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「迷惑」の読み方は何ですか？",
+    "question_my": "「迷惑」(အနှောင့်အယှက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "めいわ",
+        "romaji": "Meiwa",
+        "is_correct": false,
+        "explain_my": "❌ 「めいわ」လို့ မဖတ်ပါ။ အမှန်က 「迷惑」= めいわく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "めいわく",
+        "romaji": "Meiwaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「迷惑」= めいわく (အနှောင့်အယှက်)။ 「迷」= めい · 「惑」= わく。"
+      },
+      {
+        "id": 3,
+        "text": "わくめい",
+        "romaji": "Wakumei",
+        "is_correct": false,
+        "explain_my": "❌ 「わくめい」လို့ မဖတ်ပါ။ အမှန်က 「迷惑」= めいわく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "めいばく",
+        "romaji": "Meibaku",
+        "is_correct": false,
+        "explain_my": "❌ 「めいばく」လို့ မဖတ်ပါ။ အမှန်က 「迷惑」= めいわく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 迷惑 = めいわく · 「迷」= めい · 「惑」= わく"
+  },
+  {
+    "id": 1797126886864,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「役割」の読み方は何ですか？",
+    "question_my": "「役割」(အခန်းကဏ္ဍ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "やくわ",
+        "romaji": "Yakuwa",
+        "is_correct": false,
+        "explain_my": "❌ 「やくわ」လို့ မဖတ်ပါ။ အမှန်က 「役割」= やくわり ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "わりやく",
+        "romaji": "Wariyaku",
+        "is_correct": false,
+        "explain_my": "❌ 「わりやく」လို့ မဖတ်ပါ။ အမှန်က 「役割」= やくわり ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "やくわり",
+        "romaji": "Yakuwari",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「役割」= やくわり (အခန်းကဏ္ဍ)။ 「役」= やく · 「割」= わり。"
+      },
+      {
+        "id": 4,
+        "text": "やくばり",
+        "romaji": "Yakubari",
+        "is_correct": false,
+        "explain_my": "❌ 「やくばり」လို့ မဖတ်ပါ။ အမှန်က 「役割」= やくわり ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 役割 = やくわり · 「役」= やく · 「割」= わり"
+  },
+  {
+    "id": 1797126886865,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「要求」の読み方は何ですか？",
+    "question_my": "「要求」(တောင်းဆိုချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ようきゅ",
+        "romaji": "Youkyu",
+        "is_correct": false,
+        "explain_my": "❌ 「ようきゅ」လို့ မဖတ်ပါ။ အမှန်က 「要求」= ようきゅう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "きゅうよう",
+        "romaji": "Kyuuyou",
+        "is_correct": false,
+        "explain_my": "❌ 「きゅうよう」လို့ မဖတ်ပါ။ အမှန်က 「要求」= ようきゅう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ようぎゅう",
+        "romaji": "Yougyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ようぎゅう」လို့ မဖတ်ပါ။ အမှန်က 「要求」= ようきゅう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ようきゅう",
+        "romaji": "Youkyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「要求」= ようきゅう (တောင်းဆိုချက်)။ 「要」= よう · 「求」= きゅう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 要求 = ようきゅう · 「要」= よう · 「求」= きゅう"
+  },
+  {
+    "id": 1797126886866,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「離婚」の読み方は何ですか？",
+    "question_my": "「離婚」(ကွာရှင်းခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りこん",
+        "romaji": "Rikon",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「離婚」= りこん (ကွာရှင်းခြင်း)။ 「離」= り · 「婚」= こん。"
+      },
+      {
+        "id": 2,
+        "text": "りごん",
+        "romaji": "Rigon",
+        "is_correct": false,
+        "explain_my": "❌ 「りごん」လို့ မဖတ်ပါ။ အမှန်က 「離婚」= りこん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こんり",
+        "romaji": "Konri",
+        "is_correct": false,
+        "explain_my": "❌ 「こんり」လို့ မဖတ်ပါ။ အမှန်က 「離婚」= りこん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "りこ",
+        "romaji": "Riko",
+        "is_correct": false,
+        "explain_my": "❌ 「りこ」လို့ မဖတ်ပါ။ အမှန်က 「離婚」= りこん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 離婚 = りこん · 「離」= り · 「婚」= こん"
+  },
+  {
+    "id": 1797126886867,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「例外」の読み方は何ですか？",
+    "question_my": "「例外」(ခြွင်းချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "れいかい",
+        "romaji": "Reikai",
+        "is_correct": false,
+        "explain_my": "❌ 「れいかい」လို့ မဖတ်ပါ။ အမှန်က 「例外」= れいがい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "れいがい",
+        "romaji": "Reigai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「例外」= れいがい (ခြွင်းချက်)။ 「例」= れい · 「外」= がい。"
+      },
+      {
+        "id": 3,
+        "text": "がいれい",
+        "romaji": "Gairei",
+        "is_correct": false,
+        "explain_my": "❌ 「がいれい」လို့ မဖတ်ပါ။ အမှန်က 「例外」= れいがい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "れいが",
+        "romaji": "Reiga",
+        "is_correct": false,
+        "explain_my": "❌ 「れいが」လို့ မဖတ်ပါ။ အမှန်က 「例外」= れいがい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 例外 = れいがい · 「例」= れい · 「外」= がい"
+  },
+  {
+    "id": 1797126886868,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「論文」の読み方は何ですか？",
+    "question_my": "「論文」(စာတမ်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ろんふん",
+        "romaji": "Ronfun",
+        "is_correct": false,
+        "explain_my": "❌ 「ろんふん」လို့ မဖတ်ပါ။ အမှန်က 「論文」= ろんぶん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぶんろん",
+        "romaji": "Bunron",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶんろん」လို့ မဖတ်ပါ။ အမှန်က 「論文」= ろんぶん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ろんぶん",
+        "romaji": "Ronbun",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「論文」= ろんぶん (စာတမ်း)။ 「論」= ろん · 「文」= ぶん。"
+      },
+      {
+        "id": 4,
+        "text": "ろんぶ",
+        "romaji": "Ronbu",
+        "is_correct": false,
+        "explain_my": "❌ 「ろんぶ」လို့ မဖတ်ပါ။ အမှန်က 「論文」= ろんぶん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 論文 = ろんぶん · 「論」= ろん · 「文」= ぶん"
+  }
+]
