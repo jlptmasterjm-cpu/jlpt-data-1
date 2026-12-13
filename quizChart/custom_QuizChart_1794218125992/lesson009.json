@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126906604,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「影響」の読み方は何ですか？",
+    "question_my": "「影響」(သက်ရောက်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えいけい",
+        "romaji": "Eikei",
+        "is_correct": false,
+        "explain_my": "❌ 「えいけい」လို့ မဖတ်ပါ။ အမှန်က 「影響」= えいきょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "えいきょう",
+        "romaji": "Eikyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「影響」= えいきょう (သက်ရောက်မှု)။ 「影」= えい · 「響」= きょう。"
+      },
+      {
+        "id": 3,
+        "text": "きょうえい",
+        "romaji": "Kyouei",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうえい」လို့ မဖတ်ပါ။ အမှန်က 「影響」= えいきょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "えいきょ",
+        "romaji": "Eikyo",
+        "is_correct": false,
+        "explain_my": "❌ 「えいきょ」လို့ မဖတ်ပါ။ အမှန်က 「影響」= えいきょう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 影響 = えいきょう · 「影」= えい · 「響」= きょう"
+  },
+  {
+    "id": 1797126906605,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「遠慮」の読み方は何ですか？",
+    "question_my": "「遠慮」(အားနာခြင်း/ရှောင်ကြဉ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えんりょう",
+        "romaji": "Enryou",
+        "is_correct": false,
+        "explain_my": "❌ 「えんりょう」လို့ မဖတ်ပါ။ အမှန်က 「遠慮」= えんりょ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "りょえん",
+        "romaji": "Ryoen",
+        "is_correct": false,
+        "explain_my": "❌ 「りょえん」လို့ မဖတ်ပါ။ အမှန်က 「遠慮」= えんりょ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "えんりょ",
+        "romaji": "Enryo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「遠慮」= えんりょ (အားနာခြင်း/ရှောင်ကြဉ်ခြင်း)။ 「遠」= えん · 「慮」= りょ。"
+      },
+      {
+        "id": 4,
+        "text": "えんろ",
+        "romaji": "Enro",
+        "is_correct": false,
+        "explain_my": "❌ 「えんろ」လို့ မဖတ်ပါ။ အမှန်က 「遠慮」= えんりょ ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 遠慮 = えんりょ · 「遠」= えん · 「慮」= りょ"
+  },
+  {
+    "id": 1797126906606,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「解決」の読み方は何ですか？",
+    "question_my": "「解決」(ဖြေရှင်းချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいげつ",
+        "romaji": "Kaigetsu",
+        "is_correct": false,
+        "explain_my": "❌ 「かいげつ」လို့ မဖတ်ပါ။ အမှန်က 「解決」= かいけつ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "けつかい",
+        "romaji": "Ketsukai",
+        "is_correct": false,
+        "explain_my": "❌ 「けつかい」လို့ မဖတ်ပါ။ အမှန်က 「解決」= かいけつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "かいけ",
+        "romaji": "Kaike",
+        "is_correct": false,
+        "explain_my": "❌ 「かいけ」လို့ မဖတ်ပါ။ အမှန်က 「解決」= かいけつ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かいけつ",
+        "romaji": "Kaiketsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「解決」= かいけつ (ဖြေရှင်းချက်)။ 「解」= かい · 「決」= けつ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 解決 = かいけつ · 「解」= かい · 「決」= けつ"
+  },
+  {
+    "id": 1797126906607,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「記憶」の読み方は何ですか？",
+    "question_my": "「記憶」(မှတ်ဉာဏ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きおく",
+        "romaji": "Kioku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「記憶」= きおく (မှတ်ဉာဏ်)။ 「記」= き · 「憶」= おく。"
+      },
+      {
+        "id": 2,
+        "text": "きょく",
+        "romaji": "Kyoku",
+        "is_correct": false,
+        "explain_my": "❌ 「きょく」လို့ မဖတ်ပါ။ အမှန်က 「記憶」= きおく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "おくき",
+        "romaji": "Okuki",
+        "is_correct": false,
+        "explain_my": "❌ 「おくき」လို့ မဖတ်ပါ။ အမှန်က 「記憶」= きおく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きお",
+        "romaji": "Kio",
+        "is_correct": false,
+        "explain_my": "❌ 「きお」လို့ မဖတ်ပါ။ အမှန်က 「記憶」= きおく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 記憶 = きおく · 「記」= き · 「憶」= おく"
+  },
+  {
+    "id": 1797126906608,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「競争」の読み方は何ですか？",
+    "question_my": "「競争」(ပြိုင်ဆိုင်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "きょうぞう",
+        "romaji": "Kyouzou",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうぞう」လို့ မဖတ်ပါ။ အမှန်က 「競争」= きょうそう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "きょうそう",
+        "romaji": "Kyousou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「競争」= きょうそう (ပြိုင်ဆိုင်မှု)။ 「競」= きょう · 「争」= そう。"
+      },
+      {
+        "id": 3,
+        "text": "そうきょう",
+        "romaji": "Soukyou",
+        "is_correct": false,
+        "explain_my": "❌ 「そうきょう」လို့ မဖတ်ပါ။ အမှန်က 「競争」= きょうそう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きょうそ",
+        "romaji": "Kyouso",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうそ」လို့ မဖတ်ပါ။ အမှန်က 「競争」= きょうそう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 競争 = きょうそう · 「競」= きょう · 「争」= そう"
+  },
+  {
+    "id": 1797126906609,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「経験」の読み方は何ですか？",
+    "question_my": "「経験」(အတွေ့အကြုံ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けいげん",
+        "romaji": "Keigen",
+        "is_correct": false,
+        "explain_my": "❌ 「けいげん」လို့ မဖတ်ပါ။ အမှန်က 「経験」= けいけん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "けんけい",
+        "romaji": "Kenkei",
+        "is_correct": false,
+        "explain_my": "❌ 「けんけい」လို့ မဖတ်ပါ။ အမှန်က 「経験」= けいけん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "けいけん",
+        "romaji": "Keiken",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「経験」= けいけん (အတွေ့အကြုံ)။ 「経」= けい · 「験」= けん。"
+      },
+      {
+        "id": 4,
+        "text": "けいけ",
+        "romaji": "Keike",
+        "is_correct": false,
+        "explain_my": "❌ 「けいけ」လို့ မဖတ်ပါ။ အမှန်က 「経験」= けいけん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 経験 = けいけん · 「経」= けい · 「験」= けん"
+  },
+  {
+    "id": 1797126906610,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「芸術」の読み方は何ですか？",
+    "question_my": "「芸術」(အနုပညာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "げいしゅつ",
+        "romaji": "Geishutsu",
+        "is_correct": false,
+        "explain_my": "❌ 「げいしゅつ」လို့ မဖတ်ပါ။ အမှန်က 「芸術」= げいじゅつ ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅつげい",
+        "romaji": "Jutsugei",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅつげい」လို့ မဖတ်ပါ။ အမှန်က 「芸術」= げいじゅつ ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "げいじゅ",
+        "romaji": "Geiju",
+        "is_correct": false,
+        "explain_my": "❌ 「げいじゅ」လို့ မဖတ်ပါ။ အမှန်က 「芸術」= げいじゅつ ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "げいじゅつ",
+        "romaji": "Geijutsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「芸術」= げいじゅつ (အနုပညာ)။ 「芸」= げい · 「術」= じゅつ。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 芸術 = げいじゅつ · 「芸」= げい · 「術」= じゅつ"
+  },
+  {
+    "id": 1797126906611,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「原因」の読み方は何ですか？",
+    "question_my": "「原因」(အကြောင်းရင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "げんいん",
+        "romaji": "Gen'in",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「原因」= げんいん (အကြောင်းရင်း)။ 「原」= げん · 「因」= いん。"
+      },
+      {
+        "id": 2,
+        "text": "げんにん",
+        "romaji": "Gennin",
+        "is_correct": false,
+        "explain_my": "❌ 「げんにん」လို့ မဖတ်ပါ။ အမှန်က 「原因」= げんいん ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いんげん",
+        "romaji": "Ingen",
+        "is_correct": false,
+        "explain_my": "❌ 「いんげん」လို့ မဖတ်ပါ။ အမှန်က 「原因」= げんいん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "げんい",
+        "romaji": "Gen'i",
+        "is_correct": false,
+        "explain_my": "❌ 「げんい」လို့ မဖတ်ပါ။ အမှန်က 「原因」= げんいん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 原因 = げんいん · 「原」= げん · 「因」= いん"
+  },
+  {
+    "id": 1797126906612,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「効果」の読み方は何ですか？",
+    "question_my": "「効果」(အကျိုးသက်ရောက်မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうが",
+        "romaji": "Kouga",
+        "is_correct": false,
+        "explain_my": "❌ 「こうが」လို့ မဖတ်ပါ။ အမှန်က 「効果」= こうか ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "こうか",
+        "romaji": "Kouka",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「効果」= こうか (အကျိုးသက်ရောက်မှု)။ 「効」= こう · 「果」= か。"
+      },
+      {
+        "id": 3,
+        "text": "かこう",
+        "romaji": "Kakou",
+        "is_correct": false,
+        "explain_my": "❌ 「かこう」လို့ မဖတ်ပါ။ အမှန်က 「効果」= こうか ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こうけ",
+        "romaji": "Kouke",
+        "is_correct": false,
+        "explain_my": "❌ 「こうけ」လို့ မဖတ်ပါ။ အမှန်က 「効果」= こうか ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 効果 = こうか · 「効」= こう · 「果」= か"
+  },
+  {
+    "id": 1797126906613,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「広告」の読み方は何ですか？",
+    "question_my": "「広告」(ကြော်ငြာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうごく",
+        "romaji": "Kougoku",
+        "is_correct": false,
+        "explain_my": "❌ 「こうごく」လို့ မဖတ်ပါ။ အမှန်က 「広告」= こうこく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "こくこう",
+        "romaji": "Kokukou",
+        "is_correct": false,
+        "explain_my": "❌ 「こくこう」လို့ မဖတ်ပါ။ အမှန်က 「広告」= こうこく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こうこく",
+        "romaji": "Koukoku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「広告」= こうこく (ကြော်ငြာ)။ 「広」= こう · 「告」= こく。"
+      },
+      {
+        "id": 4,
+        "text": "こうこ",
+        "romaji": "Kouko",
+        "is_correct": false,
+        "explain_my": "❌ 「こうこ」လို့ မဖတ်ပါ။ အမှန်က 「広告」= こうこく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 広告 = こうこく · 「広」= こう · 「告」= こく"
+  },
+  {
+    "id": 1797126906614,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「幸福」の読み方は何ですか？",
+    "question_my": "「幸福」(ပျော်ရွှင်ချမ်းမြေ့မှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "こうぶく",
+        "romaji": "Koubuku",
+        "is_correct": false,
+        "explain_my": "❌ 「こうぶく」လို့ မဖတ်ပါ။ အမှန်က 「幸福」= こうふく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ふくこう",
+        "romaji": "Fukukou",
+        "is_correct": false,
+        "explain_my": "❌ 「ふくこう」လို့ မဖတ်ပါ။ အမှန်က 「幸福」= こうふく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "こうふ",
+        "romaji": "Koufu",
+        "is_correct": false,
+        "explain_my": "❌ 「こうふ」လို့ မဖတ်ပါ။ အမှန်က 「幸福」= こうふく ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "こうふく",
+        "romaji": "Koufuku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「幸福」= こうふく (ပျော်ရွှင်ချမ်းမြေ့မှု)။ 「幸」= こう · 「福」= ふく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 幸福 = こうふく · 「幸」= こう · 「福」= ふく"
+  }
+]
