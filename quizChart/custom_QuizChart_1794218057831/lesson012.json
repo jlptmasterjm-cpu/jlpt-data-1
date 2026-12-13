@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153455218,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「方針」の読み方は何ですか？",
+    "question_my": "「方針」(မူဝါဒလမ်းညွှန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ほうしん",
+        "romaji": "Houshin",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「方針」= ほうしん (မူဝါဒလမ်းညွှန်)။ 「方」= ほう · 「針」= しん。"
+      },
+      {
+        "id": 2,
+        "text": "ほうっしん",
+        "romaji": "Housshin",
+        "is_correct": false,
+        "explain_my": "❌ 「ほうっしん」လို့ မဖတ်ပါ။ အမှန်က 「方針」= ほうしん (「方」= ほう · 「針」= しん) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ほうし",
+        "romaji": "Houshi",
+        "is_correct": false,
+        "explain_my": "❌ 「ほうし」လို့ မဖတ်ပါ။ အမှန်က 「方針」= ほうしん (「方」= ほう · 「針」= しん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ほうしんう",
+        "romaji": "Houshin'u",
+        "is_correct": false,
+        "explain_my": "❌ 「ほうしんう」လို့ မဖတ်ပါ။ အမှန်က 「方針」= ほうしん (「方」= ほう · 「針」= しん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 方針 = ほうしん · 「方」= ほう · 「針」= しん"
+  },
+  {
+    "id": 1797153455219,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「対策」の読み方は何ですか？",
+    "question_my": "「対策」(တန်ပြန်ဆောင်ရွက်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さくたい",
+        "romaji": "Sakutai",
+        "is_correct": false,
+        "explain_my": "❌ 「さくたい」လို့ မဖတ်ပါ။ အမှန်က 「対策」= たいさく (「対」= たい · 「策」= さく) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "たいさく",
+        "romaji": "Taisaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「対策」= たいさく (တန်ပြန်ဆောင်ရွက်ချက်)။ 「対」= たい · 「策」= さく。"
+      },
+      {
+        "id": 3,
+        "text": "たいざぐ",
+        "romaji": "Taizagu",
+        "is_correct": false,
+        "explain_my": "❌ 「たいざぐ」လို့ မဖတ်ပါ။ အမှန်က 「対策」= たいさく (「対」= たい · 「策」= さく) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "だいさく",
+        "romaji": "Daisaku",
+        "is_correct": false,
+        "explain_my": "❌ 「だいさく」လို့ မဖတ်ပါ။ အမှန်က 「対策」= たいさく (「対」= たい · 「策」= さく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 対策 = たいさく · 「対」= たい · 「策」= さく"
+  },
+  {
+    "id": 1797153455220,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「措置」の読み方は何ですか？",
+    "question_my": "「措置」(ဆောင်ရွက်ချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そぢ",
+        "romaji": "Soji",
+        "is_correct": false,
+        "explain_my": "❌ 「そぢ」လို့ မဖတ်ပါ။ အမှန်က 「措置」= そち (「措」= そ · 「置」= ち) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぞち",
+        "romaji": "Zochi",
+        "is_correct": false,
+        "explain_my": "❌ 「ぞち」လို့ မဖတ်ပါ။ အမှန်က 「措置」= そち (「措」= そ · 「置」= ち) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "そち",
+        "romaji": "Sochi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「措置」= そち (ဆောင်ရွက်ချက်)။ 「措」= そ · 「置」= ち。"
+      },
+      {
+        "id": 4,
+        "text": "そっち",
+        "romaji": "Socchi",
+        "is_correct": false,
+        "explain_my": "❌ 「そっち」လို့ မဖတ်ပါ။ အမှန်က 「措置」= そち (「措」= そ · 「置」= ち) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 措置 = そち · 「措」= そ · 「置」= ち"
+  },
+  {
+    "id": 1797153455221,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「打開」の読み方は何ですか？",
+    "question_my": "「打開」(အကျပ်အတည်း ဖြေရှင်းခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たかい",
+        "romaji": "Takai",
+        "is_correct": false,
+        "explain_my": "❌ 「たかい」လို့ မဖတ်ပါ။ အမှန်က 「打開」= だかい (「打」= だ · 「開」= かい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "だか",
+        "romaji": "Daka",
+        "is_correct": false,
+        "explain_my": "❌ 「だか」လို့ မဖတ်ပါ။ အမှန်က 「打開」= だかい (「打」= だ · 「開」= かい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "だっかい",
+        "romaji": "Dakkai",
+        "is_correct": false,
+        "explain_my": "❌ 「だっかい」လို့ မဖတ်ပါ။ အမှန်က 「打開」= だかい (「打」= だ · 「開」= かい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "だかい",
+        "romaji": "Dakai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「打開」= だかい (အကျပ်အတည်း ဖြေရှင်းခြင်း)။ 「打」= だ · 「開」= かい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 打開 = だかい · 「打」= だ · 「開」= かい"
+  },
+  {
+    "id": 1797153455222,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「誤謬」の読み方は何ですか？",
+    "question_my": "「誤謬」(အမှားအယွင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ごびゅう",
+        "romaji": "Gobyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「誤謬」= ごびゅう (အမှားအယွင်း)။ 「誤」= ご · 「謬」= びゅう。"
+      },
+      {
+        "id": 2,
+        "text": "ごっびゅう",
+        "romaji": "Gobbyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ごっびゅう」လို့ မဖတ်ပါ။ အမှန်က 「誤謬」= ごびゅう (「誤」= ご · 「謬」= びゅう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ごびゅ",
+        "romaji": "Gobyu",
+        "is_correct": false,
+        "explain_my": "❌ 「ごびゅ」လို့ မဖတ်ပါ။ အမှန်က 「誤謬」= ごびゅう (「誤」= ご · 「謬」= びゅう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ごびゅうい",
+        "romaji": "Gobyuui",
+        "is_correct": false,
+        "explain_my": "❌ 「ごびゅうい」လို့ မဖတ်ပါ။ အမှန်က 「誤謬」= ごびゅう (「誤」= ご · 「謬」= びゅう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 誤謬 = ごびゅう · 「誤」= ご · 「謬」= びゅう"
+  },
+  {
+    "id": 1797153455223,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「差異」の読み方は何ですか？",
+    "question_my": "「差異」(ကွာခြားချက်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さっい",
+        "romaji": "Saii",
+        "is_correct": false,
+        "explain_my": "❌ 「さっい」လို့ မဖတ်ပါ။ အမှန်က 「差異」= さい (「差」= さ · 「異」= い) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "さい",
+        "romaji": "Sai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「差異」= さい (ကွာခြားချက်)။ 「差」= さ · 「異」= い。"
+      },
+      {
+        "id": 3,
+        "text": "さいう",
+        "romaji": "Saiu",
+        "is_correct": false,
+        "explain_my": "❌ 「さいう」လို့ မဖတ်ပါ။ အမှန်က 「差異」= さい (「差」= さ · 「異」= い) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いさ",
+        "romaji": "Isa",
+        "is_correct": false,
+        "explain_my": "❌ 「いさ」လို့ မဖတ်ပါ။ အမှန်က 「差異」= さい (「差」= さ · 「異」= い) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 差異 = さい · 「差」= さ · 「異」= い"
+  },
+  {
+    "id": 1797153455224,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「分類」の読み方は何ですか？",
+    "question_my": "「分類」(အမျိုးအစားခွဲခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ふんるい",
+        "romaji": "Funrui",
+        "is_correct": false,
+        "explain_my": "❌ 「ふんるい」လို့ မဖတ်ပါ။ အမှန်က 「分類」= ぶんるい (「分」= ぶん · 「類」= るい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぶんっるい",
+        "romaji": "Bunrrui",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶんっるい」လို့ မဖတ်ပါ။ အမှန်က 「分類」= ぶんるい (「分」= ぶん · 「類」= るい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぶんるい",
+        "romaji": "Bunrui",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「分類」= ぶんるい (အမျိုးအစားခွဲခြင်း)။ 「分」= ぶん · 「類」= るい。"
+      },
+      {
+        "id": 4,
+        "text": "ぶんる",
+        "romaji": "Bunru",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶんる」လို့ မဖတ်ပါ။ အမှန်က 「分類」= ぶんるい (「分」= ぶん · 「類」= るい) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 分類 = ぶんるい · 「分」= ぶん · 「類」= るい"
+  },
+  {
+    "id": 1797153455225,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「範疇」の読み方は何ですか？",
+    "question_my": "「範疇」(အမျိုးအစားနယ်ပယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "はんちゅ",
+        "romaji": "Hanchu",
+        "is_correct": false,
+        "explain_my": "❌ 「はんちゅ」လို့ မဖတ်ပါ။ အမှန်က 「範疇」= はんちゅう (「範」= はん · 「疇」= ちゅう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "はんっちゅう",
+        "romaji": "Hancchuu",
+        "is_correct": false,
+        "explain_my": "❌ 「はんっちゅう」လို့ မဖတ်ပါ။ အမှန်က 「範疇」= はんちゅう (「範」= はん · 「疇」= ちゅう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "はんちゅうい",
+        "romaji": "Hanchuui",
+        "is_correct": false,
+        "explain_my": "❌ 「はんちゅうい」လို့ မဖတ်ပါ။ အမှန်က 「範疇」= はんちゅう (「範」= はん · 「疇」= ちゅう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "はんちゅう",
+        "romaji": "Hanchuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「範疇」= はんちゅう (အမျိုးအစားနယ်ပယ်)။ 「範」= はん · 「疇」= ちゅう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 範疇 = はんちゅう · 「範」= はん · 「疇」= ちゅう"
+  },
+  {
+    "id": 1797153455226,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「領域」の読み方は何ですか？",
+    "question_my": "「領域」(နယ်ပယ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "りょういき",
+        "romaji": "Ryouiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「領域」= りょういき (နယ်ပယ်)။ 「領」= りょう · 「域」= いき。"
+      },
+      {
+        "id": 2,
+        "text": "いきりょう",
+        "romaji": "Ikiryou",
+        "is_correct": false,
+        "explain_my": "❌ 「いきりょう」လို့ မဖတ်ပါ။ အမှန်က 「領域」= りょういき (「領」= りょう · 「域」= いき) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "りょういぎ",
+        "romaji": "Ryouigi",
+        "is_correct": false,
+        "explain_my": "❌ 「りょういぎ」လို့ မဖတ်ပါ။ အမှန်က 「領域」= りょういき (「領」= りょう · 「域」= いき) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "りょいき",
+        "romaji": "Ryoiki",
+        "is_correct": false,
+        "explain_my": "❌ 「りょいき」လို့ မဖတ်ပါ။ အမှန်က 「領域」= りょういき (「領」= りょう · 「域」= いき) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 領域 = りょういき · 「領」= りょう · 「域」= いき"
+  },
+  {
+    "id": 1797153455227,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「部門」の読み方は何ですか？",
+    "question_my": "「部門」(ဌာန) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぶも",
+        "romaji": "Bumo",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶも」လို့ မဖတ်ပါ။ အမှန်က 「部門」= ぶもん (「部」= ぶ · 「門」= もん) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぶもん",
+        "romaji": "Bumon",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「部門」= ぶもん (ဌာန)။ 「部」= ぶ · 「門」= もん。"
+      },
+      {
+        "id": 3,
+        "text": "ぶもんう",
+        "romaji": "Bumon'u",
+        "is_correct": false,
+        "explain_my": "❌ 「ぶもんう」လို့ မဖတ်ပါ။ အမှန်က 「部門」= ぶもん (「部」= ぶ · 「門」= もん) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "もんぶ",
+        "romaji": "Monbu",
+        "is_correct": false,
+        "explain_my": "❌ 「もんぶ」လို့ မဖတ်ပါ။ အမှန်က 「部門」= ぶもん (「部」= ぶ · 「門」= もん) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 部門 = ぶもん · 「部」= ぶ · 「門」= もん"
+  },
+  {
+    "id": 1797153455228,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「団体」の読み方は何ですか？",
+    "question_my": "「団体」(အဖွဲ့အစည်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "だんたいう",
+        "romaji": "Dantaiu",
+        "is_correct": false,
+        "explain_my": "❌ 「だんたいう」လို့ မဖတ်ပါ။ အမှန်က 「団体」= だんたい (「団」= だん · 「体」= たい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "だたい",
+        "romaji": "Datai",
+        "is_correct": false,
+        "explain_my": "❌ 「だたい」လို့ မဖတ်ပါ။ အမှန်က 「団体」= だんたい (「団」= だん · 「体」= たい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "だんたい",
+        "romaji": "Dantai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「団体」= だんたい (အဖွဲ့အစည်း)။ 「団」= だん · 「体」= たい。"
+      },
+      {
+        "id": 4,
+        "text": "たいだん",
+        "romaji": "Taidan",
+        "is_correct": false,
+        "explain_my": "❌ 「たいだん」လို့ မဖတ်ပါ။ အမှန်က 「団体」= だんたい (「団」= だん · 「体」= たい) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 団体 = だんたい · 「団」= だん · 「体」= たい"
+  }
+]
