@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797153177985,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「雌雄」の読み方は何ですか？",
+    "question_my": "「雌雄」(အထီးအမ / အနိုင်အရှုံး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゆうい",
+        "romaji": "Shiyuui",
+        "is_correct": false,
+        "explain_my": "❌ 「しゆうい」လို့ မဖတ်ပါ။ အမှန်က 「雌雄」= しゆう (「雌」= し · 「雄」= ゆう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しゆう",
+        "romaji": "Shiyuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「雌雄」= しゆう (အထီးအမ / အနိုင်အရှုံး)။ 「雌」= し · 「雄」= ゆう。"
+      },
+      {
+        "id": 3,
+        "text": "ゆうし",
+        "romaji": "Yuushi",
+        "is_correct": false,
+        "explain_my": "❌ 「ゆうし」လို့ မဖတ်ပါ။ အမှန်က 「雌雄」= しゆう (「雌」= し · 「雄」= ゆう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "じゆう",
+        "romaji": "Jiyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「じゆう」လို့ မဖတ်ပါ။ အမှန်က 「雌雄」= しゆう (「雌」= し · 「雄」= ゆう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 雌雄 = しゆう · 「雌」= し · 「雄」= ゆう"
+  },
+  {
+    "id": 1797153177986,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「羞恥」の読み方は何ですか？",
+    "question_my": "「羞恥」(ရှက်ရွံ့ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちしゅう",
+        "romaji": "Chishuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちしゅう」လို့ မဖတ်ပါ။ အမှန်က 「羞恥」= しゅうち (「羞」= しゅう · 「恥」= ち) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しゅうぢ",
+        "romaji": "Shuuji",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうぢ」လို့ မဖတ်ပါ။ အမှန်က 「羞恥」= しゅうち (「羞」= しゅう · 「恥」= ち) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅうち",
+        "romaji": "Shuuchi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「羞恥」= しゅうち (ရှက်ရွံ့ခြင်း)။ 「羞」= しゅう · 「恥」= ち。"
+      },
+      {
+        "id": 4,
+        "text": "じゅうち",
+        "romaji": "Juuchi",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうち」လို့ မဖတ်ပါ။ အမှန်က 「羞恥」= しゅうち (「羞」= しゅう · 「恥」= ち) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 羞恥 = しゅうち · 「羞」= しゅう · 「恥」= ち"
+  },
+  {
+    "id": 1797153177987,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「粛清」の読み方は何ですか？",
+    "question_my": "「粛清」(ရှင်းလင်းသုတ်သင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しゅくぜい",
+        "romaji": "Shukuzei",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくぜい」လို့ မဖတ်ပါ။ အမှန်က 「粛清」= しゅくせい (「粛」= しゅく · 「清」= せい) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "じゅぐせい",
+        "romaji": "Jugusei",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅぐせい」လို့ မဖတ်ပါ။ အမှန်က 「粛清」= しゅくせい (「粛」= しゅく · 「清」= せい) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅくせ",
+        "romaji": "Shukuse",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅくせ」လို့ မဖတ်ပါ။ အမှန်က 「粛清」= しゅくせい (「粛」= しゅく · 「清」= せい) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しゅくせい",
+        "romaji": "Shukusei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「粛清」= しゅくせい (ရှင်းလင်းသုတ်သင်ခြင်း)။ 「粛」= しゅく · 「清」= せい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 粛清 = しゅくせい · 「粛」= しゅく · 「清」= せい"
+  },
+  {
+    "id": 1797153177988,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「衝突」の読み方は何ですか？",
+    "question_my": "「衝突」(တိုက်မိခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しょうとつ",
+        "romaji": "Shoutotsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「衝突」= しょうとつ (တိုက်မိခြင်း)။ 「衝」= しょう · 「突」= とつ。"
+      },
+      {
+        "id": 2,
+        "text": "じょうとつ",
+        "romaji": "Joutotsu",
+        "is_correct": false,
+        "explain_my": "❌ 「じょうとつ」လို့ မဖတ်ပါ။ အမှန်က 「衝突」= しょうとつ (「衝」= しょう · 「突」= とつ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しょとつ",
+        "romaji": "Shototsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しょとつ」လို့ မဖတ်ပါ။ အမှန်က 「衝突」= しょうとつ (「衝」= しょう · 「突」= とつ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しょうっとつ",
+        "romaji": "Shouttotsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうっとつ」လို့ မဖတ်ပါ။ အမှန်က 「衝突」= しょうとつ (「衝」= しょう · 「突」= とつ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 衝突 = しょうとつ · 「衝」= しょう · 「突」= とつ"
+  },
+  {
+    "id": 1797153177989,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「辛辣」の読み方は何ですか？",
+    "question_my": "「辛辣」(ပြင်းထန်စူးရှသော (စကား)) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "しんっらつ",
+        "romaji": "Shinrratsu",
+        "is_correct": false,
+        "explain_my": "❌ 「しんっらつ」လို့ မဖတ်ပါ။ အမှန်က 「辛辣」= しんらつ (「辛」= しん · 「辣」= らつ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "しんらつ",
+        "romaji": "Shinratsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「辛辣」= しんらつ (ပြင်းထန်စူးရှသော (စကား))။ 「辛」= しん · 「辣」= らつ。"
+      },
+      {
+        "id": 3,
+        "text": "しんら",
+        "romaji": "Shinra",
+        "is_correct": false,
+        "explain_my": "❌ 「しんら」လို့ မဖတ်ပါ။ အမှန်က 「辛辣」= しんらつ (「辛」= しん · 「辣」= らつ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "しんらつう",
+        "romaji": "Shinratsuu",
+        "is_correct": false,
+        "explain_my": "❌ 「しんらつう」လို့ မဖတ်ပါ။ အမှန်က 「辛辣」= しんらつ (「辛」= しん · 「辣」= らつ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 辛辣 = しんらつ · 「辛」= しん · 「辣」= らつ"
+  },
+  {
+    "id": 1797153177990,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「脆弱」の読み方は何ですか？",
+    "question_my": "「脆弱」(ပျော့ညံ့အားနည်းသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぜいっじゃく",
+        "romaji": "Zeijjaku",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜいっじゃく」လို့ မဖတ်ပါ။ အမှန်က 「脆弱」= ぜいじゃく (「脆」= ぜい · 「弱」= じゃく) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ぜいじゃ",
+        "romaji": "Zeija",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜいじゃ」လို့ မဖတ်ပါ။ အမှန်က 「脆弱」= ぜいじゃく (「脆」= ぜい · 「弱」= じゃく) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぜいじゃく",
+        "romaji": "Zeijaku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「脆弱」= ぜいじゃく (ပျော့ညံ့အားနည်းသော)။ 「脆」= ぜい · 「弱」= じゃく。"
+      },
+      {
+        "id": 4,
+        "text": "ぜいじゃくう",
+        "romaji": "Zeijakuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜいじゃくう」လို့ မဖတ်ပါ။ အမှန်က 「脆弱」= ぜいじゃく (「脆」= ぜい · 「弱」= じゃく) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 脆弱 = ぜいじゃく · 「脆」= ぜい · 「弱」= じゃく"
+  },
+  {
+    "id": 1797153177991,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「素朴」の読み方は何ですか？",
+    "question_my": "「素朴」(ရိုးရှင်းသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そぼ",
+        "romaji": "Sobo",
+        "is_correct": false,
+        "explain_my": "❌ 「そぼ」လို့ မဖတ်ပါ။ အမှန်က 「素朴」= そぼく (「素」= そ · 「朴」= ぼく) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "そぼくう",
+        "romaji": "Sobokuu",
+        "is_correct": false,
+        "explain_my": "❌ 「そぼくう」လို့ မဖတ်ပါ။ အမှန်က 「素朴」= そぼく (「素」= そ · 「朴」= ぼく) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ぼくそ",
+        "romaji": "Bokuso",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼくそ」လို့ မဖတ်ပါ။ အမှန်က 「素朴」= そぼく (「素」= そ · 「朴」= ぼく) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "そぼく",
+        "romaji": "Soboku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「素朴」= そぼく (ရိုးရှင်းသော)။ 「素」= そ · 「朴」= ぼく。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 素朴 = そぼく · 「素」= そ · 「朴」= ぼく"
+  },
+  {
+    "id": 1797153177992,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「妥当」の読み方は何ですか？",
+    "question_my": "「妥当」(သင့်လျော်မှန်ကန်သော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "だとう",
+        "romaji": "Datou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「妥当」= だとう (သင့်လျော်မှန်ကန်သော)။ 「妥」= だ · 「当」= とう。"
+      },
+      {
+        "id": 2,
+        "text": "だとうい",
+        "romaji": "Datoui",
+        "is_correct": false,
+        "explain_my": "❌ 「だとうい」လို့ မဖတ်ပါ။ အမှန်က 「妥当」= だとう (「妥」= だ · 「当」= とう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "とうだ",
+        "romaji": "Touda",
+        "is_correct": false,
+        "explain_my": "❌ 「とうだ」လို့ မဖတ်ပါ။ အမှန်က 「妥当」= だとう (「妥」= だ · 「当」= とう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "だどう",
+        "romaji": "Dadou",
+        "is_correct": false,
+        "explain_my": "❌ 「だどう」လို့ မဖတ်ပါ။ အမှန်က 「妥当」= だとう (「妥」= だ · 「当」= とう) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 妥当 = だとう · 「妥」= だ · 「当」= とう"
+  },
+  {
+    "id": 1797153177993,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「陳腐」の読み方は何ですか？",
+    "question_my": "「陳腐」(ဟောင်းနွမ်းရိုးအီသော) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちぷ",
+        "romaji": "Chipu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちぷ」လို့ မဖတ်ပါ။ အမှန်က 「陳腐」= ちんぷ (「陳」= ちん · 「腐」= ぷ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ちんぷ",
+        "romaji": "Chinpu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「陳腐」= ちんぷ (ဟောင်းနွမ်းရိုးအီသော)။ 「陳」= ちん · 「腐」= ぷ。"
+      },
+      {
+        "id": 3,
+        "text": "ぷちん",
+        "romaji": "Puchin",
+        "is_correct": false,
+        "explain_my": "❌ 「ぷちん」လို့ မဖတ်ပါ။ အမှန်က 「陳腐」= ちんぷ (「陳」= ちん · 「腐」= ぷ) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ちんぶ",
+        "romaji": "Chinbu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちんぶ」လို့ မဖတ်ပါ။ အမှန်က 「陳腐」= ちんぷ (「陳」= ちん · 「腐」= ぷ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 陳腐 = ちんぷ · 「陳」= ちん · 「腐」= ぷ"
+  },
+  {
+    "id": 1797153177994,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「派閥」の読み方は何ですか？",
+    "question_my": "「派閥」(အုပ်စုဂိုဏ်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ははづ",
+        "romaji": "Hahazu",
+        "is_correct": false,
+        "explain_my": "❌ 「ははづ」လို့ မဖတ်ပါ။ အမှန်က 「派閥」= はばつ (「派」= は · 「閥」= ばつ) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ばばつ",
+        "romaji": "Babatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「ばばつ」လို့ မဖတ်ပါ။ အမှန်က 「派閥」= はばつ (「派」= は · 「閥」= ばつ) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "はばつ",
+        "romaji": "Habatsu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「派閥」= はばつ (အုပ်စုဂိုဏ်း)။ 「派」= は · 「閥」= ばつ。"
+      },
+      {
+        "id": 4,
+        "text": "はっばつ",
+        "romaji": "Habbatsu",
+        "is_correct": false,
+        "explain_my": "❌ 「はっばつ」လို့ မဖတ်ပါ။ အမှန်က 「派閥」= はばつ (「派」= は · 「閥」= ばつ) ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 派閥 = はばつ · 「派」= は · 「閥」= ばつ"
+  },
+  {
+    "id": 1797153177995,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「蛮行」の読み方は何ですか？",
+    "question_my": "「蛮行」(ရက်စက်ကြမ်းကြုတ်သောလုပ်ရပ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ばんごう",
+        "romaji": "Bangou",
+        "is_correct": false,
+        "explain_my": "❌ 「ばんごう」လို့ မဖတ်ပါ။ အမှန်က 「蛮行」= ばんこう (「蛮」= ばん · 「行」= こう) ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "はんこう",
+        "romaji": "Hankou",
+        "is_correct": false,
+        "explain_my": "❌ 「はんこう」လို့ မဖတ်ပါ။ အမှန်က 「蛮行」= ばんこう (「蛮」= ばん · 「行」= こう) ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ばんこ",
+        "romaji": "Banko",
+        "is_correct": false,
+        "explain_my": "❌ 「ばんこ」လို့ မဖတ်ပါ။ အမှန်က 「蛮行」= ばんこう (「蛮」= ばん · 「行」= こう) ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ばんこう",
+        "romaji": "Bankou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「蛮行」= ばんこう (ရက်စက်ကြမ်းကြုတ်သောလုပ်ရပ်)။ 「蛮」= ばん · 「行」= こう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 蛮行 = ばんこう · 「蛮」= ばん · 「行」= こう"
+  }
+]
