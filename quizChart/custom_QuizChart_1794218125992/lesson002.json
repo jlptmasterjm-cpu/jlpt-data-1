@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797126525824,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「維持」の読み方は何ですか？",
+    "question_my": "「維持」(ထိန်းသိမ်းထားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いち",
+        "romaji": "Ichi",
+        "is_correct": false,
+        "explain_my": "❌ 「いち」= 「位置」(နေရာ)။ 「維持」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "いじ",
+        "romaji": "Iji",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「維持」= いじ (ထိန်းသိမ်းထားခြင်း)။ 「維」= い · 「持」= じ။"
+      },
+      {
+        "id": 3,
+        "text": "いし",
+        "romaji": "Ishi",
+        "is_correct": false,
+        "explain_my": "❌ 「いし」= 「意志」(စိတ်ဆန္ဒ)။ 「維持」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "じい",
+        "romaji": "Jii",
+        "is_correct": false,
+        "explain_my": "❌ စာလုံးအစီအစဉ် ပြောင်းထားတာ။ 「維持」= いじ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 維持 = いじ · 位置 = いち · 意志 = いし"
+  },
+  {
+    "id": 1797126525825,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「応募」の読み方は何ですか？",
+    "question_my": "「応募」(လျှောက်ထားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ぼしゅう",
+        "romaji": "Boshuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ぼしゅう」= 「募集」(ခေါ်ယူစုဆောင်း)။ 「応募」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "おうとう",
+        "romaji": "Outou",
+        "is_correct": false,
+        "explain_my": "❌ 「おうとう」= 「応答」(ပြန်လည်ဖြေကြား)။ 「応募」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "おうぼ",
+        "romaji": "Oubo",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「応募」= おうぼ (လျှောက်ထားခြင်း)။ 「応」= おう · 「募」= ぼ။"
+      },
+      {
+        "id": 4,
+        "text": "おうぼう",
+        "romaji": "Oubou",
+        "is_correct": false,
+        "explain_my": "❌ 「募」ရဲ့ ဖတ်ပုံက 「ぼ」ဖြစ်တဲ့အတွက် 「おうぼう」မှား။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 応募 = おうぼ · 募集 = ぼしゅう · 応答 = おうとう"
+  },
+  {
+    "id": 1797126525826,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「改善」の読み方は何ですか？",
+    "question_my": "「改善」(တိုးတက်ကောင်းမွန်အောင် ပြင်ဆင်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいぜん",
+        "romaji": "Kaizen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「改善」= かいぜん (တိုးတက်ကောင်းမွန်အောင် ပြင်ဆင်ခြင်း)။ 「改」= かい · 「善」= ぜん။"
+      },
+      {
+        "id": 2,
+        "text": "かいせん",
+        "romaji": "Kaisen",
+        "is_correct": false,
+        "explain_my": "❌ 「かいせん」= 「回線」(ဆက်သွယ်ရေးလိုင်း)။ 「改善」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "かんぜん",
+        "romaji": "Kanzen",
+        "is_correct": false,
+        "explain_my": "❌ 「かんぜん」= 「完全」(ပြည့်စုံသော)။ 「改善」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ぜんかい",
+        "romaji": "Zenkai",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜんかい」= 「前回」(အရင်တစ်ကြိမ်)။ စာလုံးအစီအစဉ် ပြောင်းထားတာ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 改善 = かいぜん · 回線 = かいせん · 完全 = かんぜん · 前回 = ぜんかい"
+  },
+  {
+    "id": 1797126525827,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「検討」の読み方は何ですか？",
+    "question_my": "「検討」(စဉ်းစားသုံးသပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "けんどう",
+        "romaji": "Kendou",
+        "is_correct": false,
+        "explain_my": "❌ 「けんどう」= 「剣道」(ဂျပန်ဓားသိုင်း)။ 「検討」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "けっとう",
+        "romaji": "Kettou",
+        "is_correct": false,
+        "explain_my": "❌ 「けっとう」= 「血統」(သွေးသားမျိုးရိုး)။ 「検討」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "とうけん",
+        "romaji": "Touken",
+        "is_correct": false,
+        "explain_my": "❌ စာလုံးအစီအစဉ် ပြောင်းထားတာ။ 「検討」= けんとう။"
+      },
+      {
+        "id": 4,
+        "text": "けんとう",
+        "romaji": "Kentou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「検討」= けんとう (စဉ်းစားသုံးသပ်ခြင်း)။ 「検」= けん · 「討」= とう။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 検討 = けんとう · 剣道 = けんどう · 血統 = けっとう"
+  },
+  {
+    "id": 1797126525828,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「採用」の読み方は何ですか？",
+    "question_my": "「採用」(ရွေးချယ်ခန့်အပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "さよう",
+        "romaji": "Sayou",
+        "is_correct": false,
+        "explain_my": "❌ 「さよう」= 「作用」(သက်ရောက်မှု)။ 「採用」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "さいよう",
+        "romaji": "Saiyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「採用」= さいよう (ရွေးချယ်ခန့်အပ်ခြင်း)။ 「採」= さい · 「用」= よう။"
+      },
+      {
+        "id": 3,
+        "text": "さいゆう",
+        "romaji": "Saiyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「用」ရဲ့ ဖတ်ပုံက 「よう」ဖြစ်တဲ့အတွက် 「さいゆう」မှား။"
+      },
+      {
+        "id": 4,
+        "text": "ようさい",
+        "romaji": "Yousai",
+        "is_correct": false,
+        "explain_my": "❌ 「ようさい」= 「要塞」(ခံတပ်)။ စာလုံးအစီအစဉ် ပြောင်းထားတာ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 採用 = さいよう · 作用 = さよう · 要塞 = ようさい"
+  },
+  {
+    "id": 1797126525829,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「実施」の読み方は何ですか？",
+    "question_my": "「実施」(အကောင်အထည်ဖော် ဆောင်ရွက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "じっさい",
+        "romaji": "Jissai",
+        "is_correct": false,
+        "explain_my": "❌ 「じっさい」= 「実際」(အမှန်တကယ်)။ 「実施」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "じつし",
+        "romaji": "Jitsushi",
+        "is_correct": false,
+        "explain_my": "❌ 「実」ရဲ့ နောက်မှာ အသံထွက်တို 「っ」ပါတဲ့အတွက် 「じつし」မှား။"
+      },
+      {
+        "id": 3,
+        "text": "じっし",
+        "romaji": "Jisshi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「実施」= じっし (အကောင်အထည်ဖော် ဆောင်ရွက်ခြင်း)။ 「実」= じっ · 「施」= し။"
+      },
+      {
+        "id": 4,
+        "text": "しっじ",
+        "romaji": "Shijji",
+        "is_correct": false,
+        "explain_my": "❌ စာလုံးအစီအစဉ် ပြောင်းထားတာ။ 「実施」= じっし။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 実施 = じっし · 実際 = じっさい"
+  },
+  {
+    "id": 1797126525830,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「尊重」の読み方は何ですか？",
+    "question_my": "「尊重」(လေးစားတန်ဖိုးထားခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "そんちょう",
+        "romaji": "Sonchou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「尊重」= そんちょう (လေးစားတန်ဖိုးထားခြင်း)။ 「尊」= そん · 「重」= ちょう။"
+      },
+      {
+        "id": 2,
+        "text": "そんけい",
+        "romaji": "Sonkei",
+        "is_correct": false,
+        "explain_my": "❌ 「そんけい」= 「尊敬」(ရိုသေလေးစား)။ 「尊重」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "じゅうし",
+        "romaji": "Juushi",
+        "is_correct": false,
+        "explain_my": "❌ 「じゅうし」= 「重視」(အရေးထားခြင်း)။ 「尊重」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "ちょうそん",
+        "romaji": "Chouson",
+        "is_correct": false,
+        "explain_my": "❌ စာလုံးအစီအစဉ် ပြောင်းထားတာ။ 「尊重」= そんちょう။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 尊重 = そんちょう · 尊敬 = そんけい · 重視 = じゅうし"
+  },
+  {
+    "id": 1797126525831,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「対象」の読み方は何ですか？",
+    "question_my": "「対象」(ရည်ရွယ်ထားသူ/အရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たいしょ",
+        "romaji": "Taisho",
+        "is_correct": false,
+        "explain_my": "❌ 「たいしょ」= 「対処」(ကိုင်တွယ်ဖြေရှင်း)။ 「対象」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "しょうたい",
+        "romaji": "Shoutai",
+        "is_correct": false,
+        "explain_my": "❌ 「しょうたい」= 「正体」(အစစ်အမှန်သရုပ်)။ စာလုံးအစီအစဉ် ပြောင်းထားတာ။"
+      },
+      {
+        "id": 3,
+        "text": "たいぞう",
+        "romaji": "Taizou",
+        "is_correct": false,
+        "explain_my": "❌ 「象」ရဲ့ ဒီနေရာက ဖတ်ပုံက 「しょう」ဖြစ်တဲ့အတွက် 「たいぞう」မှား။"
+      },
+      {
+        "id": 4,
+        "text": "たいしょう",
+        "romaji": "Taishou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「対象」= たいしょう (ရည်ရွယ်ထားသူ/အရာ)။ 「対」= たい · 「象」= しょう။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 対象 = たいしょう · 対処 = たいしょ · 正体 = しょうたい"
+  },
+  {
+    "id": 1797126525832,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「達成」の読み方は何ですか？",
+    "question_my": "「達成」(ပန်းတိုင် အောင်မြင်ပြီးမြောက်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "たっする",
+        "romaji": "Tassuru",
+        "is_correct": false,
+        "explain_my": "❌ 「たっする」= 「達する」(ရောက်ရှိခြင်း)။ 「達成」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "たっせい",
+        "romaji": "Tassei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「達成」= たっせい (ပန်းတိုင် အောင်မြင်ပြီးမြောက်ခြင်း)။ 「達」= たっ · 「成」= せい。"
+      },
+      {
+        "id": 3,
+        "text": "せいか",
+        "romaji": "Seika",
+        "is_correct": false,
+        "explain_my": "❌ 「せいか」= 「成果」(ရလဒ်)။ 「達成」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "たつせい",
+        "romaji": "Tatsusei",
+        "is_correct": false,
+        "explain_my": "❌ 「達」ရဲ့ နောက်မှာ အသံထွက်တို 「っ」ပါတဲ့အတွက် 「たつせい」မှား။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 達成 = たっせい · 達する = たっする · 成果 = せいか"
+  },
+  {
+    "id": 1797126525833,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「調査」の読み方は何ですか？",
+    "question_my": "「調査」(စုံစမ်းစစ်ဆေးခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちょうし",
+        "romaji": "Choushi",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうし」= 「調子」(အခြေအနေ)။ 「調査」နဲ့ မတူ။"
+      },
+      {
+        "id": 2,
+        "text": "ちょうせい",
+        "romaji": "Chousei",
+        "is_correct": false,
+        "explain_my": "❌ 「ちょうせい」= 「調整」(ညှိနှိုင်းပြင်ဆင်)။ 「調査」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "ちょうさ",
+        "romaji": "Chousa",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「調査」= ちょうさ (စုံစမ်းစစ်ဆေးခြင်း)။ 「調」= ちょう · 「査」= さ။"
+      },
+      {
+        "id": 4,
+        "text": "さちょう",
+        "romaji": "Sachou",
+        "is_correct": false,
+        "explain_my": "❌ စာလုံးအစီအစဉ် ပြောင်းထားတာ။ 「調査」= ちょうさ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 調査 = ちょうさ · 調子 = ちょうし · 調整 = ちょうせい"
+  },
+  {
+    "id": 1797126525834,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「提供」の読み方は何ですか？",
+    "question_my": "「提供」(ပံ့ပိုးပေးအပ်ခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ていきょう",
+        "romaji": "Teikyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「提供」= ていきょう (ပံ့ပိုးပေးအပ်ခြင်း)။ 「提」= てい · 「供」= きょう။"
+      },
+      {
+        "id": 2,
+        "text": "ていあん",
+        "romaji": "Teian",
+        "is_correct": false,
+        "explain_my": "❌ 「ていあん」= 「提案」(အဆိုပြုချက်)။ 「提供」နဲ့ မတူ။"
+      },
+      {
+        "id": 3,
+        "text": "きょうきゅう",
+        "romaji": "Kyoukyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうきゅう」= 「供給」(ထောက်ပံ့ပေးခြင်း)။ 「提供」နဲ့ မတူ။"
+      },
+      {
+        "id": 4,
+        "text": "きょうてい",
+        "romaji": "Kyoutei",
+        "is_correct": false,
+        "explain_my": "❌ 「きょうてい」= 「協定」(သဘောတူညီချက်)။ စာလုံးအစီအစဉ် ပြောင်းထားတာ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 提供 = ていきょう · 提案 = ていあん · 供給 = きょうきゅう · 協定 = きょうてい"
+  }
+]
