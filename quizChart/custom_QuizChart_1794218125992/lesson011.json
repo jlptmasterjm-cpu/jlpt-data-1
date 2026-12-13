@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797127026702,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「安易」の読み方は何ですか？",
+    "question_my": "「安易」(လွယ်လွယ်ကူကူ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あんえ",
+        "romaji": "An'e",
+        "is_correct": false,
+        "explain_my": "❌ 「あんえ」လို့ မဖတ်ပါ။ အမှန်က 「安易」= あんい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "いあん",
+        "romaji": "Ian",
+        "is_correct": false,
+        "explain_my": "❌ 「いあん」လို့ မဖတ်ပါ။ အမှန်က 「安易」= あんい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "あんに",
+        "romaji": "Anni",
+        "is_correct": false,
+        "explain_my": "❌ 「あんに」လို့ မဖတ်ပါ။ အမှန်က 「安易」= あんい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "あんい",
+        "romaji": "An'i",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「安易」= あんい (လွယ်လွယ်ကူကူ)။ 「安」= あん · 「易」= い。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 安易 = あんい · 「安」= あん · 「易」= い"
+  },
+  {
+    "id": 1797127026703,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「意識」の読み方は何ですか？",
+    "question_my": "「意識」(သတိစိတ်/အသိစိတ်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いしき",
+        "romaji": "Ishiki",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「意識」= いしき (သတိစိတ်/အသိစိတ်)။ 「意」= い · 「識」= しき。"
+      },
+      {
+        "id": 2,
+        "text": "いじき",
+        "romaji": "Ijiki",
+        "is_correct": false,
+        "explain_my": "❌ 「いじき」လို့ မဖတ်ပါ။ အမှန်က 「意識」= いしき ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しきい",
+        "romaji": "Shikii",
+        "is_correct": false,
+        "explain_my": "❌ 「しきい」လို့ မဖတ်ပါ။ အမှန်က 「意識」= いしき ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いし",
+        "romaji": "Ishi",
+        "is_correct": false,
+        "explain_my": "❌ 「いし」လို့ မဖတ်ပါ။ အမှန်က 「意識」= いしき ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 意識 = いしき · 「意」= い · 「識」= しき"
+  },
+  {
+    "id": 1797127026704,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「以前」の読み方は何ですか？",
+    "question_my": "「以前」(အရင်က) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いせん",
+        "romaji": "Isen",
+        "is_correct": false,
+        "explain_my": "❌ 「いせん」လို့ မဖတ်ပါ။ အမှန်က 「以前」= いぜん ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "いぜん",
+        "romaji": "Izen",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「以前」= いぜん (အရင်က)။ 「以」= い · 「前」= ぜん。"
+      },
+      {
+        "id": 3,
+        "text": "ぜんい",
+        "romaji": "Zen'i",
+        "is_correct": false,
+        "explain_my": "❌ 「ぜんい」လို့ မဖတ်ပါ။ အမှန်က 「以前」= いぜん ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いぜ",
+        "romaji": "Ize",
+        "is_correct": false,
+        "explain_my": "❌ 「いぜ」လို့ မဖတ်ပါ။ အမှန်က 「以前」= いぜん ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 以前 = いぜん · 「以」= い · 「前」= ぜん"
+  },
+  {
+    "id": 1797127026706,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「位置」の読み方は何ですか？",
+    "question_my": "「位置」(နေရာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いじ",
+        "romaji": "Iji",
+        "is_correct": false,
+        "explain_my": "❌ 「いじ」လို့ မဖတ်ပါ။ အမှန်က 「位置」= いち ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ちい",
+        "romaji": "Chii",
+        "is_correct": false,
+        "explain_my": "❌ 「ちい」လို့ မဖတ်ပါ။ အမှန်က 「位置」= いち ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いち",
+        "romaji": "Ichi",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「位置」= いち (နေရာ)။ 「位」= い · 「置」= ち。"
+      },
+      {
+        "id": 4,
+        "text": "いてい",
+        "romaji": "Itei",
+        "is_correct": false,
+        "explain_my": "❌ 「いてい」လို့ မဖတ်ပါ။ အမှန်က 「位置」= いち ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 位置 = いち · 「位」= い · 「置」= ち"
+  },
+  {
+    "id": 1797127026707,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「医療」の読み方は何ですか？",
+    "question_my": "「医療」(ဆေးကုသမှု) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いりょ",
+        "romaji": "Iryo",
+        "is_correct": false,
+        "explain_my": "❌ 「いりょ」လို့ မဖတ်ပါ။ အမှန်က 「医療」= いりょう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "りょうい",
+        "romaji": "Ryoui",
+        "is_correct": false,
+        "explain_my": "❌ 「りょうい」လို့ မဖတ်ပါ။ အမှန်က 「医療」= いりょう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いろう",
+        "romaji": "Irou",
+        "is_correct": false,
+        "explain_my": "❌ 「いろう」လို့ မဖတ်ပါ။ အမှန်က 「医療」= いりょう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いりょう",
+        "romaji": "Iryou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「医療」= いりょう (ဆေးကုသမှု)။ 「医」= い · 「療」= りょう。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 医療 = いりょう · 「医」= い · 「療」= りょう"
+  },
+  {
+    "id": 1797127026708,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「宇宙」の読み方は何ですか？",
+    "question_my": "「宇宙」(စကြဝဠာ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うちゅう",
+        "romaji": "Uchuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「宇宙」= うちゅう (စကြဝဠာ)။ 「宇」= う · 「宙」= ちゅう。"
+      },
+      {
+        "id": 2,
+        "text": "うちゅ",
+        "romaji": "Uchu",
+        "is_correct": false,
+        "explain_my": "❌ 「うちゅ」လို့ မဖတ်ပါ။ အမှန်က 「宇宙」= うちゅう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ちゅうう",
+        "romaji": "Chuuu",
+        "is_correct": false,
+        "explain_my": "❌ 「ちゅうう」လို့ မဖတ်ပါ။ အမှန်က 「宇宙」= うちゅう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "うじゅう",
+        "romaji": "Ujuu",
+        "is_correct": false,
+        "explain_my": "❌ 「うじゅう」လို့ မဖတ်ပါ။ အမှန်က 「宇宙」= うちゅう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 宇宙 = うちゅう · 「宇」= う · 「宙」= ちゅう"
+  },
+  {
+    "id": 1797127026709,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「栄養」の読み方は何ですか？",
+    "question_my": "「栄養」(အာဟာရ) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "えいよ",
+        "romaji": "Eiyo",
+        "is_correct": false,
+        "explain_my": "❌ 「えいよ」လို့ မဖတ်ပါ။ အမှန်က 「栄養」= えいよう ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "えいよう",
+        "romaji": "Eiyou",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「栄養」= えいよう (အာဟာရ)။ 「栄」= えい · 「養」= よう。"
+      },
+      {
+        "id": 3,
+        "text": "ようえい",
+        "romaji": "Youei",
+        "is_correct": false,
+        "explain_my": "❌ 「ようえい」လို့ မဖတ်ပါ။ အမှန်က 「栄養」= えいよう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "えいゆう",
+        "romaji": "Eiyuu",
+        "is_correct": false,
+        "explain_my": "❌ 「えいゆう」လို့ မဖတ်ပါ။ အမှန်က 「栄養」= えいよう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 栄養 = えいよう · 「栄」= えい · 「養」= よう"
+  },
+  {
+    "id": 1797127026710,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「往復」の読み方は何ですか？",
+    "question_my": "「往復」(အသွားအပြန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おうぶく",
+        "romaji": "Oubuku",
+        "is_correct": false,
+        "explain_my": "❌ 「おうぶく」လို့ မဖတ်ပါ။ အမှန်က 「往復」= おうふく ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "ふくおう",
+        "romaji": "Fukuou",
+        "is_correct": false,
+        "explain_my": "❌ 「ふくおう」လို့ မဖတ်ပါ။ အမှန်က 「往復」= おうふく ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "おうふく",
+        "romaji": "Oufuku",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「往復」= おうふく (အသွားအပြန်)။ 「往」= おう · 「復」= ふく。"
+      },
+      {
+        "id": 4,
+        "text": "おうふ",
+        "romaji": "Oufu",
+        "is_correct": false,
+        "explain_my": "❌ 「おうふ」လို့ မဖတ်ပါ။ အမှန်က 「往復」= おうふく ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 往復 = おうふく · 「往」= おう · 「復」= ふく"
+  },
+  {
+    "id": 1797127026711,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「恩恵」の読み方は何ですか？",
+    "question_my": "「恩恵」(ကျေးဇူး) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "おんげい",
+        "romaji": "Ongei",
+        "is_correct": false,
+        "explain_my": "❌ 「おんげい」လို့ မဖတ်ပါ။ အမှန်က 「恩恵」= おんけい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "けいおん",
+        "romaji": "Keion",
+        "is_correct": false,
+        "explain_my": "❌ 「けいおん」လို့ မဖတ်ပါ။ အမှန်က 「恩恵」= おんけい ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "おんけ",
+        "romaji": "Onke",
+        "is_correct": false,
+        "explain_my": "❌ 「おんけ」လို့ မဖတ်ပါ။ အမှန်က 「恩恵」= おんけい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "おんけい",
+        "romaji": "Onkei",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「恩恵」= おんけい (ကျေးဇူး)။ 「恩」= おん · 「恵」= けい。"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 恩恵 = おんけい · 「恩」= おん · 「恵」= けい"
+  },
+  {
+    "id": 1797127026712,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「回収」の読み方は何ですか？",
+    "question_my": "「回収」(ပြန်လည်စုဆောင်းခြင်း) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かいしゅう",
+        "romaji": "Kaishuu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「回収」= かいしゅう (ပြန်လည်စုဆောင်းခြင်း)။ 「回」= かい · 「収」= しゅう。"
+      },
+      {
+        "id": 2,
+        "text": "かいじゅう",
+        "romaji": "Kaijuu",
+        "is_correct": false,
+        "explain_my": "❌ 「かいじゅう」လို့ မဖတ်ပါ။ အမှန်က 「回収」= かいしゅう ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しゅうかい",
+        "romaji": "Shuukai",
+        "is_correct": false,
+        "explain_my": "❌ 「しゅうかい」လို့ မဖတ်ပါ။ အမှန်က 「回収」= かいしゅう ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かいしゅ",
+        "romaji": "Kaishu",
+        "is_correct": false,
+        "explain_my": "❌ 「かいしゅ」လို့ မဖတ်ပါ။ အမှန်က 「回収」= かいしゅう ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 回収 = かいしゅう · 「回」= かい · 「収」= しゅう"
+  },
+  {
+    "id": 1797127026713,
+    "category": "Quiz Chart",
+    "mondai": "",
+    "question": "「課題」の読み方は何ですか？",
+    "question_my": "「課題」(ပြဿနာ/လုပ်ငန်းတာဝန်) ရဲ့ ဖတ်ပုံက ဘာလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "かたい",
+        "romaji": "Katai",
+        "is_correct": false,
+        "explain_my": "❌ 「かたい」လို့ မဖတ်ပါ။ အမှန်က 「課題」= かだい ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "かだい",
+        "romaji": "Kadai",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「課題」= かだい (ပြဿနာ/လုပ်ငန်းတာဝန်)။ 「課」= か · 「題」= だい。"
+      },
+      {
+        "id": 3,
+        "text": "だいか",
+        "romaji": "Daika",
+        "is_correct": false,
+        "explain_my": "❌ 「だいか」လို့ မဖတ်ပါ။ အမှန်က 「課題」= かだい ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "かだ",
+        "romaji": "Kada",
+        "is_correct": false,
+        "explain_my": "❌ 「かだ」လို့ မဖတ်ပါ။ အမှန်က 「課題」= かだい ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 課題 = かだい · 「課」= か · 「題」= だい"
+  }
+]
