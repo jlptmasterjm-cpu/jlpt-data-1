@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1797217317997,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "私は 納豆が（　）。",
+    "question_my": "「私は 納豆が（　）。」— ကျွန်တော် Natto ကို (　)။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "食べます",
+        "romaji": "tabemasu",
+        "is_correct": false,
+        "explain_my": "❌ 「納豆が食べます」ဆိုတာ ပုံစံ မကိုက်ပါ။ 「が」နဲ့ တွဲရင် စွမ်းရည် (potential) ပုံစံ လိုတယ်။"
+      },
+      {
+        "id": 2,
+        "text": "食べられます",
+        "romaji": "taberaremasu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「食べられる」= စားနိုင်တယ် (potential)။ 「納豆が食べられます」= Natto စားနိုင်တယ်။"
+      },
+      {
+        "id": 3,
+        "text": "食べさせます",
+        "romaji": "tabesasemasu",
+        "is_correct": false,
+        "explain_my": "❌ 「食べさせる」= စားခိုင်းတယ် (causative)။ ဒီနေရာမှာ မကိုက်ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "食べられたいです",
+        "romaji": "taberaretai desu",
+        "is_correct": false,
+        "explain_my": "❌ 「食べられたいです」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: Potential (可能) = 「V-られる」(Group 2)။ 「納豆が食べられます」(Natto စားနိုင်တယ်)"
+  },
+  {
+    "id": 1797217317998,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "母は 弟に 勉強（　）ました。",
+    "question_my": "「母は 弟に 勉強（　）ました。」— အမေက ညီလေးကို စာ (　) ခဲ့တယ်။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "され",
+        "romaji": "sare",
+        "is_correct": false,
+        "explain_my": "❌ 「勉強されました」= စာလုပ်ခံရတယ် (passive)။ ဒီနေရာမှာ ခိုင်းတဲ့ အဓိပ္ပာယ် လိုတယ်။"
+      },
+      {
+        "id": 2,
+        "text": "でき",
+        "romaji": "deki",
+        "is_correct": false,
+        "explain_my": "❌ 「勉強できました」= စာလုပ်နိုင်ခဲ့တယ်။ 「弟に」နဲ့ တွဲဖို့ မကိုက်ပါ။"
+      },
+      {
+        "id": 3,
+        "text": "させられ",
+        "romaji": "saserare",
+        "is_correct": false,
+        "explain_my": "❌ 「勉強させられました」= စာလုပ်ခိုင်းခံရတယ်။ အမေက ခံရသူအဖြစ် အဓိပ္ပာယ် မှားသွားတယ်။"
+      },
+      {
+        "id": 4,
+        "text": "させ",
+        "romaji": "sase",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「勉強させる」= စာလုပ်ခိုင်းတယ် (causative)။ 「母は弟に勉強させました」။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: Causative (使役) = 「〜させる」။ 「母は弟に勉強させました」(အမေက ညီလေးကို စာလုပ်ခိုင်းခဲ့တယ်)"
+  },
+  {
+    "id": 1797217317999,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "雨に（　）、服が ぬれました。",
+    "question_my": "「雨に（　）、服が ぬれました。」— မိုးရွာ (　) လို့ အဝတ် စိုသွားတယ်။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "降られました",
+        "romaji": "furaremashita",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「雨に降られる」= မိုးရွာခံရတယ် (ဒုက္ခခံရတဲ့ passive)။ အဝတ် စိုသွားတာနဲ့ ကိုက်တယ်။"
+      },
+      {
+        "id": 2,
+        "text": "降りました",
+        "romaji": "furimashita",
+        "is_correct": false,
+        "explain_my": "❌ 「雨に降りました」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 3,
+        "text": "降らせました",
+        "romaji": "furasemashita",
+        "is_correct": false,
+        "explain_my": "❌ 「降らせる」= ရွာခိုင်းတယ် (causative)။ ဒီနေရာမှာ မကိုက်ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "降っていました",
+        "romaji": "futte imashita",
+        "is_correct": false,
+        "explain_my": "❌ 「雨に降っていました」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: ဒုက္ခခံရတဲ့ passive = 「雨に降られる」။ 「雨に降られて、服がぬれました」"
+  },
+  {
+    "id": 1797217318000,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "窓が 開い（　）。",
+    "question_my": "「窓が 開い（　）。」— ပြတင်းပေါက် ပွင့် (　) တယ်။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "てあります",
+        "romaji": "te arimasu",
+        "is_correct": false,
+        "explain_my": "❌ 「開いてあります」ဆိုတဲ့ ပုံစံ မရှိပါ။ 「開く」က intransitive မို့ 「ている」သုံးတယ်။"
+      },
+      {
+        "id": 2,
+        "text": "ています",
+        "romaji": "te imasu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「開いている」= ပွင့်နေတဲ့ အခြေအနေ ဆက်ရှိနေတယ်။ 「窓が開いています」။"
+      },
+      {
+        "id": 3,
+        "text": "ておきます",
+        "romaji": "te okimasu",
+        "is_correct": false,
+        "explain_my": "❌ 「開いておきます」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 4,
+        "text": "てあげます",
+        "romaji": "te agemasu",
+        "is_correct": false,
+        "explain_my": "❌ 「開いてあげます」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-て + いる」= ရလဒ်အခြေအနေ ဆက်ရှိနေတယ်။ 「窓が開いています」(ပြတင်းပေါက် ပွင့်နေတယ်)"
+  },
+  {
+    "id": 1797217318001,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "これから だんだん 寒くなって（　）。",
+    "question_my": "「これから だんだん 寒くなって（　）。」— အခုကစပြီး တဖြည်းဖြည်း အေးလာ (　) မယ်။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "あります",
+        "romaji": "arimasu",
+        "is_correct": false,
+        "explain_my": "❌ 「寒くなってあります」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 2,
+        "text": "おきます",
+        "romaji": "okimasu",
+        "is_correct": false,
+        "explain_my": "❌ 「寒くなっておきます」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 3,
+        "text": "いきます",
+        "romaji": "ikimasu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「V-て + いく」= အနာဂတ်ဆီ ပြောင်းလဲသွားတယ်။ 「寒くなっていきます」= အေးလာလိမ့်မယ်။"
+      },
+      {
+        "id": 4,
+        "text": "みたいです",
+        "romaji": "mitai desu",
+        "is_correct": false,
+        "explain_my": "❌ 「寒くなってみたいです」= အေးလာတာကို စမ်းကြည့်ချင်တယ်။ ရာသီဥတုအတွက် မကိုက်ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-て + いく」= အနာဂတ်ဆီ ပြောင်းလဲသွားတယ်။ 「寒くなっていきます」(အေးလာလိမ့်မယ်)"
+  },
+  {
+    "id": 1797217318002,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "雨が 降って（　）。",
+    "question_my": "「雨が 降って（　）。」— မိုး ရွာလာ (　) တယ်။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いきました",
+        "romaji": "ikimashita",
+        "is_correct": false,
+        "explain_my": "❌ 「降っていきました」ဆိုတာ ဒီနေရာမှာ အဓိပ္ပာယ် မကိုက်ပါ။ စတင်ရွာလာတာကို 「てくる」နဲ့ ပြတယ်။"
+      },
+      {
+        "id": 2,
+        "text": "あります",
+        "romaji": "arimasu",
+        "is_correct": false,
+        "explain_my": "❌ 「降ってあります」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 3,
+        "text": "おきました",
+        "romaji": "okimashita",
+        "is_correct": false,
+        "explain_my": "❌ 「降っておきました」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 4,
+        "text": "きました",
+        "romaji": "kimashita",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「V-て + くる」= စတင်ဖြစ်လာတယ်။ 「雨が降ってきました」= မိုး ရွာလာပြီ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-て + くる」= စတင်ဖြစ်လာတယ်/ကိုယ့်ဆီ ရောက်လာတယ်။ 「雨が降ってきました」(မိုး ရွာလာပြီ)"
+  },
+  {
+    "id": 1797217318003,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "あっ、宿題を 忘れ（　）！",
+    "question_my": "「あっ、宿題を 忘れ（　）！」— ဟာ၊ အိမ်စာ မေ့သွား (　)！ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ちゃう",
+        "romaji": "chau",
+        "is_correct": false,
+        "explain_my": "❌ 「忘れちゃう」= မေ့သွားမယ် (အနာဂတ်)။ ဒီနေရာမှာ မေ့ပြီးသွားတဲ့ အဓိပ္ပာယ် လိုတယ်။"
+      },
+      {
+        "id": 2,
+        "text": "ちゃって",
+        "romaji": "chatte",
+        "is_correct": false,
+        "explain_my": "❌ 「忘れちゃって」ဆိုတာ ဝါကျ မပြီးသေးပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ちゃった",
+        "romaji": "chatta",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「忘れちゃった」= 「忘れてしまった」ရဲ့ စကားပြောပုံစံ။ မေ့သွားပြီဆိုတဲ့ နောင်တသံ ပါတယ်။"
+      },
+      {
+        "id": 4,
+        "text": "ちゃえば",
+        "romaji": "chaeba",
+        "is_correct": false,
+        "explain_my": "❌ 「忘れちゃえば」= မေ့သွားရင်။ ဝါကျ မပြီးသေးပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-ちゃう」= 「V-てしまう」ရဲ့ စကားပြောပုံစံ။ 「忘れちゃった」(မေ့သွားပြီ)"
+  },
+  {
+    "id": 1797217318004,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "彼は 勉強しないで、遊んで（　）。",
+    "question_my": "「彼は 勉強しないで、遊んで（　）。」— သူ စာမလုပ်ဘဲ ကစား (　) နေတယ်။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ばかりいます",
+        "romaji": "bakari imasu",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「V-て + ばかりいる」= ~တာချည်းပဲ လုပ်နေတယ်။ 「遊んでばかりいます」= ကစားတာချည်းပဲ။"
+      },
+      {
+        "id": 2,
+        "text": "だけいます",
+        "romaji": "dake imasu",
+        "is_correct": false,
+        "explain_my": "❌ 「遊んでだけいます」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 3,
+        "text": "しかいます",
+        "romaji": "shika imasu",
+        "is_correct": false,
+        "explain_my": "❌ 「遊んでしかいます」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ぐらいいいます",
+        "romaji": "gurai imasu",
+        "is_correct": false,
+        "explain_my": "❌ 「遊んでぐらいいいます」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-て + ばかりいる」= ~တာချည်းပဲ လုပ်နေတယ်။ 「遊んでばかりいます」"
+  },
+  {
+    "id": 1797217318005,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "靴を 履いた（　）、部屋に 入りました。",
+    "question_my": "「靴を 履いた（　）、部屋に 入りました。」— ဖိနပ် စီးထား (　) အခန်းထဲ ဝင်ခဲ့တယ်။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "うちに",
+        "romaji": "uchi ni",
+        "is_correct": false,
+        "explain_my": "❌ 「履いたうちに」ဆိုတာ ဒီနေရာမှာ အဓိပ္ပာယ် မကိုက်ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "まま",
+        "romaji": "mama",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「V-た + まま」= ~ထားတဲ့ အတိုင်း။ 「靴を履いたまま」= ဖိနပ် စီးထားတဲ့အတိုင်း။"
+      },
+      {
+        "id": 3,
+        "text": "ばかりに",
+        "romaji": "bakari ni",
+        "is_correct": false,
+        "explain_my": "❌ 「履いたばかりに」ဆိုတာ ဒီနေရာမှာ အဓိပ္ပာယ် မကိုက်ပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ために",
+        "romaji": "tame ni",
+        "is_correct": false,
+        "explain_my": "❌ 「履いたために」= စီးခဲ့တဲ့အတွက်။ ဒီနေရာမှာ 「အတိုင်း」အဓိပ္ပာယ် လိုတယ်။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-た + まま」= ~ထားတဲ့ အတိုင်း (မပြောင်းဘဲ)။ 「靴を履いたまま入りました」"
+  },
+  {
+    "id": 1797217318006,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "私は 今 帰った（　）です。",
+    "question_my": "「私は 今 帰った（　）です。」— ကျွန်တော် အခု ပြန်ရောက် (　) ပါ။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "ばかりに",
+        "romaji": "bakari ni",
+        "is_correct": false,
+        "explain_my": "❌ 「帰ったばかりにです」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 2,
+        "text": "うち",
+        "romaji": "uchi",
+        "is_correct": false,
+        "explain_my": "❌ 「帰ったうちです」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 3,
+        "text": "ところ",
+        "romaji": "tokoro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「V-た + ところ」= ~ပြီးခါစ။ 「今帰ったところです」= အခု ပြန်ရောက်ခါစပါ။"
+      },
+      {
+        "id": 4,
+        "text": "ため",
+        "romaji": "tame",
+        "is_correct": false,
+        "explain_my": "❌ 「帰ったためです」= ပြန်ခဲ့တဲ့အတွက်ပါ။ ဒီနေရာမှာ အဓိပ္ပာယ် မကိုက်ပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-た + ところ」= ~ပြီးခါစ။ 「今帰ったところです」(အခု ပြန်ရောက်ခါစပါ)"
+  },
+  {
+    "id": 1797217318007,
+    "category": "Grammar Quiz",
+    "mondai": "（　）に なにを いれますか。",
+    "question": "今 勉強して（　）です。",
+    "question_my": "「今 勉強して（　）です。」— အခု စာလုပ် (　) ပါ။ ကွက်လပ်မှာ ဘာထည့်မလဲ?",
+    "options": [
+      {
+        "id": 1,
+        "text": "いたところ",
+        "romaji": "ita tokoro",
+        "is_correct": false,
+        "explain_my": "❌ 「勉強していたところです」= စာလုပ်နေခဲ့တဲ့ အချိန်။ 「今」နဲ့ တွဲပြီး အခုလုပ်နေတာကို ပြဖို့ မကိုက်ပါ။"
+      },
+      {
+        "id": 2,
+        "text": "あるところ",
+        "romaji": "aru tokoro",
+        "is_correct": false,
+        "explain_my": "❌ 「勉強してあるところです」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 3,
+        "text": "おくところ",
+        "romaji": "oku tokoro",
+        "is_correct": false,
+        "explain_my": "❌ 「勉強しておくところです」ဆိုတဲ့ ပုံစံ မရှိပါ။"
+      },
+      {
+        "id": 4,
+        "text": "いるところ",
+        "romaji": "iru tokoro",
+        "is_correct": true,
+        "explain_my": "✅ မှန်ပါတယ်! 「V-て + いるところ」= အခု ~နေတုန်း။ 「勉強しているところです」= စာလုပ်နေတုန်းပါ။"
+      }
+    ],
+    "summary_my": "မှတ်ချက်: 「V-て + いるところ」= အခု ~နေတုန်း။ 「今勉強しているところです」"
+  }
+]
